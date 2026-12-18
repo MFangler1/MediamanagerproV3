@@ -1,212 +1,814 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Marketing Socials Affordably - MediaManagerPro</title>
-  <meta name="description" content="Professional social media management platform offering complete content creation, scheduling and posting services.">
-  <link rel="stylesheet" href="style.css">
-  <link rel="icon" href="favicon.svg">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediaManagerPro | NotebookLM test website</title>
+    <meta name="description" content="Automated social publishing, video shorts, visual graphics, and social inbox management for UK SMEs across Grimsby, Cleethorpes, and North East Lincolnshire.">
+    <style>
+/* Base Styles & Typography */
+:root {
+    --primary-teal: #008080;
+    --primary-teal-dark: #005959;
+    --accent-teal-light: #e6f2f2;
+    --dark-bg: #111111;
+    --card-bg: #202828;
+    --text-main: #202828;
+    --text-muted: #6b7280;
+    --text-light: #f9fafb;
+    --border-color: #e5e7eb;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    color: var(--text-main);
+    background-color: #f8fafc;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* Header & Navbar */
+.navbar {
+    background-color: #ffffff;
+    border-bottom: 1px solid var(--border-color);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 75px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 800;
+    color: var(--dark-bg);
+    text-decoration: none;
+}
+
+.logo-accent {
+    color: var(--primary-teal);
+}
+
+.logo-domain {
+    font-size: 16px;
+    color: var(--text-muted);
+}
+
+.nav-links a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: var(--text-main);
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.nav-links a:hover {
+    color: var(--primary-teal);
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+    border: none;
+    transition: all 0.2s ease;
+}
+
+.btn-primary {
+    background-color: var(--primary-teal);
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-teal-dark);
+}
+
+.btn-hero {
+    background-color: var(--primary-teal);
+    color: #ffffff;
+    font-size: 18px;
+    padding: 16px 32px;
+}
+
+.btn-outline {
+    border: 2px solid var(--primary-teal);
+    color: var(--primary-teal);
+    background: transparent;
+}
+
+.btn-outline:hover {
+    background-color: var(--accent-teal-light);
+}
+
+.btn-block {
+    width: 100%;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(135deg, #111111 0%, #202828 100%);
+    color: var(--text-light);
+    padding: 90px 0 70px;
+    text-align: center;
+}
+
+.hero-badge {
+    display: inline-block;
+    background-color: rgba(0, 128, 128, 0.2);
+    border: 1px solid var(--primary-teal);
+    padding: 8px 18px;
+    border-radius: 30px;
+    margin-bottom: 25px;
+}
+
+.slogan-text {
+    color: #5eead4;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.hero-title {
+    font-size: 44px;
+    font-weight: 800;
+    max-width: 900px;
+    margin: 0 auto 20px;
+    line-height: 1.25;
+}
+
+.hero-subtitle {
+    font-size: 18px;
+    color: #9ca3af;
+    max-width: 750px;
+    margin: 0 auto 35px;
+}
+
+.hero-guarantee {
+    display: block;
+    margin-top: 15px;
+    font-size: 14px;
+    color: #9ca3af;
+}
+
+/* Platforms Bar */
+.platforms-bar {
+    background-color: #ffffff;
+    padding: 35px 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.platforms-title {
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--text-muted);
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.platforms-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.platform-card {
+    background-color: #f1f5f9;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-size: 14px;
+    color: var(--dark-bg);
+}
+
+/* Pinch Points Video Grid */
+.pinch-points-section {
+    padding: 80px 0;
+}
+
+.section-header {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 50px;
+}
+
+.section-header h2 {
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.section-header p {
+    color: var(--text-muted);
+}
+
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 30px;
+}
+
+.video-card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    border: 1px solid var(--border-color);
+}
+
+.video-wrapper {
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+}
+
+.video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.video-body {
+    padding: 20px;
+}
+
+.video-body h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.video-body p {
+    font-size: 14px;
+    color: var(--text-muted);
+}
+
+/* Comparison Table */
+.comparison-section {
+    background-color: #ffffff;
+    padding: 80px 0;
+    border-top: 1px solid var(--border-color);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.table-responsive {
+    overflow-x: auto;
+}
+
+.comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.comparison-table th, .comparison-table td {
+    padding: 16px 20px;
+    text-align: left;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.comparison-table th {
+    background-color: #f8fafc;
+    font-weight: 700;
+}
+
+.comparison-table .highlight-col {
+    background-color: var(--accent-teal-light);
+}
+
+/* Pricing Section */
+.pricing-section {
+    padding: 80px 0;
+}
+
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    align-items: stretch;
+}
+
+.pricing-card {
+    background-color: #ffffff;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 40px 30px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.pricing-card.featured {
+    border: 2px solid var(--primary-teal);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.popular-badge {
+    position: absolute;
+    top: -14px;
+    right: 20px;
+    background-color: var(--primary-teal);
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 12px;
+}
+
+.price {
+    font-size: 36px;
+    font-weight: 800;
+    margin: 15px 0 5px;
+}
+
+.price span {
+    font-size: 14px;
+    color: var(--text-muted);
+    font-weight: 400;
+}
+
+.annual-note {
+    font-size: 13px;
+    color: var(--primary-teal);
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.card-features {
+    list-style: none;
+    margin-bottom: 30px;
+}
+
+.card-features li {
+    padding: 8px 0;
+    font-size: 15px;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+/* Intake Form */
+.intake-section {
+    background-color: #ffffff;
+    padding: 80px 0;
+    border-top: 1px solid var(--border-color);
+}
+
+.form-wrapper {
+    max-width: 700px;
+    margin: 0 auto;
+    background-color: #f8fafc;
+    padding: 40px;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.col-6 {
+    flex: 1;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.form-group input, .form-group select, .form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.checkbox-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 10px;
+    margin-top: 8px;
+}
+
+.checkbox-grid label {
+    font-weight: 400;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.form-response {
+    margin-top: 15px;
+    text-align: center;
+    font-weight: 600;
+}
+
+/* Footer */
+.footer {
+    background-color: var(--dark-bg);
+    color: var(--text-muted);
+    padding: 40px 0;
+    text-align: center;
+    font-size: 14px;
+}
+
+.footer a {
+    color: #5eead4;
+    text-decoration: none;
+}
+
+/* Staging and responsive safeguards */
+html{scroll-behavior:smooth} section[id]{scroll-margin-top:120px} .staging-notice{background:#e6f2f2;color:#005959;text-align:center;padding:10px 16px;font-size:14px;font-weight:600} .nav-container{height:auto;min-height:75px;gap:18px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px} .nav-links{display:flex;gap:14px;flex-wrap:wrap} .nav-links a{margin:0} .logo-accent{color:#008080}.logo{font-weight:700}.hero-title{font-weight:700} .hero-subtitle{color:#d0d5d5}.hero-guarantee{color:#d0d5d5}.video-wrapper{padding:0;height:auto;min-height:156px;background:#e6f2f2;display:flex;align-items:center;justify-content:center;text-align:center;color:#005959;font-weight:600;padding:20px} .video-grid,.pricing-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}.comparison-table{min-width:780px}.checkbox-grid input[type=checkbox]{width:auto;margin-right:6px;accent-color:#008080}.form-group label{margin-bottom:8px}.form-row>*{min-width:0}.footer{color:#d0d5d5} :focus-visible{outline:3px solid #008080;outline-offset:4px} @media(max-width:760px){.navbar{position:static}.nav-container{justify-content:center;flex-direction:column;gap:10px}.nav-links{justify-content:center;gap:12px}.nav-cta{width:100%;text-align:center}.hero{padding:48px 0}.hero-title{font-size:32px}.hero-subtitle{font-size:16px}.section-header h2{font-size:26px}.pinch-points-section,.comparison-section,.pricing-section,.intake-section{padding:44px 0}.form-wrapper{padding:20px}.form-row{flex-direction:column;gap:0}.pricing-card{padding:25px 20px}.logo{font-size:22px}.btn{max-width:100%}.platform-card{padding:8px 12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
 </head>
 <body>
-<!-- Navbar -->
-<nav class="navbar">
-  <div class="container">
-    <a href="index.html" class="logo">
-      <img src="images/logo.png" alt="MediaManagerPro">
-    </a>
-    <div class="nav-links">
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="services.html">Services</a>
-      <a href="pricing.html">Pricing</a>
-      <a href="contact.html">Contact</a>
-    </div>
-    <button class="menu-toggle" aria-label="Toggle menu">&#9776;</button>
-  </div>
-  <div class="mobile-menu">
-    <a href="index.html">Home</a>
-    <a href="about.html">About</a>
-    <a href="services.html">Services</a>
-    <a href="pricing.html">Pricing</a>
-    <a href="contact.html">Contact</a>
-  </div>
-</nav>
-<script>
-  document.querySelector('.menu-toggle').addEventListener('click', function() {
-    document.querySelector('.mobile-menu').classList.toggle('active');
-  });
-</script>
+<div class="staging-notice" role="note">Private test website. NotebookLM draft: prices, features and trial terms are for review. No live registration or customer data is collected.</div>
 
-<script>
-  document.querySelectorAll('.nav-links a, .mobile-menu a').forEach(function(a) {
-    if (a.getAttribute('href') === 'index.html') a.classList.add('active');
-  });
-</script>
-<main>
+    <!-- Header & Navigation -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">MediaManager</span>Pro<span class="logo-domain">.com</span>
+            </a>
+            <nav class="nav-links">
+                <a href="#features">Features</a>
+                <a href="#pinch-points">Pinch Points</a>
+                <a href="#comparison">Why Us</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#onboard">Client Intake</a>
+            </nav>
+            <div class="nav-cta">
+                <a href="#onboard" class="btn btn-primary">Start 14-Day Free Trial</a>
+            </div>
+        </div>
+    </header>
 
-<section class="hero">
-  <div class="container">
-    <div class="hero-grid">
-      <div class="hero-text">
-        <div>
-          <h1>Marketing Socials<br><span class="accent">Affordably</span></h1>
-          <p>Professional social media management platform offering complete content creation, scheduling and posting services. Manage all your social platforms from one powerful dashboard.</p>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-container">
+            <div class="hero-badge">
+                <span class="slogan-text">"We don't just talk about Ai. We prove it, and we do!"</span>
+            </div>
+            <h1 class="hero-title">Probably the most powerful, and smart Social Media Management Platform!</h1>
+            <p class="hero-subtitle">Scale your brand visibility across Grimsby, Cleethorpes, and North East Lincolnshire. Publish custom post copy, branded graphics, and vertical video shorts with automated single-click client approval.</p>
+            
+            <div class="hero-actions">
+                <a href="#onboard" class="btn btn-hero">Claim Your 14-Day FREE Trial</a>
+                <span class="hero-guarantee">Trial registration disabled in this preview. Terms to be confirmed.</span>
+            </div>
         </div>
-        <div class="btn-group">
-          <a href="https://socials.mediamanagerpro.com/rsa5fc41b2c6704545f5b391c33ec85421c" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
-            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-            Start Free Trial
-          </a>
-          <a href="book-consultation.html" class="btn btn-outline-red btn-lg">
-            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 3 20 12 6 21 6 3"/></svg>
-            Book Consultation
-          </a>
-        </div>
-        <div class="stats">
-          <div class="stat-item"><div class="stat-value">10,000+</div><div class="stat-label">Businesses</div></div>
-          <div class="stat-item"><div class="stat-value">50,000+</div><div class="stat-label">Posts Managed</div></div>
-          <div class="stat-item"><div class="stat-value">8+</div><div class="stat-label">Platforms</div></div>
-        </div>
-      </div>
-      <div class="hero-img">
-        <img src="https://cdn.abacus.ai/images/ac9bf40d-6282-40de-8539-46919d29d09c.png" alt="MediaManagerPro Platform Dashboard" loading="eager">
-      </div>
-    </div>
-  </div>
-</section>
+    </section>
 
-<section class="section bg-gray">
-  <div class="container">
-    <div class="section-header">
-      <h2>Everything You Need for Social Media Success</h2>
-      <p>From scheduling to analytics, MediaManagerPro gives you the full toolkit to grow your presence across every platform.</p>
-    </div>
-    <div class="grid-3">
-      <div class="card card-center">
-        <div class="card-icon">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg>
+    <!-- Supported Social Platforms Bar -->
+    <section id="features" class="platforms-bar">
+        <div class="container text-center">
+            <p class="platforms-title">Seamless Integration Across All 8 Major Social Networks</p>
+            <div class="platforms-grid">
+                <div class="platform-card"><strong>Facebook</strong></div>
+                <div class="platform-card"><strong>Instagram</strong></div>
+                <div class="platform-card"><strong>Twitter / X</strong></div>
+                <div class="platform-card"><strong>LinkedIn</strong></div>
+                <div class="platform-card"><strong>YouTube</strong></div>
+                <div class="platform-card"><strong>Pinterest</strong></div>
+                <div class="platform-card"><strong>Google Business</strong></div>
+                <div class="platform-card"><strong>TikTok</strong></div>
+            </div>
         </div>
-        <h3>Smart Scheduling</h3>
-        <p>Plan and schedule posts weeks in advance across all your platforms from a single calendar view.</p>
-      </div>
-      <div class="card card-center">
-        <div class="card-icon">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
-        </div>
-        <h3>Content Creation</h3>
-        <p>AI-powered tools and professional templates to create engaging content that resonates with your audience.</p>
-      </div>
-      <div class="card card-center">
-        <div class="card-icon">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" x2="18" y1="20" y2="10"/><line x1="12" x2="12" y1="20" y2="4"/><line x1="6" x2="6" y1="20" y2="14"/></svg>
-        </div>
-        <h3>Analytics &amp; Reporting</h3>
-        <p>Track performance, understand your audience, and make data-driven decisions to boost your growth.</p>
-      </div>
-      <div class="card card-center">
-        <div class="card-icon">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-        </div>
-        <h3>Team Collaboration</h3>
-        <p>Invite your team, assign roles, and streamline approvals so everyone stays aligned and efficient.</p>
-      </div>
-      <div class="card card-center">
-        <div class="card-icon">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
-        </div>
-        <h3>8+ Platforms</h3>
-        <p>Manage Facebook, Instagram, Twitter, LinkedIn, TikTok, Pinterest, YouTube and more from one place.</p>
-      </div>
-      <div class="card card-center">
-        <div class="card-icon">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-        </div>
-        <h3>Reliable &amp; Secure</h3>
-        <p>99.9% uptime guarantee with enterprise-grade security to keep your accounts and data safe.</p>
-      </div>
-    </div>
-  </div>
-</section>
+    </section>
 
-<section class="cta-banner">
-  <div class="container">
-    <h2>Professional Social Media Management</h2>
-    <p>Join thousands of businesses using MediaManagerPro to grow their social media presence.</p>
-    <div class="btn-group" style="justify-content:center">
-      <a href="https://socials.mediamanagerpro.com/rsa5fc41b2c6704545f5b391c33ec85421c" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">Start Free Trial</a>
-      <a href="book-consultation.html" class="btn btn-outline-red btn-lg">Book Consultation</a>
-    </div>
-  </div>
-</section>
+    <!-- 6 Business Pinch Points & Video Guides -->
+    <section id="pinch-points" class="pinch-points-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Solving The 6 Core Social Media Pinch Points for SMEs</h2>
+                <p>Discover how our specialised media pipeline eliminates operational bottlenecks and boosts your local reach.</p>
+            </div>
 
-</main>
-<footer>
-  <div class="footer-inner">
-    <div class="footer-grid">
-      <div>
-        <div class="footer-logo">
-          <img src="images/logo.png" alt="MediaManagerPro">
+            <div class="video-grid">
+                <!-- Pinch Point 1 -->
+                <div class="video-card">
+                    <div class="video-wrapper">
+                        <div role="img" aria-label="Time Crunch Solution video awaiting approval">Time Crunch Solution<br>Video to be added</div>
+                    </div>
+                    <div class="video-body">
+                        <h3>1. Time Crunch & Content Overload</h3>
+                        <p>Eliminate hours of manual content generation with automated RSS syndication feeds and automated category queues.</p>
+                    </div>
+                </div>
+
+                <!-- Pinch Point 2 -->
+                <div class="video-card">
+                    <div class="video-wrapper">
+                        <div role="img" aria-label="Inconsistent Posting video awaiting approval">Inconsistent Posting<br>Video to be added</div>
+                    </div>
+                    <div class="video-body">
+                        <h3>2. Inconsistent Posting & Low Reach</h3>
+                        <p>Keep your social profiles active around the clock using network-specific AI send-time optimisation.</p>
+                    </div>
+                </div>
+
+                <!-- Pinch Point 3 -->
+                <div class="video-card">
+                    <div class="video-wrapper">
+                        <div role="img" aria-label="Quality Control Portal video awaiting approval">Quality Control Portal<br>Video to be added</div>
+                    </div>
+                    <div class="video-body">
+                        <h3>3. Quality Control & Brand Risk</h3>
+                        <p>Maintain 100% final sign-off authority through our centralised single-click client approval portal.</p>
+                    </div>
+                </div>
+
+                <!-- Pinch Point 4 -->
+                <div class="video-card">
+                    <div class="video-wrapper">
+                        <div role="img" aria-label="Social Inbox Chaos video awaiting approval">Social Inbox Chaos<br>Video to be added</div>
+                    </div>
+                    <div class="video-body">
+                        <h3>4. Missed Leads & Inbox Chaos</h3>
+                        <p>Capture customer inquiries instantly with unified Social Inbox monitoring across all 8 networks.</p>
+                    </div>
+                </div>
+
+                <!-- Pinch Point 5 -->
+                <div class="video-card">
+                    <div class="video-wrapper">
+                        <div role="img" aria-label="High Production Costs video awaiting approval">High Production Costs<br>Video to be added</div>
+                    </div>
+                    <div class="video-body">
+                        <h3>5. High Production & Creative Costs</h3>
+                        <p>Generate high-converting 9:16 vertical video shorts and custom branded graphics at a fraction of agency rates.</p>
+                    </div>
+                </div>
+
+                <!-- Pinch Point 6 -->
+                <div class="video-card">
+                    <div class="video-wrapper">
+                        <div role="img" aria-label="Campaign Complexity video awaiting approval">Campaign Complexity<br>Video to be added</div>
+                    </div>
+                    <div class="video-body">
+                        <h3>6. Campaign & Contest Complexity</h3>
+                        <p>Launch turnkey lead-generation sweepstakes, photo contests, and viral referral rewards effortlessly.</p>
+                    </div>
+                </div>
+            </div>
         </div>
-        <p class="footer-tagline">Marketing Socials Affordably — Professional social media management platform for businesses worldwide.</p>
-        <div class="footer-socials">
-          <a href="#" aria-label="Facebook"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
-          <a href="#" aria-label="Twitter"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg></a>
-          <a href="#" aria-label="LinkedIn"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg></a>
-          <a href="#" aria-label="Instagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></a>
+    </section>
+
+    <!-- Value for Money Comparison Table -->
+    <section id="comparison" class="comparison-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Proposed Value for Money Comparison</h2>
+                <p>Illustrative NotebookLM comparison for review. Competitor prices and plan limits have not yet been verified.</p>
+            </div>
+
+            <div class="table-responsive">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Feature / Metric</th>
+                            <th class="highlight-col">MediaManagerPro Grow</th>
+                            <th class="highlight-col">MediaManagerPro Thrive</th>
+                            <th>Legacy Platform A</th>
+                            <th>Legacy Platform B</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Monthly Price (ex VAT)</strong></td>
+                            <td class="highlight-col"><strong>£39.99 / mo</strong></td>
+                            <td class="highlight-col"><strong>£49.99 / mo</strong></td>
+                            <td>£99.00 / mo</td>
+                            <td>£199.00+ / mo</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Annual Upfront Savings</strong></td>
+                            <td class="highlight-col"><strong>10% Off (£35.99/mo)</strong></td>
+                            <td class="highlight-col"><strong>10% Off (£44.99/mo)</strong></td>
+                            <td>None / Minimal</td>
+                            <td>None / Minimal</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Social Profiles Included</strong></td>
+                            <td class="highlight-col"><strong>30 Profiles</strong></td>
+                            <td class="highlight-col"><strong>60 Profiles</strong></td>
+                            <td>10 Profiles</td>
+                            <td>20 Profiles</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Automated RSS Feeds</strong></td>
+                            <td class="highlight-col"><strong>20 Feeds</strong></td>
+                            <td class="highlight-col"><strong>100 Feeds</strong></td>
+                            <td>Add-on Extra</td>
+                            <td>Restricted</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Team User Accounts</strong></td>
+                            <td class="highlight-col"><strong>3 Users</strong></td>
+                            <td class="highlight-col"><strong>30 Users</strong></td>
+                            <td>1 User</td>
+                            <td>3 Users</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Monthly Lead Campaign Entries</strong></td>
+                            <td class="highlight-col"><strong>5,000 / mo</strong></td>
+                            <td class="highlight-col"><strong>100,000 / mo</strong></td>
+                            <td>Not Included</td>
+                            <td>Add-on Extra</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Single-Click Approval Portal</strong></td>
+                            <td class="highlight-col"><strong>Included</strong></td>
+                            <td class="highlight-col"><strong>Included</strong></td>
+                            <td>High Tier Only</td>
+                            <td>High Tier Only</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Contract Requirement</strong></td>
+                            <td class="highlight-col"><strong>No Contract</strong></td>
+                            <td class="highlight-col"><strong>No Contract</strong></td>
+                            <td>Annual Contract</td>
+                            <td>Annual Contract</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
         </div>
-      </div>
-      <div class="footer-col">
-        <h4>Quick Links</h4>
-        <ul>
-          <li><a href="about.html">About Us</a></li>
-          <li><a href="services.html">Services</a></li>
-          <li><a href="pricing.html">Pricing</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Services</h4>
-        <ul>
-          <li><span>Social Media Management</span></li>
-          <li><span>Content Creation</span></li>
-          <li><span>Scheduling &amp; Posting</span></li>
-          <li><span>Analytics &amp; Reporting</span></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Contact</h4>
-        <div class="footer-contact-item">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-          <span>info@mediamanagerpro.com</span>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Transparent Software & Managed Packages</h2>
+                <p>Proposed prices and package details for review, excluding VAT. Choose self-serve access or managed content support.</p>
+            </div>
+
+            <div class="pricing-grid">
+                <!-- Grow Plan -->
+                <div class="pricing-card">
+                    <div class="card-header">
+                        <h3>Grow Software Plan</h3>
+                        <div class="price">£39.99 <span>/ month ex VAT</span></div>
+                        <p class="annual-note">Save 10% ex VAT on annual subscriptions (£35.99/mo)</p>
+                    </div>
+                    <ul class="card-features">
+                        <li>30 Social Media Profiles</li>
+                        <li>20 Automated RSS News Feeds</li>
+                        <li>3 Team User Logins</li>
+                        <li>5,000 Monthly Campaign Entries</li>
+                        <li>Single-Click Approval Portal</li>
+                    </ul>
+                    <a href="#onboard" class="btn btn-outline">Start 14-Day Free Trial</a>
+                </div>
+
+                <!-- Thrive Plan -->
+                <div class="pricing-card featured">
+                    
+                    <div class="card-header">
+                        <h3>Thrive Software Plan</h3>
+                        <div class="price">£49.99 <span>/ month ex VAT</span></div>
+                        <p class="annual-note">Save 10% ex VAT on annual subscriptions (£44.99/mo)</p>
+                    </div>
+                    <ul class="card-features">
+                        <li>60 Social Media Profiles</li>
+                        <li>100 Automated RSS News Feeds</li>
+                        <li>30 Team User Logins</li>
+                        <li>100,000 Monthly Campaign Entries</li>
+                        <li>AI Writer Premium & Asset Analysis</li>
+                        <li>Full Viral Sweepstakes Suite</li>
+                    </ul>
+                    <a href="#onboard" class="btn btn-primary">Start 14-Day Free Trial</a>
+                </div>
+
+                <!-- Managed Starter -->
+                <div class="pricing-card">
+                    <div class="card-header">
+                        <h3>Starter Managed Package</h3>
+                        <div class="price">£199 <span>/ month ex VAT</span></div>
+                        <p class="annual-note">Done-For-You Content Management</p>
+                    </div>
+                    <ul class="card-features">
+                        <li>8 to 12 Custom Posts per Month</li>
+                        <li>Branded Visual Graphics</li>
+                        <li>RSS Automated Syndication</li>
+                        <li>Single-Click Client Approval</li>
+                        <li>Monthly Performance Reports</li>
+                    </ul>
+                    <a href="#onboard" class="btn btn-outline">Book Managed Setup</a>
+                </div>
+            </div>
         </div>
-        <div class="footer-contact-item">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-          <span>+44 7123 456789</span>
+    </section>
+
+    <!-- Embedded FormRobin Client Intake Form -->
+    <section id="onboard" class="intake-section">
+        <div class="container">
+            <div class="form-wrapper">
+                <div class="section-header">
+                    <h2>Client Strategy & Asset Setup Form</h2>
+                    <p>Try the draft form with fictional details only. This preview does not transmit or store information.</p>
+                </div>
+
+                <form id="intakeForm" class="intake-form" method="post">
+                    <div class="form-group">
+                        <label for="client_name">Full Name *</label>
+                        <input type="text" id="client_name" name="client_name" required placeholder="e.g. Sarah Jenkins">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="company_name">Company / Trading Name *</label>
+                        <input type="text" id="company_name" name="company_name" required placeholder="e.g. Grimsby Fresh Catch Ltd">
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group col-6">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required placeholder="sarah@example.co.uk">
+                        </div>
+                        <div class="form-group col-6">
+                            <label for="phone">Telephone Number *</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="+44 7700 900123">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="package_selected">Package Selected *</label>
+                        <select id="package_selected" name="package_selected" required>
+                            <option value="Self-Serve Thrive Plan (£49.99/mo)">Self-Serve Thrive Plan (£49.99 / month ex VAT)</option>
+                            <option value="Self-Serve Grow Plan (£39.99/mo)">Self-Serve Grow Plan (£39.99 / month ex VAT)</option>
+                            <option value="Starter Managed Package (£199/mo)">Starter Managed Package (£199 / month ex VAT)</option>
+                            <option value="Growth Managed Package (£399/mo)">Growth Managed Package (£399 / month ex VAT)</option>
+                            <option value="Pro Managed Package (£799/mo)">Pro Managed Package (£799 / month ex VAT)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Target Social Media Networks (Select all that apply) *</label>
+                        <div class="checkbox-grid">
+                            <label><input type="checkbox" name="social_platforms" value="Facebook" checked> Facebook</label>
+                            <label><input type="checkbox" name="social_platforms" value="Instagram" checked> Instagram</label>
+                            <label><input type="checkbox" name="social_platforms" value="Twitter / X"> Twitter / X</label>
+                            <label><input type="checkbox" name="social_platforms" value="LinkedIn" checked> LinkedIn</label>
+                            <label><input type="checkbox" name="social_platforms" value="YouTube"> YouTube</label>
+                            <label><input type="checkbox" name="social_platforms" value="Pinterest"> Pinterest</label>
+                            <label><input type="checkbox" name="social_platforms" value="Google Business Profile" checked> Google Business Profile</label>
+                            <label><input type="checkbox" name="social_platforms" value="TikTok"> TikTok</label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="key_offers">Core Offers & Business Details</label>
+                        <textarea id="key_offers" name="key_offers" rows="3" placeholder="Describe your key products, promotions, or target audience in North East Lincolnshire..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-hero btn-block">Test Onboarding Form</button>
+                    <div id="formResponse" class="form-response" role="status" aria-live="polite"></div>
+                </form>
+            </div>
         </div>
-        <div class="footer-contact-item">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
-          <span>London, UK</span>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p>&copy; 2026 MediaManagerPro.com. All Rights Reserved. Owned and operated by AiConsultancy.org.uk (Mark Fenty).</p>
+            <p>Support: <a href="#onboard">Support@MediaManagerPro.com</a> | Local Support: Grimsby & Cleethorpes, UK.</p>
         </div>
-        <ul style="margin-top:12px">
-          <li><a href="terms.html">Terms of Service</a></li>
-          <li><a href="privacy.html">Privacy Policy</a></li>
-          <li><a href="help.html">Help Center</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <div class="sister-sites">
-        <p>Sister Websites:</p>
-        <div class="sister-sites-links">
-          <a href="https://aitasknavigator.com">AiTaskNavigator</a>
-          <a href="https://aicloneexpert.com">AiCloneExpert</a>
-          <a href="https://aiconsultancy.netlify.app">AI Consultancy UK</a>
-        </div>
-      </div>
-      <p>&copy; 2025 MediaManagerPro. All rights reserved.</p>
-    </div>
-  </div>
-</footer>
+    </footer>
+
+    <script>document.getElementById('intakeForm').addEventListener('submit',function(e){e.preventDefault();const output=document.getElementById('formResponse');if(!this.querySelector('input[name="social_platforms"]:checked')){output.textContent='Please select at least one social network.';return;}output.textContent='Test completed. No details were sent, stored or submitted to the live system.';});</script>
 </body>
 </html>
