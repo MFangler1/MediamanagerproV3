@@ -726,6 +726,36 @@ section[id]{scroll-margin-top:120px}
 .pinch-tag{background:#f5fbfcf5;color:#173d49;box-shadow:0 3px 14px #0b28352a;border:1px solid #d4e6ed}
 .pinch-tag .point-number,.video-card:nth-child(even) .pinch-tag .point-number{color:#005994}
 
+
+/* Featured AI audit: editorial photography and verified free snapshot benefits */
+.audit-discovery-grid{display:grid;gap:22px;max-width:1120px;margin:0 auto}
+.audit-feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);overflow:hidden;background:#fff;border:1px solid #c7dfe9;border-radius:22px;box-shadow:0 16px 45px #00599412}
+.audit-photo{position:relative;min-height:440px;overflow:hidden;background:#e4f1f4}
+.audit-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center;transition:transform .6s ease}
+.audit-feature:hover .audit-photo img{transform:scale(1.035)}
+.audit-photo-label{position:absolute;left:50%;bottom:20px;transform:translateX(-50%);width:max-content;max-width:calc(100% - 24px);display:flex;align-items:center;justify-content:center;gap:8px;color:#005994;background:#fbfefff2;border:1px solid #d4e6ed;padding:10px 15px;border-radius:999px;font-size:13px;font-weight:700;text-align:center;box-shadow:0 6px 18px #163d4920}
+.audit-dot{width:9px;height:9px;border-radius:50%;background:#008080;flex:0 0 auto}
+.audit-copy{padding:clamp(25px,4vw,48px);text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.audit-kicker{font-size:clamp(17px,2vw,22px);font-weight:800;color:#005994;line-height:1.2;letter-spacing:.015em;margin-bottom:12px}
+.audit-copy h3{color:#173d49;font-size:clamp(29px,3.4vw,44px);line-height:1.16;letter-spacing:-.03em;margin:0 0 16px}
+.audit-copy>p:not(.audit-note){font-size:16px;line-height:1.55;color:#365661;max-width:525px}
+.audit-benefits{list-style:none;display:grid;gap:9px;width:max-content;max-width:100%;margin:20px auto 22px;text-align:left;color:#254b57;font-size:15px;font-weight:600}
+.audit-benefits li{display:flex;align-items:flex-start;gap:9px;line-height:1.4}
+.audit-benefits li>span{display:grid;place-items:center;flex:0 0 21px;width:21px;height:21px;background:#e4f3ef;color:#005959;border-radius:50%;font-weight:800}
+.audit-slogan{font-size:15px;line-height:1.5;color:#365661;margin-bottom:20px}
+.audit-slogan strong{font-size:19px;color:#005959}
+.audit-cta{max-width:100%;white-space:normal;background:#008080;color:#fff;padding:15px 20px;font-size:16px}
+.audit-cta:hover{background:#005959;color:#fff}
+.audit-copy .audit-note{font-size:12px;color:#49636c;margin-top:10px;line-height:1.45}
+.discovery-chat{text-align:center;display:flex;flex-direction:column;align-items:center}
+.discovery-chat p{max-width:610px;text-align:center}
+@media(max-width:760px){.audit-feature{grid-template-columns:1fr}.audit-photo{min-height:0;aspect-ratio:3/2}.audit-copy{padding:27px 22px 30px}.audit-photo-label{bottom:12px}.audit-copy h3{font-size:30px}.audit-benefits{font-size:14px;gap:8px}}
+@media(prefers-reduced-motion:reduce){.audit-feature:hover .audit-photo img{transform:none}}
+
+
+/* Keep short promotional labels on one line while allowing longer copy to wrap. */
+.audit-kicker{white-space:nowrap;font-size:clamp(16px,2vw,22px)}
+.trial-promo-copy>strong{white-space:nowrap}
 </style>
 </head>
 <body>
@@ -743,7 +773,7 @@ section[id]{scroll-margin-top:120px}
                 <a href="#comparison">Ways to work</a>
                 <a href="#pricing">Pricing</a>
                 <a href="#onboard">Client intake</a>
-                <a href="#discovery">Free assessment</a>
+                <a href="#discovery">FREE assessment</a>
             </nav>
             <div class="nav-cta">
                 <a href="https://socials.mediamanagerpro.com/rsa5fc41b2c6704545f5b391c33ec85421c" target="_blank" rel="noopener noreferrer" class="btn btn-primary">FREE 14 Day trial ↗</a>
@@ -760,9 +790,9 @@ section[id]{scroll-margin-top:120px}
           <p class="hero-subtitle">Be seen. Stay remembered. Take control of your social media with a single platform and the option of managed content support.</p>
           <div class="hero-actions">
             <a href="#pricing" class="btn btn-hero">Explore proposed plans <span aria-hidden="true">↗</span></a>
-            <a href="#discovery" class="btn btn-hero secondary-hero">Book a free chat</a>
+            <a href="#discovery" class="btn btn-hero secondary-hero">Book a FREE chat</a>
           </div>
-          <a href="https://socials.mediamanagerpro.com/rsa5fc41b2c6704545f5b391c33ec85421c" target="_blank" rel="noopener noreferrer" class="trial-promo trial-promo-hero" aria-label="Start your FREE 14 Day trial on the external registration page (opens in a new tab)"><span class="trial-promo-copy"><strong>FREE 14 Day trial</strong><span>No obligation trial (No card required)</span><span class="trial-slogan">Managing Socials...Affordably!</span></span><span class="trial-action">Start your free trial <span aria-hidden="true">↗</span></span></a>
+          <a href="https://socials.mediamanagerpro.com/rsa5fc41b2c6704545f5b391c33ec85421c" target="_blank" rel="noopener noreferrer" class="trial-promo trial-promo-hero" aria-label="Start your FREE 14 Day trial on the external registration page (opens in a new tab)"><span class="trial-promo-copy"><strong>FREE 14 Day trial</strong><span>No obligation trial (No card required)</span><span class="trial-slogan">Managing Socials...Affordably!</span></span><span class="trial-action">Start your FREE trial <span aria-hidden="true">↗</span></span></a>
           <div class="hero-brand-rule"><span>We don’t just talk about Ai.<br><strong>We prove it, and we do!</strong></span></div>
         </div>
         <div class="hero-media" aria-label="Illustrative social media content examples">
@@ -850,7 +880,7 @@ section[id]{scroll-margin-top:120px}
           <article class="offer-card"><h3>Get help with content and marketing</h3><p>A managed package combines platform access with an agreed content plan and approval process. Tell us what your business needs.</p><a href="#pricing" class="btn btn-primary">Explore managed support</a></article>
         </div>
         <p class="review-note">Competitor comparisons will be added only after UK prices and feature limits have been verified. All package contents below remain proposals.</p>
-        <a href="https://socials.mediamanagerpro.com/rsa5fc41b2c6704545f5b391c33ec85421c" target="_blank" rel="noopener noreferrer" class="trial-promo trial-promo-wide" aria-label="Start your FREE 14 Day trial on the external registration page (opens in a new tab)"><span class="trial-promo-copy"><strong>FREE 14 Day trial</strong><span>No obligation trial (No card required)</span><span class="trial-slogan">Managing Socials...Affordably!</span></span><span class="trial-action">Start your free trial <span aria-hidden="true">↗</span></span></a>
+        <a href="https://socials.mediamanagerpro.com/rsa5fc41b2c6704545f5b391c33ec85421c" target="_blank" rel="noopener noreferrer" class="trial-promo trial-promo-wide" aria-label="Start your FREE 14 Day trial on the external registration page (opens in a new tab)"><span class="trial-promo-copy"><strong>FREE 14 Day trial</strong><span>No obligation trial (No card required)</span><span class="trial-slogan">Managing Socials...Affordably!</span></span><span class="trial-action">Start your FREE trial <span aria-hidden="true">↗</span></span></a>
       </div>
     </section>
 
@@ -916,7 +946,7 @@ section[id]{scroll-margin-top:120px}
                     <a href="#onboard" class="btn btn-outline" data-plan="Starter Managed Package (£199/mo)">Test managed selection</a>
                 </div>
             </div>
-            <a href="https://socials.mediamanagerpro.com/rsa5fc41b2c6704545f5b391c33ec85421c" target="_blank" rel="noopener noreferrer" class="trial-promo trial-promo-wide" aria-label="Start your FREE 14 Day trial on the external registration page (opens in a new tab)"><span class="trial-promo-copy"><strong>FREE 14 Day trial</strong><span>No obligation trial (No card required)</span><span class="trial-slogan">Managing Socials...Affordably!</span></span><span class="trial-action">Start your free trial <span aria-hidden="true">↗</span></span></a>
+            <a href="https://socials.mediamanagerpro.com/rsa5fc41b2c6704545f5b391c33ec85421c" target="_blank" rel="noopener noreferrer" class="trial-promo trial-promo-wide" aria-label="Start your FREE 14 Day trial on the external registration page (opens in a new tab)"><span class="trial-promo-copy"><strong>FREE 14 Day trial</strong><span>No obligation trial (No card required)</span><span class="trial-slogan">Managing Socials...Affordably!</span></span><span class="trial-action">Start your FREE trial <span aria-hidden="true">↗</span></span></a>
         </div>
     </section>
 
@@ -991,13 +1021,29 @@ section[id]{scroll-margin-top:120px}
 
     <section id="discovery" class="discovery-section">
       <div class="container">
-        <div class="section-header"><span class="eyebrow">Your next step starts here</span><h2>Don’t let another week go quiet.</h2><p>Start with a free assessment, or talk to us about where AI and social marketing could help your business.</p></div>
-        <div class="offer-grid">
-          <article class="offer-card"><h3>Free AI business assessment</h3><p>Explore where AI, automation and better systems may save time and improve your business.</p><a class="btn btn-outline" href="https://aiautomation.aiconsultancy.org.uk/" target="_blank" rel="noopener noreferrer">View AI assessment</a></article>
-          <article class="offer-card"><h3>Free 15-minute social media audit chat</h3><p>Discuss your current social channels, posting routine, budget and pain points.</p><a class="btn btn-primary" href="https://tidycal.com/markfenty/15-minute-meeting-1vrxkdd-1xowgdy-m48w8jn" target="_blank" rel="noopener noreferrer">View booking options</a></article>
+        <div class="section-header"><span class="eyebrow">Your next step starts here</span><h2>Don’t let another week go quiet.</h2><p>Start with a FREE assessment, or talk to us about where AI and social marketing could help your business.</p></div>
+        <div class="audit-discovery-grid">
+          <article class="audit-feature" id="ai-business-audit">
+            <div class="audit-photo"><img src="/assets/v3-media/ai-business-audit.webp?v=20261222" alt="A small business owner and consultant reviewing practical AI automation opportunities together" width="1000" height="667" loading="lazy" decoding="async"><span class="audit-photo-label"><span class="audit-dot" aria-hidden="true"></span> Discover your AI opportunities</span></div>
+            <div class="audit-copy">
+              <span class="audit-kicker">FREE AI Business Audit</span>
+              <h3>Where could AI save your business time?</h3>
+              <p>Answer 10 quick questions in around three minutes to discover how AI and automation could help your business.</p>
+              <ul class="audit-benefits">
+                <li><span aria-hidden="true">✓</span>Your personalised AI readiness score</li>
+                <li><span aria-hidden="true">✓</span>Your top 3 automation opportunities</li>
+                <li><span aria-hidden="true">✓</span>A practical automation example</li>
+                <li><span aria-hidden="true">✓</span>Estimated time savings</li>
+              </ul>
+              <div class="audit-slogan">We don’t just talk about Ai.<br><strong>We prove it, and we do!</strong></div>
+              <a class="btn btn-primary audit-cta" href="https://aiautomation.aiconsultancy.org.uk/" target="_blank" rel="noopener noreferrer">Get my FREE AI business audit <span aria-hidden="true">↗</span></a>
+              <p class="audit-note">FREE snapshot. An optional full AI report is available separately for a fee.</p>
+            </div>
+          </article>
+          <article class="offer-card discovery-chat"><h3>FREE 15-minute social media audit chat</h3><p>Discuss your current social channels, posting routine, budget and pain points.</p><a class="btn btn-primary" href="https://tidycal.com/markfenty/15-minute-meeting-1vrxkdd-1xowgdy-m48w8jn" target="_blank" rel="noopener noreferrer">View booking options</a></article>
         </div>
         <p class="review-note">These links open separate existing public services in a new tab. Do not submit fictional bookings or personal details during website testing.</p>
-        <a href="https://socials.mediamanagerpro.com/rsa5fc41b2c6704545f5b391c33ec85421c" target="_blank" rel="noopener noreferrer" class="trial-promo trial-promo-wide" aria-label="Start your FREE 14 Day trial on the external registration page (opens in a new tab)"><span class="trial-promo-copy"><strong>FREE 14 Day trial</strong><span>No obligation trial (No card required)</span><span class="trial-slogan">Managing Socials...Affordably!</span></span><span class="trial-action">Start your free trial <span aria-hidden="true">↗</span></span></a>
+        <a href="https://socials.mediamanagerpro.com/rsa5fc41b2c6704545f5b391c33ec85421c" target="_blank" rel="noopener noreferrer" class="trial-promo trial-promo-wide" aria-label="Start your FREE 14 Day trial on the external registration page (opens in a new tab)"><span class="trial-promo-copy"><strong>FREE 14 Day trial</strong><span>No obligation trial (No card required)</span><span class="trial-slogan">Managing Socials...Affordably!</span></span><span class="trial-action">Start your FREE trial <span aria-hidden="true">↗</span></span></a>
       </div>
     </section>
     <!-- Footer -->
