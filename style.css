@@ -825,3 +825,7 @@ footer {
 
 /* Approved concept C branding */
 .logo img{height:auto;width:245px;max-width:100%}.footer-logo img{height:auto;width:230px;filter:none;max-width:100%}
+
+/* Approved 2027 V3 action button treatment. */
+:is(.btn,.menu-toggle){border-radius:8px;background:#005994;color:#fff;border-color:#005994}
+:is(.btn,.menu-toggle):is(:hover,:focus-visible){background:#003c63;color:#fff;border-color:#003c63}
