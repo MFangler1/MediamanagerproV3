@@ -841,6 +841,38 @@ section[id]{scroll-margin-top:120px}
 @media(max-width:760px){.audit-feature{grid-template-columns:minmax(0,1fr)}.audit-copy,.audit-photo,.audit-cta{min-width:0}.audit-cta{flex-wrap:wrap}}
 @media(max-width:420px){.nav-js .nav-container .nav-menu-toggle{padding:8px}}
 @media(max-width:360px){:is(.hero-actions .btn.btn-hero,.trial-promo-hero .trial-action){width:min(100%,239px);padding-inline:5px}}
+
+/* Four original, branded benefit panels and accessible feature navigation. */
+.benefits-section{padding:clamp(54px,7vw,90px) 0;background:linear-gradient(140deg,#f5fbfc,#eaf4fa)}
+.benefit-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;max-width:1060px;margin:0 auto}
+.benefit-card{display:flex;flex-direction:column;min-width:0;background:#fff;border:1px solid #cce2e9;border-radius:18px;overflow:hidden;box-shadow:0 8px 25px #0059940d;scroll-margin-top:135px;transition:box-shadow .24s,transform .24s}
+.benefit-card:hover{box-shadow:0 14px 30px #00599424;transform:translateY(-3px)}
+.benefit-visual{display:grid;place-items:center;background:linear-gradient(130deg,#e0f3f1,#e7f1f9);padding:16px 14px 9px;border-bottom:1px solid #d6e9ed}
+.benefit-visual svg{display:block;width:min(100%,390px);height:auto}
+.benefit-copy{display:flex;flex-direction:column;align-items:center;flex:1;padding:24px clamp(16px,3vw,32px) 28px;text-align:center}
+.benefit-copy h3{color:#fff;background:#008080;border-radius:8px;display:flex;align-items:center;justify-content:center;min-height:44px;padding:8px 16px;font-size:clamp(15px,1.65vw,20px);font-weight:700;line-height:1.35;margin:0 0 16px;transition:background-color .24s}
+.benefit-copy h3:hover{background:#005994}
+.benefit-copy .benefit-hook{color:#005994;font-size:clamp(21px,2.5vw,30px);line-height:1.22;font-weight:700;margin:0 0 12px}
+.benefit-copy p{color:#365661;font-size:16px;line-height:1.55;margin:0 0 18px;max-width:440px}
+.benefit-copy ul{display:grid;gap:9px;list-style:none;text-align:center;margin:0;padding:0;width:100%;max-width:445px;color:#254b57;font-size:15px;line-height:1.45}
+.benefit-copy li{padding:9px 10px;background:#f3f9fa;border-radius:8px}
+.benefit-copy li::before{content:"✓ ";color:#008080;font-weight:800}
+.benefit-cta{text-align:center;max-width:720px;margin:28px auto 0}
+.benefit-cta p{font-size:14px;line-height:1.5;color:#365661;margin:0 0 14px}
+.feature-menu{position:relative;min-width:0}
+.feature-menu summary{display:flex;align-items:center;justify-content:center;gap:6px;list-style:none;cursor:pointer;color:#284542;white-space:nowrap;font-size:13px;font-weight:600;letter-spacing:.01em;padding:9px 0;transition:color .2s,transform .2s}
+.feature-menu summary::-webkit-details-marker{display:none}
+.feature-menu summary:hover,.feature-menu summary:focus-visible,.feature-menu[open] summary{color:#005994}
+.feature-chevron{width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .2s}
+.feature-menu[open] .feature-chevron{transform:rotate(225deg) translate(-2px,-2px)}
+.feature-menu-panel{position:absolute;top:100%;left:0;z-index:20;min-width:240px;background:#fff;border:1px solid #cce2e9;border-radius:10px;padding:7px;box-shadow:0 12px 30px #092f3c22}
+.feature-menu-panel a{display:block;padding:10px 12px!important;border-radius:7px;white-space:normal!important;animation:none!important}
+.feature-menu-panel a:is(:hover,:focus-visible){background:#eaf4fa;transform:none}
+.feature-menu-panel a::after{display:none}
+@media(max-width:1120px){.nav-js .feature-menu{grid-column:1/-1}.nav-js .feature-menu summary{justify-content:space-between;padding:13px 14px;border-radius:8px;font-size:15px;min-height:44px}.nav-js .feature-menu[open] summary{background:#eaf4fa}.nav-js .feature-menu-panel{position:static;min-width:0;box-shadow:none;margin:4px 0 8px;padding:3px 7px}.nav-js .navbar.nav-open .nav-links{max-height:calc(100dvh - 100px);overflow:auto}}
+@media(max-width:720px){.benefit-grid{grid-template-columns:minmax(0,1fr)}.benefit-copy{padding:22px 16px 26px}.benefit-card{scroll-margin-top:110px}}
+@media(prefers-reduced-motion:reduce){.benefit-card,.benefit-copy h3,.feature-menu summary,.feature-chevron{transition:none}.benefit-card:hover{transform:none}}
+
 </style>
 </head>
 <body>
@@ -852,7 +884,7 @@ section[id]{scroll-margin-top:120px}
             <a href="#" class="logo" aria-label="MediaManagerPro.com home"><img class="brand-logo" src="/assets/brand-c/logo-standard-revised.svg?v=20261222" alt="MediaManagerPro — Managing your socials...Affordably" width="1150" height="264"></a>
             <button type="button" class="nav-menu-toggle" aria-controls="mmp-main-navigation" aria-expanded="false"><span class="menu-lines" aria-hidden="true"><i></i><i></i><i></i></span><span class="nav-menu-text">Menu</span></button>
             <nav id="mmp-main-navigation" class="nav-links" aria-label="Main navigation">
-                <a href="#features">Features</a>
+                <details class="feature-menu"><summary>Features <span aria-hidden="true" class="feature-chevron"></span></summary><div class="feature-menu-panel"><a href="#features">Supported social networks</a><a href="#platform-benefits">All platform benefits</a><a href="#social-publishing">Social publishing</a><a href="#user-generated-content">User-generated content</a><a href="#social-media-campaigns">Social media campaigns</a><a href="#social-analytics">Social analytics</a></div></details>
                 <a href="#pinch-points">Pinch points</a>
                 <a href="#automation">Automation</a>
                 <a href="#comparison">Ways to work</a>
@@ -918,6 +950,32 @@ section[id]{scroll-margin-top:120px}
                 <a class="platform-card" href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="TikTok (opens in a new tab)"><span class="platform-icon"><svg aria-hidden="true" focusable="false" width="40" height="40" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill="#111111" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></span><strong>TikTok</strong></a>
             </div>
         </div>
+      <div class="section-brand-signoff"><a href="http://AiConsultancy.org.uk" target="_blank" rel="noopener noreferrer">We don’t just talk about Ai. <strong>We prove it, and we do!</strong></a></div>
+    </section>
+
+
+    <!-- Original MediaManagerPro platform benefit illustrations and copy -->
+    <section id="platform-benefits" class="benefits-section" aria-labelledby="benefits-title">
+      <div class="container">
+        <div class="section-header"><span class="eyebrow section-label">Discover the platform benefits</span><h2 id="benefits-title">More than a social media scheduler.<br>Four ways to grow your business.</h2><p>Bring publishing, customer content, interactive campaigns and meaningful reporting together with MediaManagerPro.</p></div>
+        <div class="benefit-grid"><article id="social-publishing" class="benefit-card" aria-labelledby="social-publishing-title">
+  <div class="benefit-visual"><svg viewBox="0 0 410 182" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect x="82" y="20" width="246" height="142" rx="13" fill="#fff" stroke="#a9cbdb" stroke-width="2"/><path d="M82 53h246" stroke="#a9cbdb" stroke-width="2"/><path d="M117 12v22M294 12v22" stroke="#005994" stroke-width="8" stroke-linecap="round"/><g fill="#e0f2f3"><rect x="99" y="65" width="34" height="20" rx="5"/><rect x="142" y="65" width="34" height="20" rx="5"/><rect x="185" y="65" width="34" height="20" rx="5"/><rect x="228" y="65" width="34" height="20" rx="5"/><rect x="271" y="65" width="34" height="20" rx="5"/><rect x="99" y="92" width="34" height="20" rx="5"/><rect x="142" y="92" width="34" height="20" rx="5"/><rect x="185" y="92" width="34" height="20" rx="5"/><rect x="228" y="92" width="34" height="20" rx="5"/><rect x="271" y="92" width="34" height="20" rx="5"/><rect x="99" y="119" width="34" height="20" rx="5"/><rect x="142" y="119" width="34" height="20" rx="5"/><rect x="185" y="119" width="34" height="20" rx="5"/><rect x="228" y="119" width="34" height="20" rx="5"/><rect x="271" y="119" width="34" height="20" rx="5"/></g><g fill="#008080"><rect x="99" y="65" width="34" height="20" rx="5"/><rect x="185" y="92" width="34" height="20" rx="5"/><rect x="271" y="119" width="34" height="20" rx="5"/></g><circle cx="327" cy="133" r="31" fill="#005994"/><path d="m312 133 10 10 18-21" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></div>
+  <div class="benefit-copy"><h3 id="social-publishing-title">Social publishing</h3><p class="benefit-hook">Stop juggling social accounts.</p><p>Plan ahead, stay visible and spend less time switching between platforms.</p><ul><li>Plan and queue posts in one content calendar.</li><li>Preview and adapt content for each of the eight supported networks.</li><li>Automatically recycle evergreen posts and share RSS updates.</li><li>Prepare content in bulk, with team permissions and approval controls.</li><li>Use AI-assisted writing where included in your plan.</li></ul></div>
+</article>
+<article id="user-generated-content" class="benefit-card" aria-labelledby="user-generated-content-title">
+  <div class="benefit-visual"><svg viewBox="0 0 410 182" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect x="67" y="35" width="162" height="121" rx="13" fill="#fff" stroke="#a9cbdb" stroke-width="2"/><rect x="80" y="48" width="136" height="77" rx="7" fill="#d4edf1"/><circle cx="180" cy="69" r="12" fill="#008080"/><path d="m80 112 37-38 31 30 21-15 47 36H80Z" fill="#005994"/><path d="M84 139h73" stroke="#8ac5cb" stroke-width="6" stroke-linecap="round"/><rect x="207" y="17" width="129" height="105" rx="13" fill="#fff" stroke="#a9cbdb" stroke-width="2"/><rect x="220" y="30" width="103" height="57" rx="7" fill="#005994"/><path d="m263 43 29 15-29 15Z" fill="#fff"/><path d="M222 101h67" stroke="#8ac5cb" stroke-width="6" stroke-linecap="round"/><path d="M249 127h79v24h-31l-15 14v-14h-33z" fill="#008080"/><path d="M260 139h54" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg></div>
+  <div class="benefit-copy"><h3 id="user-generated-content-title">User-generated content</h3><p class="benefit-hook">Let customers tell your story.</p><p>Build confidence with genuine experiences from the people who know your business.</p><ul><li>Invite customers to submit photos, videos and written experiences.</li><li>Collect reviews, testimonials and product stories.</li><li>Moderate submissions before sharing approved content.</li><li>Showcase permissioned customer content across social channels and your website.</li><li>Connect eligible email or CRM tools to organise contacts.</li></ul></div>
+</article>
+<article id="social-media-campaigns" class="benefit-card" aria-labelledby="social-media-campaigns-title">
+  <div class="benefit-visual"><svg viewBox="0 0 410 182" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect x="80" y="26" width="250" height="135" rx="14" fill="#fff" stroke="#a9cbdb" stroke-width="2"/><path d="M80 55h250" stroke="#a9cbdb" stroke-width="2"/><circle cx="95" cy="41" r="4" fill="#008080"/><circle cx="108" cy="41" r="4" fill="#80c4c9"/><rect x="96" y="68" width="105" height="78" rx="9" fill="#e3f3f4"/><rect x="119" y="95" width="59" height="36" rx="3" fill="#005994"/><rect x="114" y="86" width="69" height="13" rx="3" fill="#008080"/><path d="M149 86v45" stroke="#fff" stroke-width="5"/><path d="M149 86c-26 0-30-22-16-20 8 1 16 20 16 20s7-19 15-20c14-2 10 20-15 20Z" fill="none" stroke="#008080" stroke-width="4"/><path d="M216 81h94M216 98h70" stroke="#90bdcd" stroke-width="7" stroke-linecap="round"/><rect x="214" y="113" width="99" height="30" rx="6" fill="#008080"/><path d="m249 129 9 6 17-13" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+  <div class="benefit-copy"><h3 id="social-media-campaigns-title">Social media campaigns</h3><p class="benefit-hook">Give your audience a reason to act.</p><p>Move beyond everyday posts with interactive promotions designed to encourage participation.</p><ul><li>Create prize draws, photo and video competitions, and referral promotions.</li><li>Build branded signup pages and offer campaigns using templates.</li><li>Collect entries and leads; configure approvals and campaign rules.</li><li>Use duplicate-entry and suspicious-activity safeguards.</li><li>Compare campaign variations to learn which approach performs better.</li></ul></div>
+</article>
+<article id="social-analytics" class="benefit-card" aria-labelledby="social-analytics-title">
+  <div class="benefit-visual"><svg viewBox="0 0 410 182" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect x="70" y="19" width="270" height="146" rx="13" fill="#fff" stroke="#a9cbdb" stroke-width="2"/><path d="M70 47h270" stroke="#a9cbdb" stroke-width="2"/><path d="M89 32h68" stroke="#005994" stroke-width="6" stroke-linecap="round"/><rect x="90" y="63" width="78" height="83" rx="6" fill="#e3f3f4"/><rect x="103" y="105" width="12" height="29" rx="3" fill="#8ac5cb"/><rect x="123" y="88" width="12" height="46" rx="3" fill="#008080"/><rect x="143" y="73" width="12" height="61" rx="3" fill="#005994"/><path d="M186 134H322M186 105H322M186 76H322" stroke="#d6e6eb" stroke-width="2"/><path d="m187 124 25-21 25 9 26-35 26 10 27-23" fill="none" stroke="#008080" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="316" cy="64" r="6" fill="#005994"/></svg></div>
+  <div class="benefit-copy"><h3 id="social-analytics-title">Social analytics</h3><p class="benefit-hook">Know what is worth repeating.</p><p>See which activity attracts attention and understand its business value, not just likes.</p><ul><li>Review performance by network, post, video and campaign.</li><li>Identify stronger content topics and promising posting times.</li><li>Measure clicks, engagement and campaign conversions.</li><li>Track attributable enquiries and sales when tracking is correctly configured.</li><li>Find brand advocates and compare results using visual reports.</li></ul></div>
+</article></div>
+        <div class="benefit-cta"><p>Explore these platform capabilities in GROW IT and THRIVE IT. Specific features, usage limits and integrations depend on your selected package and configuration.</p><a class="btn btn-primary" href="#pricing">Compare our software plans</a></div>
+      </div>
       <div class="section-brand-signoff"><a href="http://AiConsultancy.org.uk" target="_blank" rel="noopener noreferrer">We don’t just talk about Ai. <strong>We prove it, and we do!</strong></a></div>
     </section>
 
@@ -1150,11 +1208,11 @@ section[id]{scroll-margin-top:120px}
 
     <script>
 (function(){var header=document.querySelector('.navbar'),button=document.querySelector('.nav-menu-toggle'),nav=document.querySelector('#mmp-main-navigation');if(!header||!button||!nav)return;document.documentElement.classList.add('nav-js');
-function setOpen(open){header.classList.toggle('nav-open',open);button.setAttribute('aria-expanded',String(open));button.querySelector('.nav-menu-text').textContent=open?'Close':'Menu';}
+var featureMenu=nav.querySelector('.feature-menu');function setOpen(open){if(!open&&featureMenu)featureMenu.open=false;header.classList.toggle('nav-open',open);button.setAttribute('aria-expanded',String(open));button.querySelector('.nav-menu-text').textContent=open?'Close':'Menu';}
 button.addEventListener('click',function(){setOpen(button.getAttribute('aria-expanded')!=='true');});
 nav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){setOpen(false);});});
-document.addEventListener('keydown',function(e){if(e.key==='Escape'&&button.getAttribute('aria-expanded')==='true'){setOpen(false);button.focus();}});
-document.addEventListener('click',function(e){if(button.getAttribute('aria-expanded')==='true'&&!header.contains(e.target))setOpen(false);});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&featureMenu&&featureMenu.open){featureMenu.open=false;featureMenu.querySelector('summary').focus();}else if(e.key==='Escape'&&button.getAttribute('aria-expanded')==='true'){setOpen(false);button.focus();}});
+document.addEventListener('click',function(e){if(featureMenu&&featureMenu.open&&!featureMenu.contains(e.target))featureMenu.open=false;if(button.getAttribute('aria-expanded')==='true'&&!header.contains(e.target))setOpen(false);});
 window.addEventListener('resize',function(){if(window.innerWidth>1120)setOpen(false);});
 if('IntersectionObserver' in window){var links=Array.from(nav.querySelectorAll('a'));var targets=links.map(function(a){return document.querySelector(a.hash);}).filter(Boolean);var observer=new IntersectionObserver(function(entries){entries.forEach(function(entry){if(entry.isIntersecting){links.forEach(function(a){if(a.hash==='#'+entry.target.id)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');});}});},{rootMargin:'-20% 0px -60% 0px',threshold:0});targets.forEach(function(el){observer.observe(el);});}
 })();
