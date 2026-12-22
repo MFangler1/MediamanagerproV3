@@ -7,9 +7,9 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 :root {
-  --blue: #2563eb;
-  --blue-dark: #1d4ed8;
-  --blue-light: #eff6ff;
+  --blue: #005994;
+  --blue-dark: #003c63;
+  --blue-light: #e5f1f8;
   --red: #dc2626;
   --red-light: #fef2f2;
   --gray-900: #111827;
@@ -701,7 +701,7 @@ footer {
 .footer-logo img {
   height: 40px;
   width: auto;
-  filter: brightness(0) invert(1);
+  filter: none;
   margin-bottom: 14px;
 }
 
@@ -822,3 +822,6 @@ footer {
 @media (min-width: 769px) {
   .mobile-menu { display: none !important; }
 }
+
+/* Approved concept C branding */
+.logo img{height:auto;width:245px;max-width:100%}.footer-logo img{height:auto;width:230px;filter:none;max-width:100%}
