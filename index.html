@@ -876,6 +876,23 @@ section[id]{scroll-margin-top:120px}
 
 /* Consistent approved teal for the main editorial headlines. */
 .hero .hero-title,.hero .hero-title .hero-title-line,.section-header h2,.automation-section .section-header h2{color:#008080}
+
+/* Two colour-matched platform tiers, with reserved space for managed counterparts. */
+#pricing .pricing-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;max-width:1060px;margin:0 auto}
+#pricing .platform-plan{--plan-colour:#008080;--plan-tint:#e8f6f2;--plan-border:#aad9cd;background:linear-gradient(180deg,var(--plan-tint),#fff);border:2px solid var(--plan-colour);color:#143c49;min-width:0}
+#pricing .thrive-plan{--plan-colour:#005994;--plan-tint:#e7f1fa;--plan-border:#b5d5ed}
+#pricing .platform-plan .software-plan-name{font-size:clamp(32px,4vw,48px);font-weight:800;line-height:1.12;letter-spacing:.025em;color:var(--plan-colour);margin-bottom:8px}
+#pricing .platform-plan .software-plan-subtitle{font-weight:700;font-size:clamp(15px,1.65vw,20px);color:var(--plan-colour);line-height:1.35;margin-top:0}
+#pricing .platform-plan .price,#pricing .platform-plan .price span{color:var(--plan-colour)}
+#pricing .platform-plan .card-header{min-height:220px}
+#pricing .platform-plan .plan-promise{font-size:16px;font-weight:700;font-style:italic;color:var(--plan-colour);text-align:center;line-height:1.5;margin:12px auto 14px;max-width:470px}
+#pricing .platform-plan .card-features li{border-color:var(--plan-border)}
+#pricing .platform-plan .btn{background:var(--plan-colour);border-color:var(--plan-colour);color:#fff}
+#pricing .grow-plan .btn:is(:hover,:focus-visible){background:#005994;border-color:#005994}
+#pricing .thrive-plan .btn:is(:hover,:focus-visible){background:#008080;border-color:#008080}
+#pricing .managed-pending{grid-column:1/-1;max-width:520px;width:100%;justify-self:center}
+@media(max-width:700px){#pricing .pricing-grid{grid-template-columns:minmax(0,1fr)}#pricing .platform-plan .card-header{min-height:0}#pricing .managed-pending{grid-column:auto}}
+
 </style>
 </head>
 <body>
@@ -977,7 +994,7 @@ section[id]{scroll-margin-top:120px}
   <div class="benefit-visual"><svg viewBox="0 0 410 182" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect x="70" y="19" width="270" height="146" rx="13" fill="#fff" stroke="#a9cbdb" stroke-width="2"/><path d="M70 47h270" stroke="#a9cbdb" stroke-width="2"/><path d="M89 32h68" stroke="#005994" stroke-width="6" stroke-linecap="round"/><rect x="90" y="63" width="78" height="83" rx="6" fill="#e3f3f4"/><rect x="103" y="105" width="12" height="29" rx="3" fill="#8ac5cb"/><rect x="123" y="88" width="12" height="46" rx="3" fill="#008080"/><rect x="143" y="73" width="12" height="61" rx="3" fill="#005994"/><path d="M186 134H322M186 105H322M186 76H322" stroke="#d6e6eb" stroke-width="2"/><path d="m187 124 25-21 25 9 26-35 26 10 27-23" fill="none" stroke="#008080" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="316" cy="64" r="6" fill="#005994"/></svg></div>
   <div class="benefit-copy"><h3 id="social-analytics-title">Social analytics</h3><p class="benefit-hook">Know what is worth repeating.</p><p>See which activity attracts attention and understand its business value, not just likes.</p><ul><li>Review performance by network, post, video and campaign.</li><li>Identify stronger content topics and promising posting times.</li><li>Measure clicks, engagement and campaign conversions.</li><li>Track attributable enquiries and sales when tracking is correctly configured.</li><li>Find brand advocates and compare results using visual reports.</li></ul></div>
 </article></div>
-        <div class="benefit-cta"><p>Explore these platform capabilities in GROW IT and THRIVE IT. Specific features, usage limits and integrations depend on your selected package and configuration.</p><a class="btn btn-primary" href="#pricing">Compare our software plans</a></div>
+        <div class="benefit-cta"><p>Explore these platform capabilities in GROW and THRIVE. Specific features, usage limits and integrations depend on your selected package and configuration.</p><a class="btn btn-primary" href="#pricing">Compare our software plans</a></div>
       </div>
       <div class="section-brand-signoff"><a href="http://AiConsultancy.org.uk" target="_blank" rel="noopener noreferrer">We don’t just talk about Ai. <strong>We prove it, and we do!</strong></a></div>
     </section>
@@ -1026,7 +1043,7 @@ section[id]{scroll-margin-top:120px}
       <div class="container">
         <div class="section-header"><span class="eyebrow section-kicker section-label">Your business. Your choice.</span><h2>Take control yourself.<br>Or get an extra pair of hands.</h2><p>Choose a platform you manage yourself, or add the support your business needs.</p></div>
         <div class="offer-grid">
-          <article class="offer-card"><h3>Manage your own social media</h3><p>GROW IT or THRIVE IT: explore software access for your team and manage your own planning, content and posting.</p><a href="#pricing" class="btn btn-outline">Explore software plans</a></article>
+          <article class="offer-card"><h3>Manage your own social media</h3><p>GROW or THRIVE: explore software access for your team and manage your own planning, content and posting.</p><a href="#pricing" class="btn btn-outline">Explore software plans</a></article>
           <article class="offer-card"><h3>Get help with content and marketing</h3><p>A managed package combines platform access with an agreed content plan and approval process. Tell us what your business needs.</p><a href="#pricing" class="btn btn-primary">Explore managed support</a></article>
         </div>
         <p class="review-note">Competitor comparisons will be added only after UK prices and feature limits have been verified. All package contents below remain proposals.</p>
@@ -1043,11 +1060,11 @@ section[id]{scroll-margin-top:120px}
             </div>
 
             <div class="pricing-grid">
-                <!-- GROW IT -->
-                <div class="pricing-card">
+                <!-- GROW -->
+                <div class="pricing-card platform-plan grow-plan">
                     <div class="card-header">
-                        <h3 class="software-plan-name">GROW IT</h3><p class="software-plan-subtitle">Software platform</p>
-                        <div class="price">£39.99 <span>/ month ex VAT</span></div>
+                        <h3 class="software-plan-name">GROW</h3><p class="software-plan-subtitle">SOCIAL MEDIA PLATFORM</p>
+                        <div class="price">£39.99 <span>/ month ex VAT</span></div><p class="plan-promise"><strong><em>Your team creates content for all your socials, schedule, and post what you want, when you want.</em></strong></p>
                         
                     </div>
                     <ul class="card-features">
@@ -1057,15 +1074,15 @@ section[id]{scroll-margin-top:120px}
                         <li>5,000 monthly campaign entries</li>
                         <li>Client approval workflow (to verify)</li>
                     </ul>
-                    <a href="#onboard" class="btn btn-outline" data-plan="GROW IT (£39.99/mo)">Test GROW IT selection</a>
+                    <a href="#onboard" class="btn btn-outline" data-plan="GROW (£39.99/mo)">Test GROW selection</a>
                 </div>
 
-                <!-- THRIVE IT -->
-                <div class="pricing-card featured">
+                <!-- THRIVE -->
+                <div class="pricing-card platform-plan thrive-plan">
                     
                     <div class="card-header">
-                        <h3 class="software-plan-name">THRIVE IT</h3><p class="software-plan-subtitle">Software platform</p>
-                        <div class="price">£49.99 <span>/ month ex VAT</span></div>
+                        <h3 class="software-plan-name">THRIVE</h3><p class="software-plan-subtitle">SOCIAL MEDIA PLATFORM</p>
+                        <div class="price">£49.99 <span>/ month ex VAT</span></div><p class="plan-promise"><strong><em>Your team creates content, schedules, posts, uses advanced AI writer, and Viral campaigner, and other powerful CRM etc features, how you want, and when you want.</em></strong></p>
                         
                     </div>
                     <ul class="card-features">
@@ -1076,11 +1093,11 @@ section[id]{scroll-margin-top:120px}
                         <li>AI writer premium & asset analysis</li>
                         <li>Full viral sweepstakes suite</li>
                     </ul>
-                    <a href="#onboard" class="btn btn-primary" data-plan="THRIVE IT (£49.99/mo)">Test THRIVE IT selection</a>
+                    <a href="#onboard" class="btn btn-primary" data-plan="THRIVE (£49.99/mo)">Test THRIVE selection</a>
                 </div>
 
-                <!-- Managed Starter -->
-                <div class="pricing-card">
+                <!-- Managed Starter (retained pending replacement copy) -->
+                <div class="pricing-card managed-pending">
                     <div class="card-header">
                         <h3>Starter managed package</h3>
                         <div class="price">£199 <span>/ month ex VAT</span></div>
@@ -1136,8 +1153,8 @@ section[id]{scroll-margin-top:120px}
                         <label for="package_selected">Package selected *</label>
                         <select id="package_selected" name="package_selected" required>
                             <option value="" selected disabled>Choose a package</option>
-                            <option value="THRIVE IT (£49.99/mo)">THRIVE IT (£49.99 / month ex VAT)</option>
-                            <option value="GROW IT (£39.99/mo)">GROW IT (£39.99 / month ex VAT)</option>
+                            <option value="THRIVE (£49.99/mo)">THRIVE (£49.99 / month ex VAT)</option>
+                            <option value="GROW (£39.99/mo)">GROW (£39.99 / month ex VAT)</option>
                             <option value="Starter Managed Package (£199/mo)">Starter managed package (£199 / month ex VAT)</option>
                             <option value="Not sure yet">Not sure yet – discuss my requirements</option>
                         </select>
