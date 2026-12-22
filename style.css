@@ -840,3 +840,5 @@ footer {
 .section-brand-signoff a:hover,.section-brand-signoff a:focus-visible{color:#008080}
 .section-brand-signoff a:hover strong,.section-brand-signoff a:focus-visible strong{color:#005994}
 footer .section-brand-signoff a{color:#fff}footer .section-brand-signoff a strong{color:#80DFD1}footer .section-brand-signoff a:hover strong{color:#83BFF1}
+
+:is(.btn,.menu-toggle){box-sizing:border-box;min-height:44px;height:auto;padding:8px 14px;line-height:1.35}

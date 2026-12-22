@@ -823,6 +823,17 @@ section[id]{scroll-margin-top:120px}
 .section-brand-signoff a strong{color:#005959;font-weight:800}
 .section-brand-signoff a:hover,.section-brand-signoff a:focus-visible{color:#008080}
 .section-brand-signoff a:hover strong,.section-brand-signoff a:focus-visible strong{color:#005994}
+
+/* Compact matching buttons and headings, sized for comfortable tapping. */
+:is(.btn,.nav-menu-toggle,.trial-action,.hero-actions .btn-hero:not(.secondary-hero),.offer-card:nth-child(2) .btn){
+  box-sizing:border-box;min-height:44px;height:auto;padding:8px 14px;line-height:1.35;
+}
+:is(.btn,.trial-action){display:inline-flex;justify-content:center;align-items:center;text-align:center}
+:is(.hero-container>.hero-kicker.section-label,.platforms-title.section-label,.section-header .eyebrow.section-label){
+  min-height:44px;padding:8px 25px;
+}
+.hero-actions .btn.teal-action{background:#008080;color:#fff;border-color:#008080}
+.hero-actions .btn.teal-action:is(:hover,:focus-visible){background:#005994;color:#fff;border-color:#005994}
 </style>
 </head>
 <body>
@@ -856,7 +867,7 @@ section[id]{scroll-margin-top:120px}
           <h1 class="hero-title"><span class="hero-title-line">Your competitors are posting.</span><span class="hero-title-line hero-title-question">Are you being seen?</span></h1>
           <p class="hero-subtitle">Be seen. Stay remembered. Take control of your social media with a single platform and the option of managed content support.</p>
           <div class="hero-actions">
-            <a href="#pricing" class="btn btn-hero">Explore proposed plans <span aria-hidden="true">↗</span></a>
+            <a href="#pricing" class="btn btn-hero teal-action">Explore 2 powerful platforms</a>
             <a href="#discovery" class="btn btn-hero secondary-hero">Book a FREE chat</a>
           </div>
           <a href="https://socials.mediamanagerpro.com/rsa5fc41b2c6704545f5b391c33ec85421c" target="_blank" rel="noopener noreferrer" class="trial-promo trial-promo-hero" aria-label="Start your FREE 14 Day trial on the external registration page (opens in a new tab)"><span class="trial-promo-copy"><strong>FREE 14 Day trial</strong><span>No obligation trial (No card required)</span><span class="trial-slogan">Managing your socials...Affordably</span></span><span class="trial-action">Start your FREE trial <span aria-hidden="true">↗</span></span></a>
