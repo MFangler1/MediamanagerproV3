@@ -828,4 +828,7 @@ footer {
 
 /* Approved 2027 V3 action button treatment. */
 :is(.btn,.menu-toggle){border-radius:8px;background:#005994;color:#fff;border-color:#005994}
-:is(.btn,.menu-toggle):is(:hover,:focus-visible){background:#003c63;color:#fff;border-color:#003c63}
+:is(.btn,.menu-toggle):is(:hover,:focus-visible){background:#008080;color:#fff;border-color:#008080}
+
+:is(.btn,.menu-toggle){transition:background-color .24s ease,border-color .24s ease,color .24s ease,transform .24s ease}
+@media(prefers-reduced-motion:reduce){:is(.btn,.menu-toggle){transition:none}}

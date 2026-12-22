@@ -790,7 +790,7 @@ section[id]{scroll-margin-top:120px}
   display:inline-flex;align-items:center;justify-content:center;
   box-sizing:border-box;width:max-content;max-width:100%;
   min-height:44px;padding:11px 25px;margin:0 auto 18px;
-  border-radius:999px;background:#008080;color:#fff;
+  border-radius:8px;background:#008080;color:#fff;
   font-size:clamp(15px,1.65vw,20px);font-weight:700;
   line-height:1.35;letter-spacing:.025em;text-align:center;
 }
@@ -803,7 +803,18 @@ section[id]{scroll-margin-top:120px}
 }
 :is(.btn,.nav-menu-toggle,.trial-action,.hero-actions .btn-hero:not(.secondary-hero),.offer-card:nth-child(2) .btn):is(:hover,:focus-visible),
 .trial-promo:is(:hover,:focus-visible) .trial-action{
-  background:#003c63;color:#fff;border-color:#003c63;
+  background:#008080;color:#fff;border-color:#008080;
+}
+
+/* Reciprocal blue/teal hover effect, retaining the same rounded shape. */
+:is(.section-label,.btn,.nav-menu-toggle,.trial-action){
+  transition:background-color .24s ease,border-color .24s ease,color .24s ease,transform .24s ease,box-shadow .24s ease;
+}
+:is(.hero-container>.hero-kicker.section-label,.platforms-title.section-label,.section-header .eyebrow.section-label):hover{
+  background:#005994;color:#fff;
+}
+@media(prefers-reduced-motion:reduce){
+ :is(.section-label,.btn,.nav-menu-toggle,.trial-action){transition:none}
 }
 </style>
 </head>
