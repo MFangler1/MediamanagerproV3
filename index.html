@@ -834,6 +834,8 @@ section[id]{scroll-margin-top:120px}
 }
 .hero-actions .btn.teal-action{background:#008080;color:#fff;border-color:#008080}
 .hero-actions .btn.teal-action:is(:hover,:focus-visible){background:#005994;color:#fff;border-color:#005994}
+/* Fit the longer platform label without changing the compact button height. */
+:is(.hero-actions .btn.btn-hero,.trial-promo-hero .trial-action){width:min(100%,250px);padding-inline:10px}
 </style>
 </head>
 <body>
