@@ -4,7 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MediaManagerPro | NotebookLM test website</title>
-    <meta name="description" content="Automated social publishing, video shorts, visual graphics, and social inbox management for UK SMEs across Grimsby, Cleethorpes, and North East Lincolnshire.">
+    <meta name="description" content="Social media management and proposed managed content services for UK small businesses. Review-only website.">
+    <meta name="robots" content="noindex,nofollow,noarchive">
     <style>
 /* Base Styles & Typography */
 :root {
@@ -451,10 +452,24 @@ body {
 /* Staging and responsive safeguards */
 html{scroll-behavior:smooth} section[id]{scroll-margin-top:120px} .staging-notice{background:#e6f2f2;color:#005959;text-align:center;padding:10px 16px;font-size:14px;font-weight:600} .nav-container{height:auto;min-height:75px;gap:18px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px} .nav-links{display:flex;gap:14px;flex-wrap:wrap} .nav-links a{margin:0} .logo-accent{color:#008080}.logo{font-weight:700}.hero-title{font-weight:700} .hero-subtitle{color:#d0d5d5}.hero-guarantee{color:#d0d5d5}.video-wrapper{padding:0;height:auto;min-height:156px;background:#e6f2f2;display:flex;align-items:center;justify-content:center;text-align:center;color:#005959;font-weight:600;padding:20px} .video-grid,.pricing-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}.comparison-table{min-width:780px}.checkbox-grid input[type=checkbox]{width:auto;margin-right:6px;accent-color:#008080}.form-group label{margin-bottom:8px}.form-row>*{min-width:0}.footer{color:#d0d5d5} :focus-visible{outline:3px solid #008080;outline-offset:4px} @media(max-width:760px){.navbar{position:static}.nav-container{justify-content:center;flex-direction:column;gap:10px}.nav-links{justify-content:center;gap:12px}.nav-cta{width:100%;text-align:center}.hero{padding:48px 0}.hero-title{font-size:32px}.hero-subtitle{font-size:16px}.section-header h2{font-size:26px}.pinch-points-section,.comparison-section,.pricing-section,.intake-section{padding:44px 0}.form-wrapper{padding:20px}.form-row{flex-direction:column;gap:0}.pricing-card{padding:25px 20px}.logo{font-size:22px}.btn{max-width:100%}.platform-card{padding:8px 12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* V3 approved staging improvements */
+.secondary-hero{background:transparent;border:2px solid #5eead4;color:#e6f2f2;margin-left:8px}.secondary-hero:hover{background:#005959;color:white}
+.automation-section,.discovery-section{padding:70px 0;background:#e6f2f2}.discovery-section{background:#f8fafc}
+.eyebrow{display:inline-block;color:#005959;font-size:13px;text-transform:uppercase;font-weight:700;letter-spacing:.5px;margin-bottom:8px}
+.workflow-grid,.sector-grid,.offer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:20px;list-style:none}
+.workflow-grid li,.sector-grid article,.offer-card{border:1px solid #c8dedc;border-radius:10px;padding:24px;background:white}
+.workflow-grid h3,.sector-grid h3,.offer-card h3{font-size:18px;color:#005959;margin:8px 0}
+.workflow-grid p,.sector-grid p,.offer-card p{color:#374151}.offer-card .btn{margin-top:16px}
+.step-number{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;background:#008080;color:white;border-radius:50%;font-weight:700}
+.integration-note{max-width:960px;margin:28px auto 0;padding:22px;border-left:4px solid #008080;background:white;border-radius:6px}.integration-note h3{margin-bottom:6px;color:#005959}
+.sector-heading{margin-top:45px;margin-bottom:24px}.point-number{font-size:30px;display:block;color:#008080;line-height:1.15}.video-wrapper{flex-direction:column;gap:8px;min-height:124px}
+.review-note{font-size:14px;color:#374151;text-align:center;margin-top:20px}.networks{border:0;min-width:0}.networks legend{font-size:14px;font-weight:600}
+@media(max-width:760px){.automation-section,.discovery-section{padding:44px 0}.secondary-hero{margin:12px 0 0}.workflow-grid,.sector-grid,.offer-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<div class="staging-notice" role="note">Private test website. NotebookLM draft: prices, features and trial terms are for review. No live registration or customer data is collected.</div>
+<div class="staging-notice" role="note">Test website • V3 review: proposed prices, features, integrations and trial terms are not final. No registration, payment, posting or customer data collection on this site.</div>
 
     <!-- Header & Navigation -->
     <header class="navbar">
@@ -465,12 +480,14 @@ html{scroll-behavior:smooth} section[id]{scroll-margin-top:120px} .staging-notic
             <nav class="nav-links">
                 <a href="#features">Features</a>
                 <a href="#pinch-points">Pinch Points</a>
-                <a href="#comparison">Why Us</a>
+                <a href="#automation">Automation</a>
+                <a href="#comparison">Ways to work</a>
                 <a href="#pricing">Pricing</a>
                 <a href="#onboard">Client Intake</a>
+                <a href="#discovery">Free assessment</a>
             </nav>
             <div class="nav-cta">
-                <a href="#onboard" class="btn btn-primary">Start 14-Day Free Trial</a>
+                <a href="#pricing" class="btn btn-primary">Explore proposed plans</a>
             </div>
         </div>
     </header>
@@ -482,11 +499,12 @@ html{scroll-behavior:smooth} section[id]{scroll-margin-top:120px} .staging-notic
                 <span class="slogan-text">"We don't just talk about Ai. We prove it, and we do!"</span>
             </div>
             <h1 class="hero-title">Probably the most powerful, and smart Social Media Management Platform!</h1>
-            <p class="hero-subtitle">Scale your brand visibility across Grimsby, Cleethorpes, and North East Lincolnshire. Publish custom post copy, branded graphics, and vertical video shorts with automated single-click client approval.</p>
+            <p class="hero-subtitle">Take control of your social media management and marketing. Save valuable time and discover how our platform and optional managed content support can help your business.</p>
             
             <div class="hero-actions">
-                <a href="#onboard" class="btn btn-hero">Claim Your 14-Day FREE Trial</a>
-                <span class="hero-guarantee">Trial registration disabled in this preview. Terms to be confirmed.</span>
+                <a href="#pricing" class="btn btn-hero">Explore proposed 14-day FREE trial</a>
+                <a href="#discovery" class="btn btn-hero secondary-hero">Book a FREE chat</a>
+                <span class="hero-guarantee">Proposed 14-day trial. Duration, plan eligibility and terms to be confirmed; registration is disabled in this preview.</span>
             </div>
         </div>
     </section>
@@ -494,7 +512,7 @@ html{scroll-behavior:smooth} section[id]{scroll-margin-top:120px} .staging-notic
     <!-- Supported Social Platforms Bar -->
     <section id="features" class="platforms-bar">
         <div class="container text-center">
-            <p class="platforms-title">Seamless Integration Across All 8 Major Social Networks</p>
+            <p class="platforms-title">Social networks to review for your chosen package</p>
             <div class="platforms-grid">
                 <div class="platform-card"><strong>Facebook</strong></div>
                 <div class="platform-card"><strong>Instagram</strong></div>
@@ -513,159 +531,48 @@ html{scroll-behavior:smooth} section[id]{scroll-margin-top:120px} .staging-notic
         <div class="container">
             <div class="section-header">
                 <h2>Solving The 6 Core Social Media Pinch Points for SMEs</h2>
-                <p>Discover how our specialised media pipeline eliminates operational bottlenecks and boosts your local reach.</p>
+                <p>Focus on your business while we help you plan consistent, relevant social content. These examples illustrate the proposed service.</p>
             </div>
 
             <div class="video-grid">
-                <!-- Pinch Point 1 -->
-                <div class="video-card">
-                    <div class="video-wrapper">
-                        <div role="img" aria-label="Time Crunch Solution video awaiting approval">Time Crunch Solution<br>Video to be added</div>
-                    </div>
-                    <div class="video-body">
-                        <h3>1. Time Crunch & Content Overload</h3>
-                        <p>Eliminate hours of manual content generation with automated RSS syndication feeds and automated category queues.</p>
-                    </div>
-                </div>
-
-                <!-- Pinch Point 2 -->
-                <div class="video-card">
-                    <div class="video-wrapper">
-                        <div role="img" aria-label="Inconsistent Posting video awaiting approval">Inconsistent Posting<br>Video to be added</div>
-                    </div>
-                    <div class="video-body">
-                        <h3>2. Inconsistent Posting & Low Reach</h3>
-                        <p>Keep your social profiles active around the clock using network-specific AI send-time optimisation.</p>
-                    </div>
-                </div>
-
-                <!-- Pinch Point 3 -->
-                <div class="video-card">
-                    <div class="video-wrapper">
-                        <div role="img" aria-label="Quality Control Portal video awaiting approval">Quality Control Portal<br>Video to be added</div>
-                    </div>
-                    <div class="video-body">
-                        <h3>3. Quality Control & Brand Risk</h3>
-                        <p>Maintain 100% final sign-off authority through our centralised single-click client approval portal.</p>
-                    </div>
-                </div>
-
-                <!-- Pinch Point 4 -->
-                <div class="video-card">
-                    <div class="video-wrapper">
-                        <div role="img" aria-label="Social Inbox Chaos video awaiting approval">Social Inbox Chaos<br>Video to be added</div>
-                    </div>
-                    <div class="video-body">
-                        <h3>4. Missed Leads & Inbox Chaos</h3>
-                        <p>Capture customer inquiries instantly with unified Social Inbox monitoring across all 8 networks.</p>
-                    </div>
-                </div>
-
-                <!-- Pinch Point 5 -->
-                <div class="video-card">
-                    <div class="video-wrapper">
-                        <div role="img" aria-label="High Production Costs video awaiting approval">High Production Costs<br>Video to be added</div>
-                    </div>
-                    <div class="video-body">
-                        <h3>5. High Production & Creative Costs</h3>
-                        <p>Generate high-converting 9:16 vertical video shorts and custom branded graphics at a fraction of agency rates.</p>
-                    </div>
-                </div>
-
-                <!-- Pinch Point 6 -->
-                <div class="video-card">
-                    <div class="video-wrapper">
-                        <div role="img" aria-label="Campaign Complexity video awaiting approval">Campaign Complexity<br>Video to be added</div>
-                    </div>
-                    <div class="video-body">
-                        <h3>6. Campaign & Contest Complexity</h3>
-                        <p>Launch turnkey lead-generation sweepstakes, photo contests, and viral referral rewards effortlessly.</p>
-                    </div>
-                </div>
+                <article class="video-card"><div class="video-wrapper"><span class="point-number">01</span><span>Save time</span></div><div class="video-body"><h3>Time Crunch & Content Overload</h3><p>Plan a month's content around your offers and business priorities rather than starting from scratch each day.</p></div></article>
+                <article class="video-card"><div class="video-wrapper"><span class="point-number">02</span><span>Build consistency</span></div><div class="video-body"><h3>Inconsistent Posting & Low Reach</h3><p>Create a realistic publishing calendar with content tailored to each selected social network.</p></div></article>
+                <article class="video-card"><div class="video-wrapper"><span class="point-number">03</span><span>Stay in control</span></div><div class="video-body"><h3>Quality Control & Brand Risk</h3><p>Review draft captions and graphics before approving them for scheduling. The approval workflow will be tested before launch.</p></div></article>
+                <article class="video-card"><div class="video-wrapper"><span class="point-number">04</span><span>Follow up leads</span></div><div class="video-body"><h3>Missed Leads & Inbox Chaos</h3><p>Organise enquiries and follow-ups so promising conversations are not overlooked. Social Inbox coverage depends on verified network support.</p></div></article>
+                <article class="video-card"><div class="video-wrapper"><span class="point-number">05</span><span>Make content memorable</span></div><div class="video-body"><h3>High Production & Creative Costs</h3><p>Use branded visuals, short videos and clear calls to action as part of an agreed content package.</p></div></article>
+                <article class="video-card"><div class="video-wrapper"><span class="point-number">06</span><span>Create demand</span></div><div class="video-body"><h3>Campaign & Contest Complexity</h3><p>Plan campaigns and promotional content suited to your audience. Campaign capabilities and package limits remain to be verified.</p></div></article>
             </div>
         </div>
     </section>
 
-    <!-- Value for Money Comparison Table -->
-    <section id="comparison" class="comparison-section">
-        <div class="container">
-            <div class="section-header">
-                <h2>Proposed Value for Money Comparison</h2>
-                <p>Illustrative NotebookLM comparison for review. Competitor prices and plan limits have not yet been verified.</p>
-            </div>
-
-            <div class="table-responsive">
-                <table class="comparison-table">
-                    <thead>
-                        <tr>
-                            <th>Feature / Metric</th>
-                            <th class="highlight-col">MediaManagerPro Grow</th>
-                            <th class="highlight-col">MediaManagerPro Thrive</th>
-                            <th>Legacy Platform A</th>
-                            <th>Legacy Platform B</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td><strong>Monthly Price (ex VAT)</strong></td>
-                            <td class="highlight-col"><strong>£39.99 / mo</strong></td>
-                            <td class="highlight-col"><strong>£49.99 / mo</strong></td>
-                            <td>£99.00 / mo</td>
-                            <td>£199.00+ / mo</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Annual Upfront Savings</strong></td>
-                            <td class="highlight-col"><strong>10% Off (£35.99/mo)</strong></td>
-                            <td class="highlight-col"><strong>10% Off (£44.99/mo)</strong></td>
-                            <td>None / Minimal</td>
-                            <td>None / Minimal</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Social Profiles Included</strong></td>
-                            <td class="highlight-col"><strong>30 Profiles</strong></td>
-                            <td class="highlight-col"><strong>60 Profiles</strong></td>
-                            <td>10 Profiles</td>
-                            <td>20 Profiles</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Automated RSS Feeds</strong></td>
-                            <td class="highlight-col"><strong>20 Feeds</strong></td>
-                            <td class="highlight-col"><strong>100 Feeds</strong></td>
-                            <td>Add-on Extra</td>
-                            <td>Restricted</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Team User Accounts</strong></td>
-                            <td class="highlight-col"><strong>3 Users</strong></td>
-                            <td class="highlight-col"><strong>30 Users</strong></td>
-                            <td>1 User</td>
-                            <td>3 Users</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Monthly Lead Campaign Entries</strong></td>
-                            <td class="highlight-col"><strong>5,000 / mo</strong></td>
-                            <td class="highlight-col"><strong>100,000 / mo</strong></td>
-                            <td>Not Included</td>
-                            <td>Add-on Extra</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Single-Click Approval Portal</strong></td>
-                            <td class="highlight-col"><strong>Included</strong></td>
-                            <td class="highlight-col"><strong>Included</strong></td>
-                            <td>High Tier Only</td>
-                            <td>High Tier Only</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Contract Requirement</strong></td>
-                            <td class="highlight-col"><strong>No Contract</strong></td>
-                            <td class="highlight-col"><strong>No Contract</strong></td>
-                            <td>Annual Contract</td>
-                            <td>Annual Contract</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
+    <section id="automation" class="automation-section">
+      <div class="container">
+        <div class="section-header"><span class="eyebrow">Proposed managed workflow</span><h2>Smarter social marketing, with you in control</h2><p>Designed for busy UK business owners. We are validating the workflow in a test workspace before offering it to customers.</p></div>
+        <ol class="workflow-grid">
+          <li><span class="step-number">1</span><h3>Tell us about your business</h3><p>Choose your package, goals, audience, brand and social channels.</p></li>
+          <li><span class="step-number">2</span><h3>Plan relevant content</h3><p>Prepare sector-specific captions, graphics and video ideas to match your agreed posting schedule.</p></li>
+          <li><span class="step-number">3</span><h3>Review and approve</h3><p>Approve or amend each draft before any content is scheduled or published.</p></li>
+          <li><span class="step-number">4</span><h3>Schedule and improve</h3><p>Schedule approved posts and review performance to guide future content.</p></li>
+        </ol>
+        <div class="integration-note"><h3>Intelligent integrations</h3><p>For managed packages, our planned AI assistant connection (MCP) and Make workflow automation could reduce repetitive work, route new enquiries and prepare content for the correct client workspace. These connections are being validated; no automatic posting or onboarding is operating from this preview.</p></div>
+        <div class="section-header sector-heading"><h2>Content tailored to your industry</h2><p>Professional services are our proposed first pilot. Additional sectors are examples for future packages, subject to testing.</p></div>
+        <div class="sector-grid">
+          <article><span class="eyebrow">First pilot</span><h3>Professional services</h3><p>Helpful expertise, client FAQs, case studies with permission and consultation enquiries.</p></article>
+          <article><span class="eyebrow">Future example</span><h3>Motoring and trades</h3><p>Maintenance advice, seasonal service reminders and appointment enquiries.</p></article>
+          <article><span class="eyebrow">Future example</span><h3>Hospitality and retail</h3><p>Seasonal offers, products, menus and local events.</p></article>
         </div>
+      </div>
+    </section>
+
+    <section id="comparison" class="comparison-section">
+      <div class="container">
+        <div class="section-header"><h2>Two ways to work with us</h2><p>Choose a platform you manage yourself, or add the support your business needs.</p></div>
+        <div class="offer-grid">
+          <article class="offer-card"><h3>Manage your own social media</h3><p>Grow or Thrive: explore software access for your team and manage your own planning, content and posting.</p><a href="#pricing" class="btn btn-outline">Explore software plans</a></article>
+          <article class="offer-card"><h3>Get help with content and marketing</h3><p>A managed package combines platform access with an agreed content plan and approval process. Tell us what your business needs.</p><a href="#pricing" class="btn btn-primary">Explore managed support</a></article>
+        </div>
+        <p class="review-note">Competitor comparisons will be added only after UK prices and feature limits have been verified. All package contents below remain proposals.</p>
+      </div>
     </section>
 
     <!-- Pricing Section -->
@@ -673,7 +580,7 @@ html{scroll-behavior:smooth} section[id]{scroll-margin-top:120px} .staging-notic
         <div class="container">
             <div class="section-header">
                 <h2>Transparent Software & Managed Packages</h2>
-                <p>Proposed prices and package details for review, excluding VAT. Choose self-serve access or managed content support.</p>
+                <p>Illustrative NotebookLM pricing, excluding VAT, and proposed inclusions for review only. Exact features, limits, annual savings and trial terms are not yet confirmed.</p>
             </div>
 
             <div class="pricing-grid">
@@ -682,16 +589,16 @@ html{scroll-behavior:smooth} section[id]{scroll-margin-top:120px} .staging-notic
                     <div class="card-header">
                         <h3>Grow Software Plan</h3>
                         <div class="price">£39.99 <span>/ month ex VAT</span></div>
-                        <p class="annual-note">Save 10% ex VAT on annual subscriptions (£35.99/mo)</p>
+                        <p class="annual-note">Proposed annual option: £35.99/mo equivalent, subject to confirmation</p>
                     </div>
                     <ul class="card-features">
                         <li>30 Social Media Profiles</li>
                         <li>20 Automated RSS News Feeds</li>
                         <li>3 Team User Logins</li>
                         <li>5,000 Monthly Campaign Entries</li>
-                        <li>Single-Click Approval Portal</li>
+                        <li>Client approval workflow (to verify)</li>
                     </ul>
-                    <a href="#onboard" class="btn btn-outline">Start 14-Day Free Trial</a>
+                    <a href="#onboard" class="btn btn-outline" data-plan="Self-Serve Grow Plan (£39.99/mo)">Test Grow selection</a>
                 </div>
 
                 <!-- Thrive Plan -->
@@ -700,7 +607,7 @@ html{scroll-behavior:smooth} section[id]{scroll-margin-top:120px} .staging-notic
                     <div class="card-header">
                         <h3>Thrive Software Plan</h3>
                         <div class="price">£49.99 <span>/ month ex VAT</span></div>
-                        <p class="annual-note">Save 10% ex VAT on annual subscriptions (£44.99/mo)</p>
+                        <p class="annual-note">Proposed annual option: £44.99/mo equivalent, subject to confirmation</p>
                     </div>
                     <ul class="card-features">
                         <li>60 Social Media Profiles</li>
@@ -710,7 +617,7 @@ html{scroll-behavior:smooth} section[id]{scroll-margin-top:120px} .staging-notic
                         <li>AI Writer Premium & Asset Analysis</li>
                         <li>Full Viral Sweepstakes Suite</li>
                     </ul>
-                    <a href="#onboard" class="btn btn-primary">Start 14-Day Free Trial</a>
+                    <a href="#onboard" class="btn btn-primary" data-plan="Self-Serve Thrive Plan (£49.99/mo)">Test Thrive selection</a>
                 </div>
 
                 <!-- Managed Starter -->
@@ -724,16 +631,16 @@ html{scroll-behavior:smooth} section[id]{scroll-margin-top:120px} .staging-notic
                         <li>8 to 12 Custom Posts per Month</li>
                         <li>Branded Visual Graphics</li>
                         <li>RSS Automated Syndication</li>
-                        <li>Single-Click Client Approval</li>
+                        <li>Client approval workflow (to verify)</li>
                         <li>Monthly Performance Reports</li>
                     </ul>
-                    <a href="#onboard" class="btn btn-outline">Book Managed Setup</a>
+                    <a href="#onboard" class="btn btn-outline" data-plan="Starter Managed Package (£199/mo)">Test managed selection</a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Embedded FormRobin Client Intake Form -->
+    <!-- Fictional local-only preview form; no FormRobin or Make submission -->
     <section id="onboard" class="intake-section">
         <div class="container">
             <div class="form-wrapper">
@@ -767,26 +674,27 @@ html{scroll-behavior:smooth} section[id]{scroll-margin-top:120px} .staging-notic
                     <div class="form-group">
                         <label for="package_selected">Package Selected *</label>
                         <select id="package_selected" name="package_selected" required>
+                            <option value="" selected disabled>Choose a package</option>
                             <option value="Self-Serve Thrive Plan (£49.99/mo)">Self-Serve Thrive Plan (£49.99 / month ex VAT)</option>
                             <option value="Self-Serve Grow Plan (£39.99/mo)">Self-Serve Grow Plan (£39.99 / month ex VAT)</option>
                             <option value="Starter Managed Package (£199/mo)">Starter Managed Package (£199 / month ex VAT)</option>
-                            <option value="Growth Managed Package (£399/mo)">Growth Managed Package (£399 / month ex VAT)</option>
-                            <option value="Pro Managed Package (£799/mo)">Pro Managed Package (£799 / month ex VAT)</option>
+                            <option value="Not sure yet">Not sure yet – discuss my requirements</option>
                         </select>
                     </div>
 
                     <div class="form-group">
-                        <label>Target Social Media Networks (Select all that apply) *</label>
+                        <fieldset class="networks"><legend>Target Social Media Networks (Select all that apply) *</legend>
                         <div class="checkbox-grid">
-                            <label><input type="checkbox" name="social_platforms" value="Facebook" checked> Facebook</label>
-                            <label><input type="checkbox" name="social_platforms" value="Instagram" checked> Instagram</label>
+                            <label><input type="checkbox" name="social_platforms" value="Facebook"> Facebook</label>
+                            <label><input type="checkbox" name="social_platforms" value="Instagram"> Instagram</label>
                             <label><input type="checkbox" name="social_platforms" value="Twitter / X"> Twitter / X</label>
-                            <label><input type="checkbox" name="social_platforms" value="LinkedIn" checked> LinkedIn</label>
+                            <label><input type="checkbox" name="social_platforms" value="LinkedIn"> LinkedIn</label>
                             <label><input type="checkbox" name="social_platforms" value="YouTube"> YouTube</label>
                             <label><input type="checkbox" name="social_platforms" value="Pinterest"> Pinterest</label>
-                            <label><input type="checkbox" name="social_platforms" value="Google Business Profile" checked> Google Business Profile</label>
+                            <label><input type="checkbox" name="social_platforms" value="Google Business Profile"> Google Business Profile</label>
                             <label><input type="checkbox" name="social_platforms" value="TikTok"> TikTok</label>
                         </div>
+                        </fieldset>
                     </div>
 
                     <div class="form-group">
@@ -801,14 +709,24 @@ html{scroll-behavior:smooth} section[id]{scroll-margin-top:120px} .staging-notic
         </div>
     </section>
 
+    <section id="discovery" class="discovery-section">
+      <div class="container">
+        <div class="section-header"><h2>Find out where AI and social marketing could help your business</h2><p>Start with a free assessment, or talk to us about the support you need.</p></div>
+        <div class="offer-grid">
+          <article class="offer-card"><h3>Free AI business assessment</h3><p>Explore where AI, automation and better systems may save time and improve your business.</p><a class="btn btn-outline" href="https://aiautomation.aiconsultancy.org.uk/" target="_blank" rel="noopener noreferrer">View AI assessment</a></article>
+          <article class="offer-card"><h3>Free 15-minute social media audit chat</h3><p>Discuss your current social channels, posting routine, budget and pain points.</p><a class="btn btn-primary" href="https://tidycal.com/markfenty/15-minute-meeting-1vrxkdd-1xowgdy-m48w8jn" target="_blank" rel="noopener noreferrer">View booking options</a></article>
+        </div>
+        <p class="review-note">These links open separate existing public services in a new tab. Do not submit fictional bookings or personal details during website testing.</p>
+      </div>
+    </section>
     <!-- Footer -->
     <footer class="footer">
         <div class="container footer-container">
             <p>&copy; 2026 MediaManagerPro.com. All Rights Reserved. Owned and operated by AiConsultancy.org.uk (Mark Fenty).</p>
-            <p>Support: <a href="#onboard">Support@MediaManagerPro.com</a> | Local Support: Grimsby & Cleethorpes, UK.</p>
+            <p>Support: <a href="mailto:Support@MediaManagerPro.com">Support@MediaManagerPro.com</a> | Local Support: Grimsby & Cleethorpes, UK.</p>
         </div>
     </footer>
 
-    <script>document.getElementById('intakeForm').addEventListener('submit',function(e){e.preventDefault();const output=document.getElementById('formResponse');if(!this.querySelector('input[name="social_platforms"]:checked')){output.textContent='Please select at least one social network.';return;}output.textContent='Test completed. No details were sent, stored or submitted to the live system.';});</script>
+    <script>document.querySelectorAll('[data-plan]').forEach(function(link){link.addEventListener('click',function(){document.getElementById('package_selected').value=link.dataset.plan;document.getElementById('formResponse').textContent='';});});document.getElementById('intakeForm').addEventListener('submit',function(e){e.preventDefault();const output=document.getElementById('formResponse');if(!this.querySelector('input[name="social_platforms"]:checked')){output.textContent='Please select at least one social network.';return;}output.textContent='Test completed. No details were sent, stored or submitted to the live system.';});</script>
 </body>
 </html>
