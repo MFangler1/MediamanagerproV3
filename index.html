@@ -756,6 +756,13 @@ section[id]{scroll-margin-top:120px}
 /* Keep short promotional labels on one line while allowing longer copy to wrap. */
 .audit-kicker{white-space:nowrap;font-size:clamp(16px,2vw,22px)}
 .trial-promo-copy>strong{white-space:nowrap}
+
+/* Ensure both marketing headline sentences occupy their own line at every size. */
+.hero-copy{container-type:inline-size}
+.hero-title{font-size:clamp(19px,7.05cqi,52px);letter-spacing:-.04em;line-height:1.15}
+.hero-title .hero-title-line{display:block;white-space:nowrap;color:#173d49}
+.hero-title .hero-title-question{color:#005994;margin-top:.35em}
+@media(max-width:360px){.hero-title{font-size:clamp(17px,7.05cqi,23px)}}
 </style>
 </head>
 <body>
@@ -786,7 +793,7 @@ section[id]{scroll-margin-top:120px}
       <div class="container hero-container">
         <div class="hero-copy">
           <span class="hero-kicker"><span class="status-dot"></span> Smarter social marketing for SMEs</span>
-          <h1 class="hero-title">Your competitors are posting.<br><span>Are you being seen?</span></h1>
+          <h1 class="hero-title"><span class="hero-title-line">Your competitors are posting.</span><span class="hero-title-line hero-title-question">Are you being seen?</span></h1>
           <p class="hero-subtitle">Be seen. Stay remembered. Take control of your social media with a single platform and the option of managed content support.</p>
           <div class="hero-actions">
             <a href="#pricing" class="btn btn-hero">Explore proposed plans <span aria-hidden="true">↗</span></a>
