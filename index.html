@@ -661,10 +661,38 @@ section[id]{scroll-margin-top:120px}
 @media(max-width:560px){.platforms-bar{padding:30px 0}.platforms-grid{gap:7px}.platforms-grid .platform-card{min-height:88px;padding:8px 3px;gap:7px;font-size:clamp(10px,2.8vw,12px);border-radius:10px;overflow-wrap:normal}.platform-icon{width:34px;height:34px}.platform-icon svg{width:30px;height:30px}.pinch-tag{left:50%;bottom:12px}.pricing-card .card-header{min-height:0}}
 @media(prefers-reduced-motion:reduce){.platforms-grid .platform-card:hover,.platforms-grid .platform-card:focus-visible{transform:none}}
 
+
+/* Marketing copy and offer refinements */
+#comparison .offer-card{display:flex;flex-direction:column;align-items:center;text-align:center;justify-content:flex-start}
+#comparison .offer-card h3,#comparison .offer-card p{text-align:center}
+#comparison .offer-card p{max-width:480px}
+#comparison .offer-card .btn{margin-top:auto}
+.section-header h2{line-height:1.2}
+.hero-title{line-height:1.13}
+.section-header .section-kicker{font-size:clamp(15px,1.65vw,20px);letter-spacing:.055em;text-transform:uppercase;line-height:1.35;margin-bottom:12px}
+.hero-kicker{font-size:clamp(13px,1.35vw,17px);letter-spacing:.045em;line-height:1.4}
+.pricing-card .software-plan-name{font-size:clamp(25px,2.6vw,36px);font-weight:800;color:var(--brand-blue);line-height:1.12;letter-spacing:.015em}
+.software-plan-subtitle{font-size:18px;font-weight:600;color:#45646f;margin-top:7px}
+.pricing-card .card-header{min-height:118px}
+.pricing-card .card-header .price{margin-top:12px;margin-bottom:15px}
+.trial-promo{display:flex;align-items:center;justify-content:center;gap:18px;color:#003c63;background:#e6f4fc;border:2px solid #b3d9ed;border-radius:16px;padding:20px 26px;text-decoration:none;text-align:center;box-shadow:0 8px 30px #00599412;transition:background .2s,transform .2s,box-shadow .2s}
+.trial-promo:hover,.trial-promo:focus-visible{background:#d5ecfa;box-shadow:0 10px 25px #00599426;transform:translateY(-2px)}
+.trial-promo-copy{display:flex;flex-direction:column;gap:3px;min-width:0}
+.trial-promo-copy>strong{font-size:clamp(23px,2.55vw,34px);line-height:1.12;color:#005994}
+.trial-promo-copy>span{font-size:15px;line-height:1.4;font-weight:600}
+.trial-promo-copy .trial-slogan{color:#005959;font-size:14px;font-weight:700}
+.trial-action{background:#008080;color:#fff;padding:12px 18px;border-radius:999px;font-weight:700;font-size:14px;line-height:1.3;flex:0 0 auto}
+.trial-promo-wide{margin:28px auto 0;max-width:900px;gap:clamp(16px,4vw,60px)}
+.trial-promo-hero{margin:22px 0 0;max-width:520px;background:#e6f4fc;padding:16px 14px;gap:12px;flex-wrap:wrap}
+.trial-promo-hero .trial-promo-copy>strong{font-size:clamp(23px,2.2vw,31px)}
+.trial-promo-hero .trial-action{padding:10px 15px;font-size:13px}
+@media(max-width:680px){.trial-promo{flex-direction:column;gap:12px;padding:18px 12px}.trial-promo-hero{max-width:none}.trial-promo-wide{margin-top:22px}.pricing-card .card-header{min-height:0}.hero-kicker{font-size:13px}.section-header h2{line-height:1.22}}
+@media(prefers-reduced-motion:reduce){.trial-promo:hover,.trial-promo:focus-visible{transform:none}}
+
 </style>
 </head>
 <body>
-<div class="staging-notice" role="note">Test website • V3 review: proposed prices, features, integrations and trial terms are not final. No registration, payment, posting or customer data collection on this site.</div>
+<div class="staging-notice" role="note">Test website • V3 review: proposed prices, features, integrations and trial duration remain subject to confirmation. Trial links open the external live registration page. Do not register if you are only reviewing this website. No data is collected by this preview.</div>
 
     <!-- Header & Navigation -->
     <header class="navbar">
@@ -681,7 +709,7 @@ section[id]{scroll-margin-top:120px}
                 <a href="#discovery">Free assessment</a>
             </nav>
             <div class="nav-cta">
-                <a href="#pricing" class="btn btn-primary">Explore proposed plans</a>
+                <a href="https://socials.mediamanagerpro.com/rsa5fc41b2c6704545f5b391c33ec85421c" target="_blank" rel="noopener noreferrer" class="btn btn-primary">FREE 14 Day trial ↗</a>
             </div>
         </div>
     </header>
@@ -690,14 +718,14 @@ section[id]{scroll-margin-top:120px}
     <section class="hero">
       <div class="container hero-container">
         <div class="hero-copy">
-          <span class="hero-kicker"><span class="status-dot"></span> Smarter social marketing for UK businesses</span>
+          <span class="hero-kicker"><span class="status-dot"></span> Smarter social marketing for SMEs</span>
           <h1 class="hero-title">Your competitors are posting.<br><span>Are you being seen?</span></h1>
           <p class="hero-subtitle">Be seen. Stay remembered. Take control of your social media with a single platform and the option of managed content support.</p>
           <div class="hero-actions">
             <a href="#pricing" class="btn btn-hero">Explore proposed plans <span aria-hidden="true">↗</span></a>
             <a href="#discovery" class="btn btn-hero secondary-hero">Book a free chat</a>
           </div>
-          <p class="hero-guarantee">Proposed 14-day free trial. Terms and availability to be confirmed; no live registration in this preview.</p>
+          <a href="https://socials.mediamanagerpro.com/rsa5fc41b2c6704545f5b391c33ec85421c" target="_blank" rel="noopener noreferrer" class="trial-promo trial-promo-hero" aria-label="Start your FREE 14 Day trial on the external registration page (opens in a new tab)"><span class="trial-promo-copy"><strong>FREE 14 Day trial</strong><span>No obligation trial (No card required)</span><span class="trial-slogan">Managing Socials...Affordably!</span></span><span class="trial-action">Start your free trial <span aria-hidden="true">↗</span></span></a>
           <div class="hero-brand-rule"><span>We don’t just talk about Ai.<br><strong>We prove it, and we do!</strong></span></div>
         </div>
         <div class="hero-media" aria-label="Illustrative social media content examples">
@@ -743,8 +771,8 @@ section[id]{scroll-margin-top:120px}
     <section id="pinch-points" class="pinch-points-section">
         <div class="container">
             <div class="section-header">
-                <span class="eyebrow">The real cost of going quiet</span><h2>When business gets busy,<br>does your social media go silent?</h2>
-                <p>Six common challenges UK businesses face. A consistent plan can help you make the most of every opportunity.</p>
+                <span class="eyebrow section-kicker">The real cost of going quiet</span><h2>When business gets busy,<br>does your social media go silent?</h2>
+                <p>Six common challenges SMEs face. A consistent plan can help you make the most of every opportunity.</p>
             </div>
 
             <div class="video-grid">
@@ -760,7 +788,7 @@ section[id]{scroll-margin-top:120px}
 
     <section id="automation" class="automation-section">
       <div class="container">
-        <div class="section-header"><span class="eyebrow">Proposed managed workflow</span><h2>Stop juggling tasks.<br>Start making your content work harder.</h2><p>Designed for busy UK business owners. We are validating the workflow in a test workspace before offering it to customers.</p></div>
+        <div class="section-header"><span class="eyebrow section-kicker">Proposed managed workflow</span><h2>Stop juggling tasks.<br>Start making your content work harder.</h2><p>Designed for busy SME owners. We are validating the workflow in a test workspace before offering it to customers.</p></div>
         <ol class="workflow-grid">
           <li><span class="step-number">1</span><h3>Tell us about your business</h3><p>Choose your package, goals, audience, brand and social channels.</p></li>
           <li><span class="step-number">2</span><h3>Plan relevant content</h3><p>Prepare sector-specific captions, graphics and video ideas to match your agreed posting schedule.</p></li>
@@ -779,12 +807,13 @@ section[id]{scroll-margin-top:120px}
 
     <section id="comparison" class="comparison-section">
       <div class="container">
-        <div class="section-header"><span class="eyebrow">Your business. Your choice.</span><h2>Take control yourself.<br>Or get an extra pair of hands.</h2><p>Choose a platform you manage yourself, or add the support your business needs.</p></div>
+        <div class="section-header"><span class="eyebrow section-kicker">Your business. Your choice.</span><h2>Take control yourself.<br>Or get an extra pair of hands.</h2><p>Choose a platform you manage yourself, or add the support your business needs.</p></div>
         <div class="offer-grid">
-          <article class="offer-card"><h3>Manage your own social media</h3><p>Grow or Thrive: explore software access for your team and manage your own planning, content and posting.</p><a href="#pricing" class="btn btn-outline">Explore software plans</a></article>
+          <article class="offer-card"><h3>Manage your own social media</h3><p>GROW IT or THRIVE IT: explore software access for your team and manage your own planning, content and posting.</p><a href="#pricing" class="btn btn-outline">Explore software plans</a></article>
           <article class="offer-card"><h3>Get help with content and marketing</h3><p>A managed package combines platform access with an agreed content plan and approval process. Tell us what your business needs.</p><a href="#pricing" class="btn btn-primary">Explore managed support</a></article>
         </div>
         <p class="review-note">Competitor comparisons will be added only after UK prices and feature limits have been verified. All package contents below remain proposals.</p>
+        <a href="https://socials.mediamanagerpro.com/rsa5fc41b2c6704545f5b391c33ec85421c" target="_blank" rel="noopener noreferrer" class="trial-promo trial-promo-wide" aria-label="Start your FREE 14 Day trial on the external registration page (opens in a new tab)"><span class="trial-promo-copy"><strong>FREE 14 Day trial</strong><span>No obligation trial (No card required)</span><span class="trial-slogan">Managing Socials...Affordably!</span></span><span class="trial-action">Start your free trial <span aria-hidden="true">↗</span></span></a>
       </div>
     </section>
 
@@ -793,16 +822,16 @@ section[id]{scroll-margin-top:120px}
         <div class="container">
             <div class="section-header">
                 <span class="eyebrow">A plan that fits your business</span><h2>Spend less time posting.<br>More time doing what you do best.</h2>
-                <p>Illustrative NotebookLM pricing, excluding VAT, and proposed inclusions for review only. Exact features, limits, annual savings and trial terms are not yet confirmed.</p>
+                <p>Illustrative NotebookLM pricing, excluding VAT, and proposed inclusions for review only. Exact features, limits and trial terms are not yet confirmed.</p>
             </div>
 
             <div class="pricing-grid">
-                <!-- Grow Plan -->
+                <!-- GROW IT -->
                 <div class="pricing-card">
                     <div class="card-header">
-                        <h3>Grow software plan</h3>
+                        <h3 class="software-plan-name">GROW IT</h3><p class="software-plan-subtitle">Software platform</p>
                         <div class="price">£39.99 <span>/ month ex VAT</span></div>
-                        <p class="annual-note">Proposed annual option: £35.99/mo equivalent, subject to confirmation</p>
+                        
                     </div>
                     <ul class="card-features">
                         <li>30 social media profiles</li>
@@ -811,16 +840,16 @@ section[id]{scroll-margin-top:120px}
                         <li>5,000 monthly campaign entries</li>
                         <li>Client approval workflow (to verify)</li>
                     </ul>
-                    <a href="#onboard" class="btn btn-outline" data-plan="Self-Serve Grow Plan (£39.99/mo)">Test Grow selection</a>
+                    <a href="#onboard" class="btn btn-outline" data-plan="GROW IT (£39.99/mo)">Test GROW IT selection</a>
                 </div>
 
-                <!-- Thrive Plan -->
+                <!-- THRIVE IT -->
                 <div class="pricing-card featured">
                     
                     <div class="card-header">
-                        <h3>Thrive software plan</h3>
+                        <h3 class="software-plan-name">THRIVE IT</h3><p class="software-plan-subtitle">Software platform</p>
                         <div class="price">£49.99 <span>/ month ex VAT</span></div>
-                        <p class="annual-note">Proposed annual option: £44.99/mo equivalent, subject to confirmation</p>
+                        
                     </div>
                     <ul class="card-features">
                         <li>60 social media profiles</li>
@@ -830,7 +859,7 @@ section[id]{scroll-margin-top:120px}
                         <li>AI writer premium & asset analysis</li>
                         <li>Full viral sweepstakes suite</li>
                     </ul>
-                    <a href="#onboard" class="btn btn-primary" data-plan="Self-Serve Thrive Plan (£49.99/mo)">Test Thrive selection</a>
+                    <a href="#onboard" class="btn btn-primary" data-plan="THRIVE IT (£49.99/mo)">Test THRIVE IT selection</a>
                 </div>
 
                 <!-- Managed Starter -->
@@ -850,6 +879,7 @@ section[id]{scroll-margin-top:120px}
                     <a href="#onboard" class="btn btn-outline" data-plan="Starter Managed Package (£199/mo)">Test managed selection</a>
                 </div>
             </div>
+            <a href="https://socials.mediamanagerpro.com/rsa5fc41b2c6704545f5b391c33ec85421c" target="_blank" rel="noopener noreferrer" class="trial-promo trial-promo-wide" aria-label="Start your FREE 14 Day trial on the external registration page (opens in a new tab)"><span class="trial-promo-copy"><strong>FREE 14 Day trial</strong><span>No obligation trial (No card required)</span><span class="trial-slogan">Managing Socials...Affordably!</span></span><span class="trial-action">Start your free trial <span aria-hidden="true">↗</span></span></a>
         </div>
     </section>
 
@@ -888,8 +918,8 @@ section[id]{scroll-margin-top:120px}
                         <label for="package_selected">Package selected *</label>
                         <select id="package_selected" name="package_selected" required>
                             <option value="" selected disabled>Choose a package</option>
-                            <option value="Self-Serve Thrive Plan (£49.99/mo)">Self-serve Thrive plan (£49.99 / month ex VAT)</option>
-                            <option value="Self-Serve Grow Plan (£39.99/mo)">Self-serve Grow plan (£39.99 / month ex VAT)</option>
+                            <option value="THRIVE IT (£49.99/mo)">THRIVE IT (£49.99 / month ex VAT)</option>
+                            <option value="GROW IT (£39.99/mo)">GROW IT (£39.99 / month ex VAT)</option>
                             <option value="Starter Managed Package (£199/mo)">Starter managed package (£199 / month ex VAT)</option>
                             <option value="Not sure yet">Not sure yet – discuss my requirements</option>
                         </select>
@@ -930,6 +960,7 @@ section[id]{scroll-margin-top:120px}
           <article class="offer-card"><h3>Free 15-minute social media audit chat</h3><p>Discuss your current social channels, posting routine, budget and pain points.</p><a class="btn btn-primary" href="https://tidycal.com/markfenty/15-minute-meeting-1vrxkdd-1xowgdy-m48w8jn" target="_blank" rel="noopener noreferrer">View booking options</a></article>
         </div>
         <p class="review-note">These links open separate existing public services in a new tab. Do not submit fictional bookings or personal details during website testing.</p>
+        <a href="https://socials.mediamanagerpro.com/rsa5fc41b2c6704545f5b391c33ec85421c" target="_blank" rel="noopener noreferrer" class="trial-promo trial-promo-wide" aria-label="Start your FREE 14 Day trial on the external registration page (opens in a new tab)"><span class="trial-promo-copy"><strong>FREE 14 Day trial</strong><span>No obligation trial (No card required)</span><span class="trial-slogan">Managing Socials...Affordably!</span></span><span class="trial-action">Start your free trial <span aria-hidden="true">↗</span></span></a>
       </div>
     </section>
     <!-- Footer -->
