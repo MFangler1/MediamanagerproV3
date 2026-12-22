@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MediaManagerPro | NotebookLM test website</title>
+    <title>MediaManagerPro | Be seen. Stay remembered. | V3 preview</title>
     <meta name="description" content="Social media management and proposed managed content services for UK small businesses. Review-only website.">
     <meta name="robots" content="noindex,nofollow,noarchive">
     <style>
@@ -466,6 +466,111 @@ html{scroll-behavior:smooth} section[id]{scroll-margin-top:120px} .staging-notic
 .sector-heading{margin-top:45px;margin-bottom:24px}.point-number{font-size:30px;display:block;color:#008080;line-height:1.15}.video-wrapper{flex-direction:column;gap:8px;min-height:124px}
 .review-note{font-size:14px;color:#374151;text-align:center;margin-top:20px}.networks{border:0;min-width:0}.networks legend{font-size:14px;font-weight:600}
 @media(max-width:760px){.automation-section,.discovery-section{padding:44px 0}.secondary-hero{margin:12px 0 0}.workflow-grid,.sector-grid,.offer-grid{grid-template-columns:1fr}}
+
+/* Original media-led redesign: editorial typography, photographic post previews, teal colour system. */
+:root{--ink:#102729;--cream:#f7f8f3;--muted:#50605e;--teal:#008080;--teal-dark:#005959;--mint:#a9ede0}
+body{background:var(--cream);color:var(--ink);font-family:Arial,Helvetica,sans-serif;overflow-x:hidden}
+.container{max-width:1320px;padding-left:clamp(20px,4vw,64px);padding-right:clamp(20px,4vw,64px)}
+.navbar{border-bottom:1px solid #d9e5e1;background:#fff;position:sticky;top:0}
+.nav-container{min-height:78px;height:auto;gap:10px 20px;justify-content:space-between}
+.logo{display:flex;align-items:center;flex:0 0 auto;line-height:0}
+.brand-logo{width:clamp(180px,19vw,245px);height:auto;display:block}
+.nav-links{gap:clamp(8px,1vw,15px);justify-content:center;align-items:center;flex:1 1 450px}
+.nav-links a{font-size:13px;white-space:nowrap;color:#23403e;font-weight:600}
+.nav-cta .btn{padding:11px 16px;font-size:13px}
+.btn{border-radius:8px;letter-spacing:.01em;font-weight:700;line-height:1.3}
+.btn-primary,.btn-hero{background:#008080;color:#fff}
+.btn-primary:hover,.btn-hero:hover{background:#005959;transform:translateY(-2px)}
+.btn-outline{border-color:#008080;color:#005959}
+.staging-notice{font-size:12px;background:#dff5ee;color:#244946;font-weight:600;letter-spacing:.02em;padding:8px 14px}
+.hero{position:relative;overflow:hidden;text-align:left;background:radial-gradient(ellipse at 83% 40%,#155956 0%,#092f30 36%,#0b2427 68%,#0b2022 100%);padding:clamp(58px,7.5vw,110px) 0 clamp(60px,7.5vw,100px)}
+.hero-container{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(25px,4vw,70px)}
+.hero-copy{position:relative;z-index:2}
+.hero-kicker{display:flex;align-items:center;gap:8px;font-size:11px;font-weight:700;letter-spacing:1.8px;color:#b5e9dd;margin-bottom:26px}
+.status-dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:#69d9c2;box-shadow:0 0 0 5px #69d9c220;flex:0 0 auto}
+.hero-title{font-size:clamp(43px,5.25vw,78px);line-height:1.02;font-weight:700;letter-spacing:-.045em;margin:0 0 23px;max-width:none;color:#fff}
+.hero-title span{color:#95e3d4}
+.hero-subtitle{font-size:clamp(17px,1.5vw,20px);line-height:1.55;margin:0 0 28px;color:#e1eeea;max-width:540px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.hero-actions .btn{padding:17px 20px;font-size:15px;margin:0}
+.hero-actions .btn-hero:not(.secondary-hero){background:#82e4cf;color:#103438}
+.hero-actions .btn-hero:not(.secondary-hero):hover{background:#b8f3e8}
+.secondary-hero{background:transparent;color:#fff;border:1px solid #8bcec1}
+.hero-guarantee{font-size:12px;color:#c6d9d5;max-width:450px;line-height:1.5;margin:16px 0 0}
+.hero-brand-rule{display:flex;gap:16px;border-left:3px solid #63d6c1;margin-top:36px;padding:3px 0 3px 14px;font-size:15px;color:#c5ebe2}
+.hero-brand-rule strong{font-size:19px;color:#fff}
+.hero-media{position:relative;display:grid;grid-template-columns:.84fr 1.18fr .84fr;align-items:center;gap:3px;min-width:0;padding:34px 0 60px;isolation:isolate}
+.media-accent{position:absolute;inset:8% 0 10%;background:radial-gradient(circle,#36b9aa40,transparent 68%);border-radius:50%;z-index:-1}
+.post-card{display:flex;flex-direction:column;min-width:0;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 20px 55px #06191c99;color:#173632}
+.post-card img{width:100%;height:auto;display:block;aspect-ratio:4/5;object-fit:cover;object-position:center 35%}
+.side-post{position:relative;z-index:1}
+.left-post{transform:translateX(9%) rotate(-7deg) translateY(21px)}
+.right-post{transform:translateX(-9%) rotate(7deg) translateY(21px)}
+.main-post{position:relative;z-index:2;transform:translateY(-7px);border:1px solid #e4ede4}
+.main-post img{aspect-ratio:4/5;object-position:center 33%}
+.post-top{display:flex;align-items:center;gap:7px;padding:9px 8px;font-size:10px;line-height:1.18}
+.post-top>span:nth-child(2){display:flex;flex-direction:column;min-width:0;overflow:hidden}
+.post-top small{color:#5a6e69;font-size:9px;margin-top:3px}
+.post-avatar{display:grid;place-items:center;width:25px;height:25px;flex:0 0 auto;background:#008080;border-radius:50%;color:white;font-weight:700}
+.post-menu{margin-left:auto;color:#72857f;font-size:9px}
+.post-caption{display:flex;flex-direction:column;gap:6px;padding:14px 12px 16px;line-height:1.25}
+.post-caption small{font-size:9px;font-weight:700;letter-spacing:.07em;color:#008080}
+.post-caption strong{font-size:clamp(13px,1.6vw,21px);line-height:1.08;letter-spacing:-.02em}
+.post-caption>span{font-size:10px;color:#53635d;line-height:1.3}
+.post-foot{display:flex;align-items:center;gap:7px;padding:9px 10px;border-top:1px solid #e9eeeb;color:#3b6259;font-size:12px}
+.state-pill{font-size:9px;background:#e0f4eb;color:#006c65;font-weight:700;border-radius:12px;padding:5px 7px;margin-left:auto}
+.media-label{position:absolute;z-index:3;right:0;bottom:30px;display:flex;gap:8px;align-items:center;padding:12px 15px;background:#b5e9dd;color:#183b38;border-radius:12px;box-shadow:0 8px 25px #06191c66;transform:rotate(-2deg);font-size:12px;line-height:1.35}
+.sparkle{font-size:24px;color:#008080}
+.media-disclaimer{position:absolute;bottom:0;left:0;right:0;font-size:10px;text-align:center;color:#c8e1db}
+@media(prefers-reduced-motion:no-preference){.main-post{animation:cardFloat 5s ease-in-out infinite}.media-label{animation:labelFloat 6s ease-in-out infinite}}
+@keyframes cardFloat{0%,100%{transform:translateY(-7px)}50%{transform:translateY(-15px)}}
+@keyframes labelFloat{0%,100%{transform:rotate(-2deg) translateY(0)}50%{transform:rotate(-2deg) translateY(-6px)}}
+.platforms-bar{background:#fff;border-bottom:1px solid #dce7e2;padding:28px 0}
+.platforms-grid{gap:10px 14px}.platform-card{background:#edf5f2;color:#193e3b;border:1px solid #dce9e4;border-radius:999px;padding:10px 16px;font-size:13px}
+.platforms-title{color:#315b55;font-size:11px;letter-spacing:.12em;margin-bottom:15px}
+section[id]{scroll-margin-top:120px}
+.pinch-points-section,.automation-section,.comparison-section,.pricing-section,.intake-section,.discovery-section{padding:clamp(52px,7vw,95px) 0}
+.section-header{max-width:920px;margin-bottom:35px}
+.section-header h2{font-size:clamp(31px,4.4vw,54px);line-height:1.09;letter-spacing:-.045em;font-weight:700;color:#123230;margin:8px 0 15px}
+.section-header p{font-size:17px;color:#4c625d;max-width:675px;margin:0 auto}
+.eyebrow{color:#006d68;font-size:11px;letter-spacing:.13em;font-weight:700;text-transform:uppercase}
+.video-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.video-card{border-radius:16px;border:1px solid #d7e7df;background:white;box-shadow:none;overflow:hidden;position:relative;transition:transform .25s}
+.video-card:hover{transform:translateY(-4px)}
+.video-wrapper{background:#e9f5f0;min-height:120px;align-items:flex-start;padding:20px 24px;gap:3px;color:#005959;text-align:left;justify-content:flex-start}
+.point-number{font-size:43px;letter-spacing:-.05em;font-weight:700;color:#008080}
+.video-body{padding:22px 24px 26px}.video-body h3{font-size:19px;line-height:1.3;color:#163a36;margin-bottom:10px}.video-body p{color:#4c625d;font-size:15px}
+.automation-section{background:#123b39}.automation-section .section-header h2{color:#fff}.automation-section .section-header p{color:#c4e5de}.automation-section .section-header .eyebrow{color:#a9ede0}
+.workflow-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.workflow-grid li{background:#f1f7f3;border-color:#bfded2;border-radius:14px;padding:22px}
+.step-number{width:40px;height:40px;background:#008080}
+.integration-note{background:#e7f5ef;border-radius:14px;color:#163a36;margin-top:20px;max-width:none;padding:26px}
+.sector-heading{margin-top:72px;margin-bottom:30px}
+.sector-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.sector-grid .sector-card{position:relative;display:flex;flex-direction:column;overflow:hidden;border:0;padding:0;border-radius:16px;background:#fff}
+.sector-card img{width:100%;height:clamp(195px,24vw,315px);object-fit:cover;object-position:center 36%;display:block}
+.sector-copy{padding:24px}.sector-card h3{font-size:23px;margin:4px 0 9px;letter-spacing:-.025em}.sector-card p{color:#4c625d}
+.comparison-section{background:#fff;border:0}
+.offer-card{padding:32px;border:1px solid #c8ddd5;border-radius:16px;background:#eef7f3}
+.offer-card:nth-child(2){background:#123b39;color:#fff;border-color:#123b39}.offer-card:nth-child(2) h3,.offer-card:nth-child(2) p{color:#fff}.offer-card:nth-child(2) .btn{background:#82e4cf;color:#153b35}
+.offer-card h3{font-size:25px;line-height:1.2;letter-spacing:-.025em}
+.offer-card p{font-size:16px;margin:12px 0;color:#4c625d}
+.pricing-section{background:#f1f6f2}.pricing-grid{gap:18px}
+.pricing-card{border:1px solid #d4e5df;border-radius:18px;background:#fff;padding:32px 24px;box-shadow:0 8px 20px #10352f09}
+.pricing-card.featured{border:2px solid #008080;background:linear-gradient(180deg,#e2f5ee,#fff 38%);box-shadow:0 12px 40px #123b3918}
+.price{font-size:38px;letter-spacing:-.06em;line-height:1.25;color:#005959;font-weight:700}
+.card-header h3{font-size:20px;color:#193a38;letter-spacing:-.01em}
+.card-features li{color:#354c46;border-color:#deebe3}
+.intake-section{background:#fff;padding-bottom:65px}
+.form-wrapper{background:#f4f8f5;border:1px solid #d9e7de;border-radius:20px;max-width:820px;box-shadow:0 14px 40px #0c302908}
+.form-group input,.form-group select,.form-group textarea{background:white;border:1px solid #c2d7cc}
+.discovery-section{background:#dbf1e8}
+.footer{background:#0c2426;color:#d4e8e2}
+:focus-visible{outline:3px solid #00a493;outline-offset:4px}
+@media(max-width:1100px){.nav-links{flex-basis:100%;order:3;padding-bottom:7px}.nav-container{min-height:84px}.nav-cta{margin-left:auto}.hero-container{gap:22px}.hero-title{font-size:clamp(44px,5.5vw,66px)}.hero-media{gap:0}.post-caption{padding:12px 8px}.post-top strong{font-size:9px}.state-pill{font-size:8px}.workflow-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:800px){.navbar{position:static}.nav-container{flex-direction:row;justify-content:center;gap:8px}.nav-links{gap:8px 14px;flex-basis:100%;order:3}.nav-cta{width:auto;margin:0;flex:0 1 auto}.nav-cta .btn{font-size:12px;padding:9px 12px}.brand-logo{width:185px}.hero-container{grid-template-columns:1fr;gap:22px}.hero{padding:46px 0 34px}.hero-title{font-size:clamp(43px,8vw,61px);max-width:600px}.hero-media{width:min(100%,615px);margin:0 auto;padding:22px 12px 66px}.hero-copy{text-align:left}.hero-kicker{font-size:10px;margin-bottom:22px}.hero-actions{gap:10px}.hero-actions .btn{padding:15px 14px;font-size:14px}.hero-brand-rule{margin-top:24px}.video-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.sector-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.sector-grid .sector-card:last-child{grid-column:auto}.post-caption strong{font-size:clamp(13px,3vw,20px)}.section-header h2{letter-spacing:-.035em}.section-header p{font-size:16px}.media-label{right:6px}}
+@media(max-width:560px){.container{padding-left:19px;padding-right:19px}.nav-container{padding-top:7px;padding-bottom:9px}.nav-links{gap:8px 11px}.nav-links a{font-size:12px}.nav-cta{display:none}.hero-title{font-size:clamp(41px,10vw,52px)}.hero-subtitle{font-size:16px}.hero-actions .btn{flex:1 1 auto}.hero-media{padding-left:6px;padding-right:6px;grid-template-columns:.77fr 1.24fr .77fr;gap:0;padding-bottom:64px}.post-card{border-radius:10px}.post-top{padding:7px 5px;gap:4px}.post-top strong{font-size:8px}.post-top small{font-size:8px}.post-avatar{width:17px;height:17px;font-size:9px}.post-caption{padding:10px 7px}.post-caption>span{font-size:9px}.post-caption strong{font-size:13px}.post-caption small{font-size:8px}.post-foot{padding:7px 5px;gap:3px;font-size:10px}.state-pill{font-size:7px;padding:3px 4px}.media-label{font-size:10px;padding:8px 10px;bottom:24px}.sparkle{font-size:18px}.media-disclaimer{font-size:9px}.video-grid,.workflow-grid,.sector-grid,.offer-grid,.pricing-grid{grid-template-columns:1fr}.sector-card img{height:220px}.section-header h2{font-size:34px}.pricing-card{padding:28px 22px}.section-header{margin-bottom:27px}.offer-card{padding:24px}}
+@media(prefers-reduced-motion:reduce){.main-post,.media-label{animation:none}.video-card,.btn{transition:none}}
 </style>
 </head>
 <body>
@@ -474,9 +579,7 @@ html{scroll-behavior:smooth} section[id]{scroll-margin-top:120px} .staging-notic
     <!-- Header & Navigation -->
     <header class="navbar">
         <div class="container nav-container">
-            <a href="#" class="logo">
-                <span class="logo-accent">MediaManager</span>Pro<span class="logo-domain">.com</span>
-            </a>
+            <a href="#" class="logo" aria-label="MediaManagerPro.com home"><img class="brand-logo" src="assets/v3-media/mediamanagerpro-logo.webp" alt="MediaManagerPro.com" width="1440" height="420"></a>
             <nav class="nav-links">
                 <a href="#features">Features</a>
                 <a href="#pinch-points">Pinch Points</a>
@@ -492,27 +595,46 @@ html{scroll-behavior:smooth} section[id]{scroll-margin-top:120px} .staging-notic
         </div>
     </header>
 
-    <!-- Hero Section -->
+    <!-- Original media-led homepage design, staging only -->
     <section class="hero">
-        <div class="container hero-container">
-            <div class="hero-badge">
-                <span class="slogan-text">"We don't just talk about Ai. We prove it, and we do!"</span>
-            </div>
-            <h1 class="hero-title">Probably the most powerful, and smart Social Media Management Platform!</h1>
-            <p class="hero-subtitle">Take control of your social media management and marketing. Save valuable time and discover how our platform and optional managed content support can help your business.</p>
-            
-            <div class="hero-actions">
-                <a href="#pricing" class="btn btn-hero">Explore proposed 14-day FREE trial</a>
-                <a href="#discovery" class="btn btn-hero secondary-hero">Book a FREE chat</a>
-                <span class="hero-guarantee">Proposed 14-day trial. Duration, plan eligibility and terms to be confirmed; registration is disabled in this preview.</span>
-            </div>
+      <div class="container hero-container">
+        <div class="hero-copy">
+          <span class="hero-kicker"><span class="status-dot"></span> SMARTER SOCIAL MARKETING FOR UK BUSINESSES</span>
+          <h1 class="hero-title">Your competitors are posting.<br><span>Are you being seen?</span></h1>
+          <p class="hero-subtitle">Be seen. Stay remembered. Take control of your social media with a single platform and the option of managed content support.</p>
+          <div class="hero-actions">
+            <a href="#pricing" class="btn btn-hero">Explore proposed plans <span aria-hidden="true">↗</span></a>
+            <a href="#discovery" class="btn btn-hero secondary-hero">Book a FREE chat</a>
+          </div>
+          <p class="hero-guarantee">Proposed 14-day FREE trial. Terms and availability to be confirmed; no live registration in this preview.</p>
+          <div class="hero-brand-rule"><span>We don’t just talk about Ai.<br><strong>We prove it, and we do!</strong></span></div>
         </div>
+        <div class="hero-media" aria-label="Illustrative social media content examples">
+          <div class="media-accent" aria-hidden="true"></div>
+          <article class="post-card side-post left-post">
+            <img src="assets/v3-media/hospitality.jpg" alt="Illustrative café owner at her coffee counter" width="560" height="842" loading="eager">
+            <div class="post-caption"><small>HOSPITALITY</small><strong>Make the next visit happen.</strong><span>Seasonal offers · local stories</span></div>
+          </article>
+          <article class="post-card main-post">
+            <div class="post-top"><span class="post-avatar">M</span><span><strong>MediaManagerPro</strong><small>Example content</small></span><span class="post-menu" aria-hidden="true">•••</span></div>
+            <img src="assets/v3-media/professional.jpg" alt="Illustrative professional business owner using a smartphone" width="560" height="842" loading="eager" fetchpriority="high">
+            <div class="post-caption"><small>BRAND VISIBILITY</small><strong>More time for your business.</strong><span>Expertise · helpful tips · enquiries</span></div>
+            <div class="post-foot"><span>♡</span><span>◯</span><span>↗</span><span class="state-pill">Draft for approval</span></div>
+          </article>
+          <article class="post-card side-post right-post">
+            <img src="assets/v3-media/trades.jpg" alt="Illustrative local trade business owner holding a tablet" width="560" height="842" loading="eager">
+            <div class="post-caption"><small>LOCAL SERVICES</small><strong>Turn interest into enquiries.</strong><span>Service reminders · FAQs</span></div>
+          </article>
+          <div class="media-label"><span class="sparkle" aria-hidden="true">✦</span><span>Content for your business.<br><strong>Not someone else's.</strong></span></div>
+          <p class="media-disclaimer">Illustrative imagery and sample posts. Not actual client results.</p>
+        </div>
+      </div>
     </section>
 
     <!-- Supported Social Platforms Bar -->
     <section id="features" class="platforms-bar">
         <div class="container text-center">
-            <p class="platforms-title">Social networks to review for your chosen package</p>
+            <p class="platforms-title">BE VISIBLE WHERE YOUR CUSTOMERS ALREADY SPEND TIME</p>
             <div class="platforms-grid">
                 <div class="platform-card"><strong>Facebook</strong></div>
                 <div class="platform-card"><strong>Instagram</strong></div>
@@ -530,8 +652,8 @@ html{scroll-behavior:smooth} section[id]{scroll-margin-top:120px} .staging-notic
     <section id="pinch-points" class="pinch-points-section">
         <div class="container">
             <div class="section-header">
-                <h2>Solving The 6 Core Social Media Pinch Points for SMEs</h2>
-                <p>Focus on your business while we help you plan consistent, relevant social content. These examples illustrate the proposed service.</p>
+                <span class="eyebrow">The real cost of going quiet</span><h2>When business gets busy,<br>does your social media go silent?</h2>
+                <p>Six common challenges UK businesses face. A consistent plan can help you make the most of every opportunity.</p>
             </div>
 
             <div class="video-grid">
@@ -547,7 +669,7 @@ html{scroll-behavior:smooth} section[id]{scroll-margin-top:120px} .staging-notic
 
     <section id="automation" class="automation-section">
       <div class="container">
-        <div class="section-header"><span class="eyebrow">Proposed managed workflow</span><h2>Smarter social marketing, with you in control</h2><p>Designed for busy UK business owners. We are validating the workflow in a test workspace before offering it to customers.</p></div>
+        <div class="section-header"><span class="eyebrow">Proposed managed workflow</span><h2>Stop juggling tasks.<br>Start making your content work harder.</h2><p>Designed for busy UK business owners. We are validating the workflow in a test workspace before offering it to customers.</p></div>
         <ol class="workflow-grid">
           <li><span class="step-number">1</span><h3>Tell us about your business</h3><p>Choose your package, goals, audience, brand and social channels.</p></li>
           <li><span class="step-number">2</span><h3>Plan relevant content</h3><p>Prepare sector-specific captions, graphics and video ideas to match your agreed posting schedule.</p></li>
@@ -555,18 +677,18 @@ html{scroll-behavior:smooth} section[id]{scroll-margin-top:120px} .staging-notic
           <li><span class="step-number">4</span><h3>Schedule and improve</h3><p>Schedule approved posts and review performance to guide future content.</p></li>
         </ol>
         <div class="integration-note"><h3>Intelligent integrations</h3><p>For managed packages, our planned AI assistant connection (MCP) and Make workflow automation could reduce repetitive work, route new enquiries and prepare content for the correct client workspace. These connections are being validated; no automatic posting or onboarding is operating from this preview.</p></div>
-        <div class="section-header sector-heading"><h2>Content tailored to your industry</h2><p>Professional services are our proposed first pilot. Additional sectors are examples for future packages, subject to testing.</p></div>
+        <div class="section-header sector-heading"><h2>Relevant content.<br>For real businesses.</h2><p>Professional services are our proposed first pilot. Additional sectors are examples for future packages, subject to testing.</p></div>
         <div class="sector-grid">
-          <article><span class="eyebrow">First pilot</span><h3>Professional services</h3><p>Helpful expertise, client FAQs, case studies with permission and consultation enquiries.</p></article>
-          <article><span class="eyebrow">Future example</span><h3>Motoring and trades</h3><p>Maintenance advice, seasonal service reminders and appointment enquiries.</p></article>
-          <article><span class="eyebrow">Future example</span><h3>Hospitality and retail</h3><p>Seasonal offers, products, menus and local events.</p></article>
+          <article class="sector-card"><img src="assets/v3-media/professional.jpg" alt="Professional services owner with her phone" width="560" height="842" loading="lazy"><div class="sector-copy"><span class="eyebrow">First pilot</span><h3>Professional services</h3><p>Helpful expertise, client FAQs, case studies with permission and consultation enquiries.</p></div></article>
+          <article class="sector-card"><img src="assets/v3-media/trades.jpg" alt="Trade business owner in a workshop" width="560" height="842" loading="lazy"><div class="sector-copy"><span class="eyebrow">Future example</span><h3>Motoring and trades</h3><p>Maintenance advice, seasonal service reminders and appointment enquiries.</p></div></article>
+          <article class="sector-card"><img src="assets/v3-media/hospitality.jpg" alt="Independent café owner at her counter" width="560" height="842" loading="lazy"><div class="sector-copy"><span class="eyebrow">Future example</span><h3>Hospitality and retail</h3><p>Seasonal offers, products, menus and local events.</p></div></article>
         </div>
       </div>
     </section>
 
     <section id="comparison" class="comparison-section">
       <div class="container">
-        <div class="section-header"><h2>Two ways to work with us</h2><p>Choose a platform you manage yourself, or add the support your business needs.</p></div>
+        <div class="section-header"><span class="eyebrow">Your business. Your choice.</span><h2>Take control yourself.<br>Or get an extra pair of hands.</h2><p>Choose a platform you manage yourself, or add the support your business needs.</p></div>
         <div class="offer-grid">
           <article class="offer-card"><h3>Manage your own social media</h3><p>Grow or Thrive: explore software access for your team and manage your own planning, content and posting.</p><a href="#pricing" class="btn btn-outline">Explore software plans</a></article>
           <article class="offer-card"><h3>Get help with content and marketing</h3><p>A managed package combines platform access with an agreed content plan and approval process. Tell us what your business needs.</p><a href="#pricing" class="btn btn-primary">Explore managed support</a></article>
@@ -579,7 +701,7 @@ html{scroll-behavior:smooth} section[id]{scroll-margin-top:120px} .staging-notic
     <section id="pricing" class="pricing-section">
         <div class="container">
             <div class="section-header">
-                <h2>Transparent Software & Managed Packages</h2>
+                <span class="eyebrow">A plan that fits your business</span><h2>Spend less time posting.<br>More time doing what you do best.</h2>
                 <p>Illustrative NotebookLM pricing, excluding VAT, and proposed inclusions for review only. Exact features, limits, annual savings and trial terms are not yet confirmed.</p>
             </div>
 
@@ -711,7 +833,7 @@ html{scroll-behavior:smooth} section[id]{scroll-margin-top:120px} .staging-notic
 
     <section id="discovery" class="discovery-section">
       <div class="container">
-        <div class="section-header"><h2>Find out where AI and social marketing could help your business</h2><p>Start with a free assessment, or talk to us about the support you need.</p></div>
+        <div class="section-header"><span class="eyebrow">Your next step starts here</span><h2>Don’t let another week go quiet.</h2><p>Start with a free assessment, or talk to us about where AI and social marketing could help your business.</p></div>
         <div class="offer-grid">
           <article class="offer-card"><h3>Free AI business assessment</h3><p>Explore where AI, automation and better systems may save time and improve your business.</p><a class="btn btn-outline" href="https://aiautomation.aiconsultancy.org.uk/" target="_blank" rel="noopener noreferrer">View AI assessment</a></article>
           <article class="offer-card"><h3>Free 15-minute social media audit chat</h3><p>Discuss your current social channels, posting routine, budget and pain points.</p><a class="btn btn-primary" href="https://tidycal.com/markfenty/15-minute-meeting-1vrxkdd-1xowgdy-m48w8jn" target="_blank" rel="noopener noreferrer">View booking options</a></article>
