@@ -893,6 +893,14 @@ section[id]{scroll-margin-top:120px}
 #pricing .managed-pending{grid-column:1/-1;max-width:520px;width:100%;justify-self:center}
 @media(max-width:700px){#pricing .pricing-grid{grid-template-columns:minmax(0,1fr)}#pricing .platform-plan .card-header{min-height:0}#pricing .managed-pending{grid-column:auto}}
 
+
+/* Trial action, reassurance and linked slogan within each software tier. */
+#pricing .plan-trial-footer{margin-top:auto;display:flex;flex-direction:column;align-items:center;gap:9px;width:100%;padding-top:6px;text-align:center}
+#pricing .plan-trial-footer .btn{width:min(100%,280px);min-height:44px;align-self:center;margin:0}
+#pricing .plan-trial-reassurance{font-size:15px;font-weight:600;line-height:1.4;color:var(--plan-colour);margin:0;text-align:center}
+#pricing .plan-trial-slogan{font-size:clamp(12px,1.2vw,15px);font-weight:400;line-height:1.4;margin:0;text-align:center}
+#pricing .plan-trial-slogan a{font-weight:400;color:var(--plan-colour);text-decoration:underline;text-underline-offset:3px}
+#pricing .plan-trial-slogan a:hover,#pricing .plan-trial-slogan a:focus-visible{color:#005959}
 </style>
 </head>
 <body>
@@ -1074,7 +1082,7 @@ section[id]{scroll-margin-top:120px}
                         <li>5,000 monthly campaign entries</li>
                         <li>Client approval workflow (to verify)</li>
                     </ul>
-                    <a href="#onboard" class="btn btn-outline" data-plan="GROW (£39.99/mo)">Test GROW selection</a>
+                    <div class="plan-trial-footer"><a href="https://socials.mediamanagerpro.com/rsa5fc41b2c6704545f5b391c33ec85421c" target="_blank" rel="noopener noreferrer" class="btn btn-primary" aria-label="Try our FREE 14 day Trial (opens in a new tab)">Try our FREE 14 day Trial</a><p class="plan-trial-reassurance">No Credit Card - No Obligation</p><p class="plan-trial-slogan"><a href="http://AiConsultancy.org.uk" target="_blank" rel="noopener noreferrer">We don't just talk about AI. We prove it, and we do!</a></p></div>
                 </div>
 
                 <!-- THRIVE -->
@@ -1093,7 +1101,7 @@ section[id]{scroll-margin-top:120px}
                         <li>AI writer premium & asset analysis</li>
                         <li>Full viral sweepstakes suite</li>
                     </ul>
-                    <a href="#onboard" class="btn btn-primary" data-plan="THRIVE (£49.99/mo)">Test THRIVE selection</a>
+                    <div class="plan-trial-footer"><a href="https://socials.mediamanagerpro.com/rsa5fc41b2c6704545f5b391c33ec85421c" target="_blank" rel="noopener noreferrer" class="btn btn-primary" aria-label="Try our FREE 14 day Trial (opens in a new tab)">Try our FREE 14 day Trial</a><p class="plan-trial-reassurance">No Credit Card - No Obligation</p><p class="plan-trial-slogan"><a href="http://AiConsultancy.org.uk" target="_blank" rel="noopener noreferrer">We don't just talk about AI. We prove it, and we do!</a></p></div>
                 </div>
 
                 <!-- Managed Starter (retained pending replacement copy) -->
