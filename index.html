@@ -639,6 +639,28 @@ section[id]{scroll-margin-top:120px}
 .video-body{padding-top:21px}
 @media(max-width:560px){.video-wrapper.pinch-media{aspect-ratio:16/10}.pinch-tag{bottom:12px;left:12px}}
 @media(prefers-reduced-motion:reduce){.nav-links a,.nav-js .navbar.nav-open .nav-links{animation:none;transform:none}.nav-links a::after,.menu-lines i,.pinch-media img{transition:none}.video-card:hover .pinch-media img{transform:none}}
+
+/* Sentence case, platform gallery and centred cards — V3 review */
+.eyebrow,.platforms-title{text-transform:none}
+.platforms-title{font-size:clamp(13px,1.4vw,16px);letter-spacing:.025em;color:#17486a;margin-bottom:22px}
+.platforms-bar{padding:40px 0 42px}
+.platforms-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));max-width:780px;margin:0 auto;gap:12px}
+.platforms-grid .platform-card{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:9px;min-width:0;min-height:110px;text-align:center;padding:14px 7px;background:#f5fafd;border:1px solid #d9e8f1;border-radius:14px;color:#17486a;text-decoration:none;font-size:14px;line-height:1.25;transition:background .2s,transform .2s,box-shadow .2s}
+.platform-icon{display:grid;place-items:center;width:44px;height:44px}
+.platform-icon svg{display:block;width:38px;height:38px}
+.platforms-grid .platform-card:hover,.platforms-grid .platform-card:focus-visible{background:#e5f1f8;box-shadow:0 4px 16px #00599415;transform:translateY(-2px)}
+.pinch-tag{left:50%;right:auto;bottom:14px;transform:translateX(-50%);max-width:calc(100% - 24px);width:max-content;justify-content:center;text-align:center}
+.video-body{text-align:center}
+.pricing-card{text-align:center;justify-content:flex-start}
+.pricing-card .card-header{min-height:160px}
+.pricing-card .price{letter-spacing:-.045em}
+.pricing-card .price span{letter-spacing:normal;white-space:nowrap}
+.pricing-card .card-features{width:100%;text-align:center}
+.pricing-card .card-features li{text-align:center}
+.pricing-card .btn{margin-top:auto;align-self:stretch;text-align:center}
+@media(max-width:560px){.platforms-bar{padding:30px 0}.platforms-grid{gap:7px}.platforms-grid .platform-card{min-height:88px;padding:8px 3px;gap:7px;font-size:clamp(10px,2.8vw,12px);border-radius:10px;overflow-wrap:normal}.platform-icon{width:34px;height:34px}.platform-icon svg{width:30px;height:30px}.pinch-tag{left:50%;bottom:12px}.pricing-card .card-header{min-height:0}}
+@media(prefers-reduced-motion:reduce){.platforms-grid .platform-card:hover,.platforms-grid .platform-card:focus-visible{transform:none}}
+
 </style>
 </head>
 <body>
@@ -651,11 +673,11 @@ section[id]{scroll-margin-top:120px}
             <button type="button" class="nav-menu-toggle" aria-controls="mmp-main-navigation" aria-expanded="false"><span class="menu-lines" aria-hidden="true"><i></i><i></i><i></i></span><span class="nav-menu-text">Menu</span></button>
             <nav id="mmp-main-navigation" class="nav-links" aria-label="Main navigation">
                 <a href="#features">Features</a>
-                <a href="#pinch-points">Pinch Points</a>
+                <a href="#pinch-points">Pinch points</a>
                 <a href="#automation">Automation</a>
                 <a href="#comparison">Ways to work</a>
                 <a href="#pricing">Pricing</a>
-                <a href="#onboard">Client Intake</a>
+                <a href="#onboard">Client intake</a>
                 <a href="#discovery">Free assessment</a>
             </nav>
             <div class="nav-cta">
@@ -668,31 +690,31 @@ section[id]{scroll-margin-top:120px}
     <section class="hero">
       <div class="container hero-container">
         <div class="hero-copy">
-          <span class="hero-kicker"><span class="status-dot"></span> SMARTER SOCIAL MARKETING FOR UK BUSINESSES</span>
+          <span class="hero-kicker"><span class="status-dot"></span> Smarter social marketing for UK businesses</span>
           <h1 class="hero-title">Your competitors are posting.<br><span>Are you being seen?</span></h1>
           <p class="hero-subtitle">Be seen. Stay remembered. Take control of your social media with a single platform and the option of managed content support.</p>
           <div class="hero-actions">
             <a href="#pricing" class="btn btn-hero">Explore proposed plans <span aria-hidden="true">↗</span></a>
-            <a href="#discovery" class="btn btn-hero secondary-hero">Book a FREE chat</a>
+            <a href="#discovery" class="btn btn-hero secondary-hero">Book a free chat</a>
           </div>
-          <p class="hero-guarantee">Proposed 14-day FREE trial. Terms and availability to be confirmed; no live registration in this preview.</p>
+          <p class="hero-guarantee">Proposed 14-day free trial. Terms and availability to be confirmed; no live registration in this preview.</p>
           <div class="hero-brand-rule"><span>We don’t just talk about Ai.<br><strong>We prove it, and we do!</strong></span></div>
         </div>
         <div class="hero-media" aria-label="Illustrative social media content examples">
           <div class="media-accent" aria-hidden="true"></div>
           <article class="post-card side-post left-post">
             <img src="assets/v3-media/hospitality.jpg?v=95b08c8" alt="Illustrative café owner at her coffee counter" width="560" height="840" loading="eager">
-            <div class="post-caption"><small>HOSPITALITY</small><strong>Make the next visit happen.</strong><span>Seasonal offers · local stories</span></div>
+            <div class="post-caption"><small>Hospitality</small><strong>Make the next visit happen.</strong><span>Seasonal offers · local stories</span></div>
           </article>
           <article class="post-card main-post">
             <div class="post-top"><span class="post-avatar"><img src="/assets/brand-c/favicon.svg?v=concept-c-20261222" alt="" aria-hidden="true" width="24" height="24"></span><span><strong>MediaManagerPro</strong><small>Example content</small></span><span class="post-menu" aria-hidden="true">•••</span></div>
             <img src="assets/v3-media/professional.jpg?v=95b08c8" alt="Illustrative professional business owner using a smartphone" width="560" height="840" loading="eager" fetchpriority="high">
-            <div class="post-caption"><small>BRAND VISIBILITY</small><strong>More time for your business.</strong><span>Expertise · helpful tips · enquiries</span></div>
+            <div class="post-caption"><small>Brand visibility</small><strong>More time for your business.</strong><span>Expertise · helpful tips · enquiries</span></div>
             <div class="post-foot"><span>♡</span><span>◯</span><span>↗</span><span class="state-pill">Draft for approval</span></div>
           </article>
           <article class="post-card side-post right-post">
             <img src="assets/v3-media/trades.jpg?v=95b08c8" alt="Illustrative local trade business owner holding a tablet" width="560" height="840" loading="eager">
-            <div class="post-caption"><small>LOCAL SERVICES</small><strong>Turn interest into enquiries.</strong><span>Service reminders · FAQs</span></div>
+            <div class="post-caption"><small>Local services</small><strong>Turn interest into enquiries.</strong><span>Service reminders · FAQs</span></div>
           </article>
           <div class="media-label"><span class="sparkle" aria-hidden="true">✦</span><span>Content for your business.<br><strong>Not someone else's.</strong></span></div>
           <p class="media-disclaimer">Illustrative imagery and sample posts. Not actual client results.</p>
@@ -700,24 +722,24 @@ section[id]{scroll-margin-top:120px}
       </div>
     </section>
 
-    <!-- Supported Social Platforms Bar -->
+    <!-- Platform marks: Simple Icons v12 (CC0 project; brand trademarks remain their owners’ property). Identification links only; no affiliation implied. -->
     <section id="features" class="platforms-bar">
         <div class="container text-center">
-            <p class="platforms-title">BE VISIBLE WHERE YOUR CUSTOMERS ALREADY SPEND TIME</p>
+            <p class="platforms-title">Be visible where your customers already spend time</p>
             <div class="platforms-grid">
-                <div class="platform-card"><strong>Facebook</strong></div>
-                <div class="platform-card"><strong>Instagram</strong></div>
-                <div class="platform-card"><strong>Twitter / X</strong></div>
-                <div class="platform-card"><strong>LinkedIn</strong></div>
-                <div class="platform-card"><strong>YouTube</strong></div>
-                <div class="platform-card"><strong>Pinterest</strong></div>
-                <div class="platform-card"><strong>Google Business</strong></div>
-                <div class="platform-card"><strong>TikTok</strong></div>
+                <a class="platform-card" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook (opens in a new tab)"><span class="platform-icon"><svg aria-hidden="true" focusable="false" width="40" height="40" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill="#1877F2" d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></span><strong>Facebook</strong></a>
+                <a class="platform-card" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram (opens in a new tab)"><span class="platform-icon"><svg aria-hidden="true" focusable="false" width="40" height="40" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill="#E4405F" d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></span><strong>Instagram</strong></a>
+                <a class="platform-card" href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="Twitter / X (opens in a new tab)"><span class="platform-icon"><svg aria-hidden="true" focusable="false" width="40" height="40" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill="#111111" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></span><strong>Twitter / X</strong></a>
+                <a class="platform-card" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)"><span class="platform-icon"><svg aria-hidden="true" focusable="false" width="40" height="40" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill="#0A66C2" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></span><strong>LinkedIn</strong></a>
+                <a class="platform-card" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube (opens in a new tab)"><span class="platform-icon"><svg aria-hidden="true" focusable="false" width="40" height="40" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill="#FF0000" d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></span><strong>YouTube</strong></a>
+                <a class="platform-card" href="https://www.pinterest.com/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest (opens in a new tab)"><span class="platform-icon"><svg aria-hidden="true" focusable="false" width="40" height="40" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill="#BD081C" d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.162-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.401.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.354-.629-2.758-1.379l-.749 2.848c-.269 1.045-1.004 2.352-1.498 3.146 1.123.345 2.306.535 3.55.535 6.607 0 11.985-5.365 11.985-11.987C23.97 5.39 18.592.026 11.985.026L12.017 0z"/></svg></span><strong>Pinterest</strong></a>
+                <a class="platform-card" href="https://business.google.com/uk/business-profile/" target="_blank" rel="noopener noreferrer" aria-label="Google Business (opens in a new tab)"><span class="platform-icon"><svg aria-hidden="true" focusable="false" width="40" height="40" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill="#4285F4" d="M3.273 1.636c-.736 0-1.363.492-1.568 1.16L0 9.272c0 1.664 1.336 3 3 3a3 3 0 003-3c0 1.664 1.336 3 3 3a3 3 0 003-3c0 1.65 1.35 3 3 3 1.664 0 3-1.336 3-3 0 1.664 1.336 3 3 3s3-1.336 3-3l-1.705-6.476a1.646 1.646 0 00-1.568-1.16zm8.729 9.326c-.604 1.063-1.703 1.81-3.002 1.81-1.304 0-2.398-.747-3-1.806-.604 1.06-1.702 1.806-3 1.806-.484 0-.944-.1-1.363-.277v8.232c0 .9.736 1.637 1.636 1.637h17.454c.9 0 1.636-.737 1.636-1.637v-8.232a3.48 3.48 0 01-1.363.277c-1.304 0-2.398-.746-3-1.804-.602 1.058-1.696 1.804-3 1.804-1.299 0-2.394-.75-2.998-1.81zm5.725 3.765c.808 0 1.488.298 2.007.782l-.859.859a1.623 1.623 0 00-1.148-.447c-.98 0-1.772.827-1.772 1.806 0 .98.792 1.807 1.772 1.807.882 0 1.485-.501 1.615-1.191h-1.615v-1.16h2.826c.035.196.054.4.054.613 0 1.714-1.147 2.931-2.88 2.931a3 3 0 010-6z"/></svg></span><strong>Google Business</strong></a>
+                <a class="platform-card" href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="TikTok (opens in a new tab)"><span class="platform-icon"><svg aria-hidden="true" focusable="false" width="40" height="40" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill="#111111" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></span><strong>TikTok</strong></a>
             </div>
         </div>
     </section>
 
-    <!-- 6 Business Pinch Points & Video Guides -->
+    <!-- 6 Business Pinch points & Video Guides -->
     <section id="pinch-points" class="pinch-points-section">
         <div class="container">
             <div class="section-header">
@@ -726,12 +748,12 @@ section[id]{scroll-margin-top:120px}
             </div>
 
             <div class="video-grid">
-                <article class="video-card"><div class="video-wrapper pinch-media"><img src="/assets/pinch-points/time-pressure.webp?v=20261222" alt="Busy small business owner juggling her smartphone, laptop and diary" width="508" height="508" loading="lazy" decoding="async"><div class="pinch-tag"><span class="point-number">01</span><span>Save time</span></div></div><div class="video-body"><h3>Time Crunch & Content Overload</h3><p>Plan a month's content around your offers and business priorities rather than starting from scratch each day.</p></div></article>
-                <article class="video-card"><div class="video-wrapper pinch-media"><img src="/assets/pinch-points/consistent-posting.webp?v=20261222" alt="Business owner considering gaps in his weekly content calendar" width="508" height="508" loading="lazy" decoding="async"><div class="pinch-tag"><span class="point-number">02</span><span>Build consistency</span></div></div><div class="video-body"><h3>Inconsistent Posting & Low Reach</h3><p>Create a realistic publishing calendar with content tailored to each selected social network.</p></div></article>
-                <article class="video-card"><div class="video-wrapper pinch-media"><img src="/assets/pinch-points/quality-approval.webp?v=20261222" alt="Two colleagues checking a branded visual before approval" width="508" height="508" loading="lazy" decoding="async"><div class="pinch-tag"><span class="point-number">03</span><span>Stay in control</span></div></div><div class="video-body"><h3>Quality Control & Brand Risk</h3><p>Review draft captions and graphics before approving them for scheduling. The approval workflow will be tested before launch.</p></div></article>
-                <article class="video-card"><div class="video-wrapper pinch-media"><img src="/assets/pinch-points/missed-enquiries.webp?v=20261222" alt="Café owner checking customer enquiries on a smartphone while working" width="508" height="508" loading="lazy" decoding="async"><div class="pinch-tag"><span class="point-number">04</span><span>Follow up leads</span></div></div><div class="video-body"><h3>Missed Leads & Inbox Chaos</h3><p>Organise enquiries and follow-ups so promising conversations are not overlooked. Social Inbox coverage depends on verified network support.</p></div></article>
-                <article class="video-card"><div class="video-wrapper pinch-media"><img src="/assets/pinch-points/creative-production.webp?v=20261222" alt="Small business creator filming a product with a smartphone and studio lighting" width="508" height="508" loading="lazy" decoding="async"><div class="pinch-tag"><span class="point-number">05</span><span>Make content memorable</span></div></div><div class="video-body"><h3>High Production & Creative Costs</h3><p>Use branded visuals, short videos and clear calls to action as part of an agreed content package.</p></div></article>
-                <article class="video-card"><div class="video-wrapper pinch-media"><img src="/assets/pinch-points/campaign-planning.webp?v=20261222" alt="Two entrepreneurs planning a promotional campaign with a tablet and calendar" width="508" height="508" loading="lazy" decoding="async"><div class="pinch-tag"><span class="point-number">06</span><span>Create demand</span></div></div><div class="video-body"><h3>Campaign & Contest Complexity</h3><p>Plan campaigns and promotional content suited to your audience. Campaign capabilities and package limits remain to be verified.</p></div></article>
+                <article class="video-card"><div class="video-wrapper pinch-media"><img src="/assets/pinch-points/time-pressure.webp?v=20261222" alt="Busy small business owner juggling her smartphone, laptop and diary" width="508" height="508" loading="lazy" decoding="async"><div class="pinch-tag"><span class="point-number">01</span><span>Save time</span></div></div><div class="video-body"><h3>Time crunch & content overload</h3><p>Plan a month's content around your offers and business priorities rather than starting from scratch each day.</p></div></article>
+                <article class="video-card"><div class="video-wrapper pinch-media"><img src="/assets/pinch-points/consistent-posting.webp?v=20261222" alt="Business owner considering gaps in his weekly content calendar" width="508" height="508" loading="lazy" decoding="async"><div class="pinch-tag"><span class="point-number">02</span><span>Build consistency</span></div></div><div class="video-body"><h3>Inconsistent posting & low reach</h3><p>Create a realistic publishing calendar with content tailored to each selected social network.</p></div></article>
+                <article class="video-card"><div class="video-wrapper pinch-media"><img src="/assets/pinch-points/quality-approval.webp?v=20261222" alt="Two colleagues checking a branded visual before approval" width="508" height="508" loading="lazy" decoding="async"><div class="pinch-tag"><span class="point-number">03</span><span>Stay in control</span></div></div><div class="video-body"><h3>Quality control & brand risk</h3><p>Review draft captions and graphics before approving them for scheduling. The approval workflow will be tested before launch.</p></div></article>
+                <article class="video-card"><div class="video-wrapper pinch-media"><img src="/assets/pinch-points/missed-enquiries.webp?v=20261222" alt="Café owner checking customer enquiries on a smartphone while working" width="508" height="508" loading="lazy" decoding="async"><div class="pinch-tag"><span class="point-number">04</span><span>Follow up leads</span></div></div><div class="video-body"><h3>Missed leads & inbox chaos</h3><p>Organise enquiries and follow-ups so promising conversations are not overlooked. Social Inbox coverage depends on verified network support.</p></div></article>
+                <article class="video-card"><div class="video-wrapper pinch-media"><img src="/assets/pinch-points/creative-production.webp?v=20261222" alt="Small business creator filming a product with a smartphone and studio lighting" width="508" height="508" loading="lazy" decoding="async"><div class="pinch-tag"><span class="point-number">05</span><span>Make content memorable</span></div></div><div class="video-body"><h3>High production & creative costs</h3><p>Use branded visuals, short videos and clear calls to action as part of an agreed content package.</p></div></article>
+                <article class="video-card"><div class="video-wrapper pinch-media"><img src="/assets/pinch-points/campaign-planning.webp?v=20261222" alt="Two entrepreneurs planning a promotional campaign with a tablet and calendar" width="508" height="508" loading="lazy" decoding="async"><div class="pinch-tag"><span class="point-number">06</span><span>Create demand</span></div></div><div class="video-body"><h3>Campaign & contest complexity</h3><p>Plan campaigns and promotional content suited to your audience. Campaign capabilities and package limits remain to be verified.</p></div></article>
             </div>
         </div>
     </section>
@@ -778,15 +800,15 @@ section[id]{scroll-margin-top:120px}
                 <!-- Grow Plan -->
                 <div class="pricing-card">
                     <div class="card-header">
-                        <h3>Grow Software Plan</h3>
+                        <h3>Grow software plan</h3>
                         <div class="price">£39.99 <span>/ month ex VAT</span></div>
                         <p class="annual-note">Proposed annual option: £35.99/mo equivalent, subject to confirmation</p>
                     </div>
                     <ul class="card-features">
-                        <li>30 Social Media Profiles</li>
-                        <li>20 Automated RSS News Feeds</li>
-                        <li>3 Team User Logins</li>
-                        <li>5,000 Monthly Campaign Entries</li>
+                        <li>30 social media profiles</li>
+                        <li>20 automated RSS news feeds</li>
+                        <li>3 team user logins</li>
+                        <li>5,000 monthly campaign entries</li>
                         <li>Client approval workflow (to verify)</li>
                     </ul>
                     <a href="#onboard" class="btn btn-outline" data-plan="Self-Serve Grow Plan (£39.99/mo)">Test Grow selection</a>
@@ -796,17 +818,17 @@ section[id]{scroll-margin-top:120px}
                 <div class="pricing-card featured">
                     
                     <div class="card-header">
-                        <h3>Thrive Software Plan</h3>
+                        <h3>Thrive software plan</h3>
                         <div class="price">£49.99 <span>/ month ex VAT</span></div>
                         <p class="annual-note">Proposed annual option: £44.99/mo equivalent, subject to confirmation</p>
                     </div>
                     <ul class="card-features">
-                        <li>60 Social Media Profiles</li>
-                        <li>100 Automated RSS News Feeds</li>
-                        <li>30 Team User Logins</li>
-                        <li>100,000 Monthly Campaign Entries</li>
-                        <li>AI Writer Premium & Asset Analysis</li>
-                        <li>Full Viral Sweepstakes Suite</li>
+                        <li>60 social media profiles</li>
+                        <li>100 automated RSS news feeds</li>
+                        <li>30 team user logins</li>
+                        <li>100,000 monthly campaign entries</li>
+                        <li>AI writer premium & asset analysis</li>
+                        <li>Full viral sweepstakes suite</li>
                     </ul>
                     <a href="#onboard" class="btn btn-primary" data-plan="Self-Serve Thrive Plan (£49.99/mo)">Test Thrive selection</a>
                 </div>
@@ -814,16 +836,16 @@ section[id]{scroll-margin-top:120px}
                 <!-- Managed Starter -->
                 <div class="pricing-card">
                     <div class="card-header">
-                        <h3>Starter Managed Package</h3>
+                        <h3>Starter managed package</h3>
                         <div class="price">£199 <span>/ month ex VAT</span></div>
-                        <p class="annual-note">Done-For-You Content Management</p>
+                        <p class="annual-note">Done-for-you content management</p>
                     </div>
                     <ul class="card-features">
-                        <li>8 to 12 Custom Posts per Month</li>
-                        <li>Branded Visual Graphics</li>
-                        <li>RSS Automated Syndication</li>
+                        <li>8 to 12 custom posts per month</li>
+                        <li>Branded visual graphics</li>
+                        <li>RSS automated syndication</li>
                         <li>Client approval workflow (to verify)</li>
-                        <li>Monthly Performance Reports</li>
+                        <li>Monthly performance reports</li>
                     </ul>
                     <a href="#onboard" class="btn btn-outline" data-plan="Starter Managed Package (£199/mo)">Test managed selection</a>
                 </div>
@@ -836,45 +858,45 @@ section[id]{scroll-margin-top:120px}
         <div class="container">
             <div class="form-wrapper">
                 <div class="section-header">
-                    <h2>Client Strategy & Asset Setup Form</h2>
+                    <h2>Client strategy & asset setup form</h2>
                     <p>Try the draft form with fictional details only. This preview does not transmit or store information.</p>
                 </div>
 
                 <form id="intakeForm" class="intake-form" method="post">
                     <div class="form-group">
-                        <label for="client_name">Full Name *</label>
+                        <label for="client_name">Full name *</label>
                         <input type="text" id="client_name" name="client_name" required placeholder="e.g. Sarah Jenkins">
                     </div>
 
                     <div class="form-group">
-                        <label for="company_name">Company / Trading Name *</label>
+                        <label for="company_name">Company / trading name *</label>
                         <input type="text" id="company_name" name="company_name" required placeholder="e.g. Grimsby Fresh Catch Ltd">
                     </div>
 
                     <div class="form-row">
                         <div class="form-group col-6">
-                            <label for="email">Email Address *</label>
+                            <label for="email">Email address *</label>
                             <input type="email" id="email" name="email" required placeholder="sarah@example.co.uk">
                         </div>
                         <div class="form-group col-6">
-                            <label for="phone">Telephone Number *</label>
+                            <label for="phone">Telephone number *</label>
                             <input type="tel" id="phone" name="phone" required placeholder="+44 7700 900123">
                         </div>
                     </div>
 
                     <div class="form-group">
-                        <label for="package_selected">Package Selected *</label>
+                        <label for="package_selected">Package selected *</label>
                         <select id="package_selected" name="package_selected" required>
                             <option value="" selected disabled>Choose a package</option>
-                            <option value="Self-Serve Thrive Plan (£49.99/mo)">Self-Serve Thrive Plan (£49.99 / month ex VAT)</option>
-                            <option value="Self-Serve Grow Plan (£39.99/mo)">Self-Serve Grow Plan (£39.99 / month ex VAT)</option>
-                            <option value="Starter Managed Package (£199/mo)">Starter Managed Package (£199 / month ex VAT)</option>
+                            <option value="Self-Serve Thrive Plan (£49.99/mo)">Self-serve Thrive plan (£49.99 / month ex VAT)</option>
+                            <option value="Self-Serve Grow Plan (£39.99/mo)">Self-serve Grow plan (£39.99 / month ex VAT)</option>
+                            <option value="Starter Managed Package (£199/mo)">Starter managed package (£199 / month ex VAT)</option>
                             <option value="Not sure yet">Not sure yet – discuss my requirements</option>
                         </select>
                     </div>
 
                     <div class="form-group">
-                        <fieldset class="networks"><legend>Target Social Media Networks (Select all that apply) *</legend>
+                        <fieldset class="networks"><legend>Target social media networks (select all that apply) *</legend>
                         <div class="checkbox-grid">
                             <label><input type="checkbox" name="social_platforms" value="Facebook"> Facebook</label>
                             <label><input type="checkbox" name="social_platforms" value="Instagram"> Instagram</label>
@@ -889,11 +911,11 @@ section[id]{scroll-margin-top:120px}
                     </div>
 
                     <div class="form-group">
-                        <label for="key_offers">Core Offers & Business Details</label>
+                        <label for="key_offers">Core offers & business details</label>
                         <textarea id="key_offers" name="key_offers" rows="3" placeholder="Describe your key products, promotions, or target audience in North East Lincolnshire..."></textarea>
                     </div>
 
-                    <button type="submit" class="btn btn-hero btn-block">Test Onboarding Form</button>
+                    <button type="submit" class="btn btn-hero btn-block">Test onboarding form</button>
                     <div id="formResponse" class="form-response" role="status" aria-live="polite"></div>
                 </form>
             </div>
@@ -914,8 +936,8 @@ section[id]{scroll-margin-top:120px}
     <footer class="footer">
         <div class="container footer-container">
             <a class="footer-brand" href="#" aria-label="MediaManagerPro home"><img src="/assets/brand-c/logo-reversed.svg?v=concept-c-20261222" width="1150" height="264" alt="MediaManagerPro — Managing Socials...Affordably!"></a>
-            <p>&copy; 2026 MediaManagerPro.com. All Rights Reserved. Owned and operated by AiConsultancy.org.uk (Mark Fenty).</p>
-            <p>Support: <a href="mailto:Support@MediaManagerPro.com">Support@MediaManagerPro.com</a> | Local Support: Grimsby & Cleethorpes, UK.</p>
+            <p>&copy; 2026 MediaManagerPro.com. All rights reserved. Owned and operated by AiConsultancy.org.uk (Mark Fenty).</p>
+            <p>Support: <a href="mailto:Support@MediaManagerPro.com">Support@MediaManagerPro.com</a> | Local support: Grimsby & Cleethorpes, UK.</p>
         </div>
     </footer>
 
