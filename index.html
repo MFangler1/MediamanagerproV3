@@ -1010,6 +1010,16 @@ section[id]{scroll-margin-top:120px}
 #comparison .offer-card,#comparison .trial-promo{border:1px solid #008080}
 @media(max-width:1100px){#automation .sector-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){#automation .sector-grid{grid-template-columns:1fr}}
+
+/* V3 pricing group review */
+#pricing .pricing-review-heading{text-align:center;font-size:clamp(22px,3.3vw,38px);max-width:100%;margin-inline:auto;line-height:1.2;text-wrap:balance}
+#pricing .pricing-review-heading span{display:block;text-wrap:balance}
+#pricing .pricing-guide{text-wrap:balance}
+#pricing .pricing-group-intro{max-width:1060px;margin:0 auto 24px;text-align:center;scroll-margin-top:125px}
+#pricing .managed-group-intro{margin-top:42px}
+#pricing .pricing-group-label{display:block;width:100%;box-sizing:border-box;margin:0 0 16px;border-radius:8px;padding:12px 18px;background:#005994;color:#fff;font-size:clamp(17px,2.4vw,23px);line-height:1.3;text-align:center;text-wrap:balance}
+#pricing .pricing-group-intro p{max-width:850px;margin:0 auto;text-align:center;text-wrap:balance;line-height:1.6;color:#23494d}
+#automation .sector-card:nth-child(-n+2) img{object-position:center center}
 </style>
 </head>
 <body>
@@ -1144,8 +1154,8 @@ section[id]{scroll-margin-top:120px}
         <div class="integration-note"><h3>Intelligent integrations</h3><p>For managed packages, our planned AI assistant connection (MCP) and Make workflow automation could reduce repetitive work, route new enquiries and prepare content for the correct client workspace. </p></div>
         <div class="section-header sector-heading"><h2>Relevant content.<br>For real businesses.</h2><p>Illustrative content ideas for different businesses. Managed packages remain subject to testing.</p></div>
         <div class="sector-grid">
-          <article class="sector-card"><img src="assets/v3-media/professional.jpg?v=95b08c8" alt="Professional services owner with her phone" width="560" height="840" loading="lazy"><div class="sector-copy"><h3>Professional services</h3><p>Helpful expertise, client FAQs, case studies with permission and consultation enquiries.</p></div></article>
-          <article class="sector-card"><img src="assets/v3-media/trades.jpg?v=95b08c8" alt="Trade business owner in a workshop" width="560" height="840" loading="lazy"><div class="sector-copy"><h3>Motoring and trades</h3><p>Maintenance advice, seasonal service reminders and appointment enquiries.</p></div></article>
+          <article class="sector-card"><img src="/assets/v3-media/professional-man-20261228.webp" alt="Professional services business owner working at his laptop" width="1000" height="667" loading="lazy" decoding="async"><div class="sector-copy"><h3>Professional services</h3><p>Helpful expertise, client FAQs, case studies with permission and consultation enquiries.</p></div></article>
+          <article class="sector-card"><img src="/assets/v3-media/mechanic-engine-20261228.webp" alt="Male mechanic inspecting a car engine under the open bonnet" width="1000" height="667" loading="lazy" decoding="async"><div class="sector-copy"><h3>Motoring and trades</h3><p>Maintenance advice, seasonal service reminders and appointment enquiries.</p></div></article>
           <article class="sector-card"><img src="assets/v3-media/hospitality.jpg?v=95b08c8" alt="Independent café owner at her counter" width="560" height="840" loading="lazy"><div class="sector-copy"><h3>Hospitality and retail</h3><p>Seasonal offers, products, menus and local events.</p></div></article>
           <article class="sector-card"><img src="/assets/pinch-points/creative-production.webp?v=20261222" alt="Small business creator filming a product with a smartphone and studio lighting" width="508" height="508" loading="lazy" decoding="async"><div class="sector-copy"><h3>Creative businesses</h3><p>Showcase your work, share behind-the-scenes content and attract new enquiries.</p></div></article>
         </div>
@@ -1157,7 +1167,7 @@ section[id]{scroll-margin-top:120px}
         <div class="section-header"><span class="eyebrow section-kicker section-label">Your business. Your choice.</span><h2>Take control yourself.<br>Or get an extra pair of hands.</h2><p>Choose a platform you manage yourself, or add the support your business needs.</p></div>
         <div class="offer-grid">
           <article class="offer-card"><h3>Manage your own social media</h3><p>GROW or THRIVE: explore software access for your team and manage your own planning, content and posting.</p><a href="#pricing" class="btn btn-outline">Explore software plans</a></article>
-          <article class="offer-card"><h3>Get help with content and marketing</h3><p>A managed package combines platform access with an agreed content plan and approval process. Tell us what your business needs.</p><a href="#grow-bundle" class="btn btn-primary">Explore managed support</a></article>
+          <article class="offer-card"><h3>Get help with content and marketing</h3><p>A managed package combines platform access with an agreed content plan and approval process. Tell us what your business needs.</p><a href="#managed-options" class="btn btn-primary">Explore managed support</a></article>
         </div>
         
         <a href="https://socials.mediamanagerpro.com/rsa5fc41b2c6704545f5b391c33ec85421c" target="_blank" rel="noopener noreferrer" class="trial-promo trial-promo-wide" aria-label="Start your FREE 14 Day trial on the external registration page (opens in a new tab)"><span class="trial-promo-copy"><strong>FREE 14 Day trial</strong><span>No obligation trial (No card required)</span><span class="trial-slogan">Managing your socials...Affordably</span></span><span class="trial-action">Start your FREE trial <span aria-hidden="true">↗</span></span></a>
@@ -1168,10 +1178,11 @@ section[id]{scroll-margin-top:120px}
     <section id="pricing" class="pricing-section">
         <div class="container">
             <div class="section-header">
-                <span class="eyebrow section-label">A plan that fits your business</span><h2>Spend less time posting.<br>More time doing what you do best.</h2><p class="pricing-guide">Choose GROW or THRIVE to manage your own socials. Choose the matching bundle if you want us to create, plan and post content for you.</p><div class="pricing-jump"><a class="btn btn-primary" href="#software-options">Software only</a><a class="btn btn-primary teal-action" href="#grow-bundle">Done-for-you bundles</a></div>
+                <span class="eyebrow section-label">A plan that fits your business</span><h2 class="pricing-review-heading"><span>Spend less time creating and posting.</span><span>Then you can spend more time doing what you do best!</span></h2><p class="pricing-guide">Choose the platform or bundle that suits your business. We are here to help so please ask.</p>
             </div>
 
-            <div class="pricing-grid" id="software-options">
+            <div class="pricing-group-intro" id="software-options"><h3 class="pricing-group-label">GROW &amp; THRIVE Software platforms</h3><p>You create content, You schedule, You post what you want, when you want. <strong>100% yours!</strong> (Full video training and email support available).</p></div>
+            <div class="pricing-grid">
                 <!-- GROW -->
                 <div class="pricing-card platform-plan grow-plan">
                     <div class="card-header">
@@ -1208,6 +1219,9 @@ section[id]{scroll-margin-top:120px}
                     <div class="plan-trial-footer"><a href="https://socials.mediamanagerpro.com/rsa5fc41b2c6704545f5b391c33ec85421c" target="_blank" rel="noopener noreferrer" class="btn btn-primary" aria-label="Try our FREE 14 day Trial (opens in a new tab)">Try our FREE 14 day Trial</a><p class="plan-trial-reassurance">No Credit Card - No Obligation</p><p class="plan-cancellation">No long term contracts - Cancel anytime</p></div>
                 </div>
 
+            </div>
+            <div class="pricing-group-intro managed-group-intro" id="managed-options"><h3 class="pricing-group-label">Done-for-you bundle</h3><p>Now let our expert marketing team create eye catching content and post for you when you want. We become your marketing agency and you always approve before posting.</p></div>
+            <div class="pricing-grid">
                 <!-- GROW BUNDLE -->
                 <div id="grow-bundle" class="pricing-card platform-plan managed-bundle grow-plan">
                     <div class="card-header">
