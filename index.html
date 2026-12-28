@@ -762,7 +762,7 @@ section[id]{scroll-margin-top:120px}
 .hero-copy{container-type:inline-size}
 .hero-title{font-size:clamp(19px,7.05cqi,52px);letter-spacing:-.04em;line-height:1.15;text-align:center}
 .hero-title .hero-title-line{display:block;white-space:nowrap;color:#173d49}
-.hero-title .hero-title-question{color:#005994;margin-top:.35em}
+.hero-title .hero-title-question{color:#008080;margin-top:.35em}
 @media(max-width:360px){.hero-title{font-size:clamp(17px,7.05cqi,23px)}}
 
 /* Equal sizing for the approved hero calls to action and promotional lettering. */
@@ -1063,7 +1063,7 @@ section[id]{scroll-margin-top:120px}
 
 
 /* Hero and service-choice review */
-.hero .hero-title .hero-title-question{color:#005994}
+.hero .hero-title .hero-title-question{color:#008080;white-space:normal;text-wrap:balance}
 #automation .integration-note p{text-align:center;text-wrap:balance}
 #automation .sector-heading h2{font-size:clamp(23px,4vw,46px);text-wrap:balance}
 #comparison .comparison-review-heading{font-size:clamp(22px,2.4vw,32px);max-width:100%;text-align:center;line-height:1.25;text-wrap:balance}
@@ -1101,8 +1101,8 @@ section[id]{scroll-margin-top:120px}
 .package-overview{padding:clamp(48px,6vw,76px) 0;background:#f3f8fa;border-top:1px solid #cfe4eb;border-bottom:1px solid #cfe4eb}
 .package-overview .section-header{margin:0 auto 28px;text-align:center}
 .package-overview .section-header h2{color:#008080;font-size:clamp(27px,4vw,43px);text-wrap:balance;letter-spacing:-.035em}
-.package-overview .section-header h2 span{color:#005994}
-.package-overview .section-header p{max-width:720px;text-wrap:balance;line-height:1.5}
+.package-overview .section-header h2 span{color:#008080}
+.package-overview .section-header p{max-width:760px;text-wrap:balance;line-height:1.5;font-size:18px}
 .package-overview-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;align-items:stretch}
 .package-overview-card{--package-color:#008080;display:flex;flex-direction:column;align-items:stretch;text-align:center;border:1.5px solid var(--package-color);border-radius:14px;overflow:hidden;background:#fff;min-width:0;box-shadow:0 8px 20px #173d4909}
 .package-overview-card.is-bundle{--package-color:#005994}
@@ -1119,7 +1119,7 @@ section[id]{scroll-margin-top:120px}
 .package-overview-card.is-bundle .btn:hover,.package-overview-card.is-bundle .btn:focus-visible{background:#008080;border-color:#008080}
 #grow-bundle,#thrive-bundle{scroll-margin-top:130px}
 .package-overview-foot{text-align:center;margin:22px auto 0;max-width:850px;color:#365661;text-wrap:balance;line-height:1.5}
-.package-overview-foot a{color:#005994;font-weight:700;text-underline-offset:3px}
+.package-overview-all{display:block;margin-top:10px}.package-overview-foot a{color:#005994;font-weight:700;text-underline-offset:3px}
 .hero-package-jump{display:block;margin:12px auto 0;text-align:center;color:#005994;font-weight:700;font-size:15px;text-decoration:underline;text-underline-offset:4px;min-height:44px;align-content:center}
 .package-overview-foot a:focus-visible,.hero-package-jump:focus-visible{outline:2px solid #005994;outline-offset:4px}
 @media(max-width:900px){.package-overview-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}}
@@ -1162,10 +1162,10 @@ section[id]{scroll-margin-top:120px}
       <div class="container hero-container">
         <span class="hero-kicker section-label">Smarter social marketing for SMEs</span>
         <div class="hero-copy">
-          <h1 class="hero-title"><span class="hero-title-line">Your competitors are posting.</span><span class="hero-title-line hero-title-question">Are you being seen?</span></h1>
+          <h1 class="hero-title"><span class="hero-title-line">Your competitors are posting.</span><span class="hero-title-line hero-title-question">So is your business being seen?</span></h1>
           <p class="hero-subtitle">Be seen. Stay remembered. Take control of your social media with a single platform and the option of managed content support.</p>
           <a href="https://socials.mediamanagerpro.com/rsa5fc41b2c6704545f5b391c33ec85421c" target="_blank" rel="noopener noreferrer" class="trial-promo trial-promo-hero" aria-label="Start your FREE 14 Day trial on the external registration page (opens in a new tab)"><span class="trial-promo-copy"><strong>FREE 14 Day trial</strong><span>No obligation trial (No card required)</span></span><span class="trial-action">Start your FREE trial <span aria-hidden="true">↗</span></span></a>
-          <a class="hero-package-jump" href="#packages-at-a-glance">Compare our four packages <span aria-hidden="true">↓</span></a>
+          
 
         </div>
         <div class="hero-media" aria-label="Illustrative social media content examples">
@@ -1208,7 +1208,7 @@ section[id]{scroll-margin-top:120px}
           <article class="package-overview-card is-bundle"><h3 class="package-overview-label">GROW BUNDLE</h3><div class="package-overview-body"><p class="package-overview-price">£199<small>/ month ex VAT</small></p><p class="package-overview-promise">Let us take on the creative work</p><ul><li>GROW platform included</li><li>8–12 custom posts per month</li><li>Branded graphics, approval and reports</li></ul><a class="btn" href="#grow-bundle">Explore GROW BUNDLE</a></div></article>
           <article class="package-overview-card is-bundle"><h3 class="package-overview-label">THRIVE BUNDLE</h3><div class="package-overview-body"><p class="package-overview-price">£249<small>/ month ex VAT</small></p><p class="package-overview-promise">Give your brand more creative support</p><ul><li>THRIVE platform included</li><li>Up to 20 custom posts per month</li><li>Viral sweepstake support &amp; reports</li></ul><a class="btn" href="#thrive-bundle">Explore THRIVE BUNDLE</a></div></article>
         </div>
-        <p class="package-overview-foot"><strong>Software plans: <a href="https://socials.mediamanagerpro.com/rsa5fc41b2c6704545f5b391c33ec85421c" target="_blank" rel="noopener noreferrer">FREE 14 day trial ↗</a>. No credit card - No obligation.</strong><br>All packages: no long term contracts - Cancel anytime. <a href="#pricing">Compare all package details</a>.</p>
+        <p class="package-overview-foot"><strong>Software plans: <a href="https://socials.mediamanagerpro.com/rsa5fc41b2c6704545f5b391c33ec85421c" target="_blank" rel="noopener noreferrer">FREE 14 day trial ↗</a>. No credit card - No obligation.</strong><span class="package-overview-all">All packages: no long term contracts - Cancel anytime. <a href="#pricing">Compare all package details</a>.</span></p>
       </div>
     </section>
 
@@ -1299,17 +1299,7 @@ section[id]{scroll-margin-top:120px}
       </div>
     </section>
 
-    <section id="comparison" class="comparison-section">
-      <div class="container">
-        <div class="section-header"><h2 class="comparison-review-heading"><span>Take control yourself through our GROW &amp; THRIVE plans</span></h2><p>Choose a platform you manage yourself, or add the support your business needs.</p></div>
-        <div class="offer-grid">
-          <article class="offer-card"><h3>Manage your own social media</h3><p>GROW or THRIVE: explore software access for your team and manage your own planning, content and posting.</p><a href="#pricing" class="btn btn-outline">Explore software plans</a></article>
-          <article class="offer-card"><h3>Get help with content and marketing</h3><p>A managed package combines platform access with an agreed content plan and approval process. Tell us what your business needs.</p><a href="#managed-options" class="btn btn-primary">Explore managed support</a></article>
-        </div>
-        
-        <a href="https://socials.mediamanagerpro.com/rsa5fc41b2c6704545f5b391c33ec85421c" target="_blank" rel="noopener noreferrer" class="trial-promo trial-promo-wide" aria-label="Start your FREE 14 Day trial on the external registration page (opens in a new tab)"><span class="trial-promo-copy"><strong>FREE 14 Day trial</strong><span>No obligation trial (No card required)</span><span class="trial-slogan">Managing your socials...Affordably</span></span><span class="trial-action">Start your FREE trial <span aria-hidden="true">↗</span></span></a>
-      </div>
-    </section>
+    
 
     <!-- Pricing Section -->
     <section id="pricing" class="pricing-section">
