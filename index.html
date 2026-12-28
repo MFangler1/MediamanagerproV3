@@ -958,6 +958,34 @@ section[id]{scroll-margin-top:120px}
   .hero-media .media-label{position:static;order:1;justify-content:center;width:100%}
   .hero-media .post-caption strong{font-size:18px}
 }
+
+/* V3 review: scalable header logo, equal social examples and teal keylines. */
+.navbar .brand-logo{width:clamp(355px,29vw,390px);height:auto;max-width:100%;image-rendering:auto}
+@media(min-width:1121px) and (max-width:1240px){.navbar .brand-logo{width:375px}}
+@media(max-width:1120px){.navbar .brand-logo{width:min(380px,calc(100vw - 138px))}}
+@media(max-width:420px){.navbar .brand-logo{width:min(285px,calc(100vw - 108px))}}
+.hero-media{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
+.hero-media .post-card{align-self:stretch;width:100%;max-width:none;border-radius:16px}
+.hero-media .post-card>img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 35%}
+.hero-media .post-top{grid-template-columns:20px minmax(0,1fr) 10px;gap:4px;min-height:42px;padding:8px 6px;align-items:center}
+.hero-media .post-avatar{width:20px;height:20px}
+.hero-media .post-top strong{font-size:clamp(8px,.75vw,10px);overflow-wrap:anywhere}
+.hero-media .post-top small{font-size:8px}
+.hero-media .post-caption{flex:1;justify-content:center;min-height:100px;padding:12px 8px}
+.hero-media .post-caption strong{font-size:clamp(15px,1.5vw,20px)}
+.hero-media .post-foot{min-height:47px;gap:5px;padding:8px 5px}
+#features .platforms-grid .platform-card,
+#features .platforms-grid .platform-card:is(:hover,:focus-visible){border:1px solid #008080;background:transparent;box-shadow:none}
+@media(max-width:600px){
+ .hero-media{grid-template-columns:minmax(0,1fr);justify-items:center;gap:16px;width:min(100%,340px);padding:12px 12px 0}
+ .hero-media .post-card{width:100%;max-width:300px}
+ .hero-media .post-top{grid-template-columns:25px minmax(0,1fr) 25px;min-height:43px}
+ .hero-media .post-avatar{width:25px;height:25px}
+ .hero-media .post-top strong{font-size:11px}
+ .hero-media .post-caption strong{font-size:18px}
+ .hero-media .post-foot{min-height:47px}
+ .hero-media .media-label{position:static;order:1;justify-content:center;width:100%}
+}
 </style>
 </head>
 <body>
@@ -996,8 +1024,10 @@ section[id]{scroll-margin-top:120px}
         <div class="hero-media" aria-label="Illustrative social media content examples">
           <div class="media-accent" aria-hidden="true"></div>
           <article class="post-card side-post left-post">
+            <div class="post-top"><span class="post-avatar"><img src="/assets/brand-c/favicon-2027.svg?v=20261222" alt="" aria-hidden="true" width="24" height="24"></span><span><strong>MediaManagerPro</strong><small>Example content</small></span><span class="post-menu" aria-hidden="true">•••</span></div>
             <img src="assets/v3-media/hospitality.jpg?v=95b08c8" alt="Illustrative café owner at her coffee counter" width="560" height="840" loading="eager">
             <div class="post-caption"><small>Hospitality</small><strong>Make the next visit happen.</strong><span>Seasonal offers · local stories</span></div>
+            <div class="post-foot"><span>♡</span><span>◯</span><span>↗</span><span class="state-pill">Draft for approval</span></div>
           </article>
           <article class="post-card main-post">
             <div class="post-top"><span class="post-avatar"><img src="/assets/brand-c/favicon-2027.svg?v=20261222" alt="" aria-hidden="true" width="24" height="24"></span><span><strong>MediaManagerPro</strong><small>Example content</small></span><span class="post-menu" aria-hidden="true">•••</span></div>
@@ -1006,8 +1036,10 @@ section[id]{scroll-margin-top:120px}
             <div class="post-foot"><span>♡</span><span>◯</span><span>↗</span><span class="state-pill">Draft for approval</span></div>
           </article>
           <article class="post-card side-post right-post">
+            <div class="post-top"><span class="post-avatar"><img src="/assets/brand-c/favicon-2027.svg?v=20261222" alt="" aria-hidden="true" width="24" height="24"></span><span><strong>MediaManagerPro</strong><small>Example content</small></span><span class="post-menu" aria-hidden="true">•••</span></div>
             <img src="assets/v3-media/trades.jpg?v=95b08c8" alt="Illustrative local trade business owner holding a tablet" width="560" height="840" loading="eager">
             <div class="post-caption"><small>Local services</small><strong>Turn interest into enquiries.</strong><span>Service reminders · FAQs</span></div>
+            <div class="post-foot"><span>♡</span><span>◯</span><span>↗</span><span class="state-pill">Draft for approval</span></div>
           </article>
           <div class="media-label"><span class="sparkle" aria-hidden="true">✦</span><span>Content for your business.<br><strong>Not someone else's.</strong></span></div>
           
