@@ -1036,6 +1036,13 @@ section[id]{scroll-margin-top:120px}
 /* Ten social networks, two rows of five, matching teal keylines. */
 #features .platforms-grid{grid-template-columns:repeat(5,minmax(0,1fr));max-width:900px}
 @media(max-width:560px){#features .platforms-grid{gap:6px}#features .platforms-grid .platform-card{font-size:clamp(9px,2.5vw,12px);padding:8px 2px;min-height:88px;overflow-wrap:anywhere}#features .platform-icon,#features .platform-icon svg{width:30px;height:30px}}
+/* Compact single-column navigation dropdown. */
+@media(max-width:1120px){
+  .nav-js .nav-links{left:auto;right:clamp(16px,4vw,64px);width:min(230px,calc(100vw - 32px));padding:5px;border-radius:10px}
+  .nav-js .navbar.nav-open .nav-links{grid-template-columns:1fr;gap:0;max-height:calc(100dvh - 105px);overflow:auto}
+  .nav-js .nav-links a{display:flex;align-items:center;min-height:44px;padding:8px 12px;border-radius:5px;font-size:15px;line-height:1.25}
+  .nav-js .nav-links a::after{left:12px;right:12px;bottom:3px}
+}
 </style>
 </head>
 <body>
@@ -1047,13 +1054,10 @@ section[id]{scroll-margin-top:120px}
             <a href="#" class="logo" aria-label="MediaManagerPro.com home"><img class="brand-logo" src="/assets/brand-c/logo-standard-revised.svg?v=20261222" alt="MediaManagerPro — Managing your socials...Affordably" width="1150" height="264"></a>
             <button type="button" class="nav-menu-toggle" aria-controls="mmp-main-navigation" aria-expanded="false"><span class="menu-lines" aria-hidden="true"><i></i><i></i><i></i></span><span class="nav-menu-text">Menu</span></button>
             <nav id="mmp-main-navigation" class="nav-links" aria-label="Main navigation">
-                <details class="feature-menu"><summary>Features <span aria-hidden="true" class="feature-chevron"></span></summary><div class="feature-menu-panel"><a href="#features">Supported social networks</a><a href="#platform-benefits">All platform benefits</a><a href="#social-publishing">Social publishing</a><a href="#user-generated-content">User-generated content</a><a href="#social-media-campaigns">Social media campaigns</a><a href="#social-analytics">Social analytics</a></div></details>
-                <a href="#pinch-points">Pinch points</a>
-                <a href="#automation">Automation</a>
-                <a href="#comparison">Ways to work</a>
+                <a href="#home">HOME</a>
                 <a href="#pricing">Pricing</a>
-                <a href="#onboard">Enquiry</a>
                 <a href="#discovery">FREE assessment</a>
+                <a href="#onboard">Enquiry</a>
             </nav>
             <div class="nav-cta">
                 <a href="https://socials.mediamanagerpro.com/rsa5fc41b2c6704545f5b391c33ec85421c" target="_blank" rel="noopener noreferrer" class="btn btn-primary">FREE 14 Day trial ↗</a>
@@ -1062,7 +1066,7 @@ section[id]{scroll-margin-top:120px}
     </header>
 
     <!-- Original media-led homepage design, staging only -->
-    <section class="hero">
+    <section id="home" class="hero">
       <div class="container hero-container">
         <span class="hero-kicker section-label">Smarter social marketing for SMEs</span>
         <div class="hero-copy">
