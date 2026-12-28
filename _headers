@@ -3,3 +3,11 @@
   Content-Security-Policy: form-action 'none'; frame-src 'none'; connect-src 'self'
   Referrer-Policy: no-referrer
   X-Content-Type-Options: nosniff
+
+# Allow only the FormRobin embed on the isolated enquiry test page.
+/enquiry-test
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://formrobin.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; frame-src https://formrobin.com; connect-src 'self' https://formrobin.com; form-action 'none'; frame-ancestors 'none'; base-uri 'self'; object-src 'none'
+/enquiry-test.html
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://formrobin.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; frame-src https://formrobin.com; connect-src 'self' https://formrobin.com; form-action 'none'; frame-ancestors 'none'; base-uri 'self'; object-src 'none'
