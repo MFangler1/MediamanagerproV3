@@ -1071,6 +1071,31 @@ section[id]{scroll-margin-top:120px}
 
 
 #discovery .section-header>.audit-motto{max-width:100%;margin:0 auto 18px;text-align:center;text-wrap:balance}#discovery .audit-motto strong{color:#008080}
+
+/* V3 consistent plan branding: software teal, managed bundles blue. */
+#comparison .offer-card:first-child{border-color:#008080;background:#eef7f3}
+#comparison .offer-card:first-child h3{color:#008080}
+#comparison .offer-card:first-child .btn{background:#008080;color:#fff;border-color:#008080}
+#comparison .offer-card:first-child .btn:is(:hover,:focus-visible){background:#005994;border-color:#005994}
+#comparison .offer-card:nth-child(2){border-color:#005994}
+#comparison .offer-card:nth-child(2) .btn{background:#005994;border-color:#005994;color:#fff}
+#comparison .offer-card:nth-child(2) .btn:is(:hover,:focus-visible){background:#008080;border-color:#008080}
+#pricing .platform-plan:not(.managed-bundle){--plan-colour:#008080;--plan-tint:#e8f6f2;--plan-border:#aad9cd}
+#pricing .managed-bundle{--plan-colour:#005994;--plan-tint:#e7f1fa;--plan-border:#b5d5ed}
+#discovery .discovery-chat .chat-invitation{font-weight:600;color:#005994;text-wrap:balance}
+.pinch-question{min-width:0;padding:18px;margin:0 0 20px;border:1px solid #008080;border-radius:12px;background:white}
+.pinch-question legend{font-size:18px;font-weight:700;color:#008080;text-align:center;padding:0 9px}
+.pinch-question>p{text-align:center;margin:0 0 14px;color:#365661;font-size:14px}
+.pinch-choice-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.pinch-choice{display:flex;align-items:center;gap:10px;min-height:48px;padding:10px;border:1px solid #b5d5d5;border-radius:8px;background:#f4f9f9;font-size:15px;cursor:pointer}
+.pinch-choice:has(input:checked){border-color:#008080;background:#e3f3ef}
+.pinch-choice input{flex:0 0 20px;width:20px;height:20px;margin:0;accent-color:#008080}
+.solution-preview{padding:18px;margin:0 0 20px;background:#e7f2f8;border:1px solid #005994;border-radius:12px}
+.solution-preview h3{color:#005994;text-align:center;margin:0 0 8px;font-size:19px}
+.solution-preview ul{padding-left:20px;display:grid;gap:8px;line-height:1.5}
+.solution-preview p{text-align:center;font-size:14px;color:#365661;margin:12px 0 0;text-wrap:balance}
+.solution-preview[hidden]{display:none}
+@media(max-width:620px){.pinch-question{padding:12px}.pinch-choice-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -1335,7 +1360,7 @@ section[id]{scroll-margin-top:120px}
               <p class="audit-note">FREE snapshot. An optional full AI report is available separately for a fee.</p>
             </div>
           </article>
-          <article class="offer-card discovery-chat"><h3>FREE 15-minute social media audit chat</h3><p>Discuss your current social channels, posting routine, budget and pain points.</p><a class="btn btn-primary" href="https://tidycal.com/markfenty/15-minute-meeting-1vrxkdd-1xowgdy-m48w8jn" target="_blank" rel="noopener noreferrer">View booking options</a></article>
+          <article class="offer-card discovery-chat"><h3>FREE 15-minute social media audit chat</h3><p class="chat-invitation">Still not sure? It costs you nothing to schedule a &quot;FREE&quot; chat when it suits you.</p><p>Discuss your current social channels, posting routine, budget and pain points.</p><a class="btn btn-primary" href="https://tidycal.com/markfenty/15-minute-meeting-1vrxkdd-1xowgdy-m48w8jn" target="_blank" rel="noopener noreferrer">View booking options</a></article>
         </div>
       </div>
     </section>
@@ -1345,7 +1370,7 @@ section[id]{scroll-margin-top:120px}
             <div class="form-wrapper">
                 <div class="section-header">
                     <h2>Let’s talk about your business</h2>
-                    <p style="text-wrap:balance">Tell us which package interests you. We can discuss your social channels, content and business goals during a follow-up.</p>
+                    <p style="text-wrap:balance">Tell us which package interests you and what you need help with. Select your pinch points to see possible solutions.</p>
                 </div>
 
                 <form id="intakeForm" class="intake-form" method="post" autocomplete="off">
@@ -1376,7 +1401,27 @@ section[id]{scroll-margin-top:120px}
                         </select>
                     </div>
 
-                    <p class="form-privacy">For a future live enquiry, your details would be used to respond about your chosen package. <a href="/customer-policy-2027.html#privacy-gdpr">Read the privacy and GDPR policy.</a><br><br>This test does not subscribe you to marketing or create an account.</p>
+                    <fieldset class="pinch-question">
+                        <legend>What are your biggest pinch points?</legend>
+                        <p>Select all that apply (optional).</p>
+                        <div class="pinch-choice-grid">
+                            <label class="pinch-choice"><input type="checkbox" name="pinch_points" value="no_creative_team"><span>No creative team</span></label>
+                            <label class="pinch-choice"><input type="checkbox" name="pinch_points" value="no_time"><span>No time to create or post</span></label>
+                            <label class="pinch-choice"><input type="checkbox" name="pinch_points" value="inconsistent_posting"><span>Inconsistent posting</span></label>
+                            <label class="pinch-choice"><input type="checkbox" name="pinch_points" value="low_reach"><span>Low reach or engagement</span></label>
+                            <label class="pinch-choice"><input type="checkbox" name="pinch_points" value="brand_control"><span>Keeping content on brand</span></label>
+                            <label class="pinch-choice"><input type="checkbox" name="pinch_points" value="multiple_channels"><span>Too many social media channels</span></label>
+                            <label class="pinch-choice"><input type="checkbox" name="pinch_points" value="missed_enquiries"><span>Missed enquiries or leads</span></label>
+                            <label class="pinch-choice"><input type="checkbox" name="pinch_points" value="content_ideas"><span>Struggling for content ideas</span></label>
+                        </div>
+                    </fieldset>
+                    <div class="solution-preview" id="solutionPreview" aria-live="polite" hidden>
+                        <h3>Possible solutions for your business</h3>
+                        <ul id="solutionList"></ul>
+                        <p>Suggested guidance only. We can discuss which options fit your business during a FREE chat.</p>
+                    </div>
+
+                    <p class="form-privacy">For a future live enquiry, your details and selected pinch points would be used to respond to your enquiry. <a href="/customer-policy-2027.html#privacy-gdpr">Read the privacy and GDPR policy.</a><br><br>This preview generates suggestions on this page only. It does not send your details, subscribe you to marketing or create an account.</p>
                     <button type="submit" class="btn btn-hero btn-block">Test enquiry form</button>
                     <div id="formResponse" class="form-response" role="status" aria-live="polite"></div>
                 </form>
@@ -1403,6 +1448,12 @@ document.addEventListener('click',function(e){if(featureMenu&&featureMenu.open&&
 window.addEventListener('resize',function(){if(window.innerWidth>1120)setOpen(false);});
 if('IntersectionObserver' in window){var links=Array.from(nav.querySelectorAll('a'));var targets=links.map(function(a){return document.querySelector(a.hash);}).filter(Boolean);var observer=new IntersectionObserver(function(entries){entries.forEach(function(entry){if(entry.isIntersecting){links.forEach(function(a){if(a.hash==='#'+entry.target.id)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');});}});},{rootMargin:'-20% 0px -60% 0px',threshold:0});targets.forEach(function(el){observer.observe(el);});}
 })();
-document.querySelectorAll('[data-plan]').forEach(function(link){link.addEventListener('click',function(){document.getElementById('package_selected').value=link.dataset.plan;document.getElementById('formResponse').textContent='';});});document.getElementById('intakeForm').addEventListener('submit',function(e){e.preventDefault();const output=document.getElementById('formResponse');output.textContent='Thanks! Your test enquiry is complete. No details were sent or stored, and no account was created.';this.reset();});</script>
+document.querySelectorAll('[data-plan]').forEach(function(link){link.addEventListener('click',function(){document.getElementById('package_selected').value=link.dataset.plan;document.getElementById('formResponse').textContent='';});});(function(){
+ const form=document.getElementById('intakeForm'),preview=document.getElementById('solutionPreview'),list=document.getElementById('solutionList'),output=document.getElementById('formResponse');
+ const suggestions={"no_creative_team":"A managed GROW or THRIVE BUNDLE could provide branded creative content for your approval.","no_time":"A shared content calendar and scheduled posts could save time, or a BUNDLE could take on the creative work.","inconsistent_posting":"Plan content in advance and organise your posts in a regular publishing schedule.","low_reach":"Review performance reports and try relevant campaigns and customer-generated content.","brand_control":"Use a consistent asset library and approval workflow before content is published.","multiple_channels":"Manage multiple social profiles and scheduled content in one platform.","missed_enquiries":"Explore campaign and lead-generation tools, with a follow-up process suited to your business.","content_ideas":"Build a content plan, reuse relevant content, or explore THRIVE’s AI-assisted writing and managed support."};
+ function showSuggestions(){list.replaceChildren();form.querySelectorAll('input[name="pinch_points"]:checked').forEach(function(input){if(!suggestions[input.value])return;const li=document.createElement('li');li.textContent=suggestions[input.value];list.appendChild(li);});preview.hidden=list.children.length===0;}
+ form.querySelectorAll('input[name="pinch_points"]').forEach(function(input){input.addEventListener('change',function(){output.textContent='';showSuggestions();});});
+ form.addEventListener('submit',function(e){e.preventDefault();showSuggestions();output.textContent='Thanks! Your test enquiry is complete. No details were sent or stored, and no account was created.';form.querySelectorAll('input:not([type="checkbox"])').forEach(function(input){input.value='';});});
+})();</script>
 </body>
 </html>
