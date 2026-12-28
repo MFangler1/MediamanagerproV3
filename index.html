@@ -1134,6 +1134,15 @@ section[id]{scroll-margin-top:120px}
 #onboard .form-wrapper > .section-header > h2{font-size:clamp(29px,4vw,49px)}
 #packages-at-a-glance #package-overview-title,#automation .sector-heading h2{font-size:clamp(25px,3.6vw,41px)}
 #automation .workflow-grid>li>.step-number,#automation .workflow-grid li:nth-child(even) .step-number{background:#008080}
+
+/* V3 final visual refinements */
+#home .hero-title-question{white-space:nowrap}
+header.navbar .nav-container .nav-menu-toggle,#home .trial-promo-hero .trial-action{background:#008080;color:#fff;border-color:#008080}
+header.navbar .nav-container .nav-menu-toggle:is(:hover,:focus-visible),#home .trial-promo-hero:is(:hover,:focus-visible) .trial-action{background:#005994;color:#fff;border-color:#005994}
+#packages-at-a-glance .section-header>.section-label{white-space:nowrap}
+#platform-benefits #benefits-title,#pinch-points > .container > .section-header > h2,#automation > .container > .section-header:not(.sector-heading) > h2{font-size:clamp(27px,3.55vw,44px)}
+#automation .sector-heading h2{font-size:clamp(24px,3.2vw,37px)}
+@media(max-width:620px){#packages-at-a-glance .section-header>.section-label{white-space:normal;text-wrap:balance;font-size:clamp(13px,3vw,15px);padding-inline:12px}}
 </style>
 </head>
 <body>
@@ -1160,9 +1169,9 @@ section[id]{scroll-margin-top:120px}
     <!-- Original media-led homepage design, staging only -->
     <section id="home" class="hero">
       <div class="container hero-container">
-        <span class="hero-kicker section-label">Smarter social marketing for SMEs</span>
+        <span class="hero-kicker section-label">Smarter, affordable social marketing for SMEs</span>
         <div class="hero-copy">
-          <h1 class="hero-title"><span class="hero-title-line">Your competitors are posting.</span><span class="hero-title-line hero-title-question">So is your business being seen?</span></h1>
+          <h1 class="hero-title"><span class="hero-title-line">Your competitors are posting.</span><span class="hero-title-line hero-title-question">Is yours being seen?</span></h1>
           <p class="hero-subtitle">Be seen. Stay remembered. Take control of your social media with a single platform and the option of managed content support.</p>
           <a href="https://socials.mediamanagerpro.com/rsa5fc41b2c6704545f5b391c33ec85421c" target="_blank" rel="noopener noreferrer" class="trial-promo trial-promo-hero" aria-label="Start your FREE 14 Day trial on the external registration page (opens in a new tab)"><span class="trial-promo-copy"><strong>FREE 14 Day trial</strong><span>No obligation trial (No card required)</span></span><span class="trial-action">Start your FREE trial <span aria-hidden="true">↗</span></span></a>
           
@@ -1198,7 +1207,7 @@ section[id]{scroll-margin-top:120px}
     <section id="packages-at-a-glance" class="package-overview" aria-labelledby="package-overview-title">
       <div class="container">
         <div class="section-header">
-          <span class="eyebrow section-label">Four powerful packages. One affordable solution.</span>
+          <span class="eyebrow section-label">Four very powerful packages. One very affordable solution!</span>
           <h2 id="package-overview-title">Every day your business goes quiet, <span>you could be missing opportunities.</span></h2>
           <p>Choose the software to manage your own socials, or let our creative team help you produce and publish content. You stay in control.</p>
         </div>
