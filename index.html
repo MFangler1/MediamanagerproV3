@@ -1159,7 +1159,27 @@ header.navbar .nav-container .nav-menu-toggle:is(:hover,:focus-visible),#home .t
 #pricing .managed-group-intro{margin-top:0}
 .other-options{font-size:13px;line-height:1.5;margin-top:12px;font-weight:400}
 #pricing .managed-bundle .other-options a{color:#fff;text-decoration:underline;text-underline-offset:2px}
-</style><style>.included-platform{color:white;text-align:left;width:min(100%,300px);margin:0 auto 12px;font-size:14px}.included-platform summary{cursor:pointer;text-align:center;border:1px solid white;border-radius:8px;padding:9px}.included-platform ul{padding:10px 12px 0 24px}</style></head>
+</style><style>.included-platform{color:white;text-align:left;width:min(100%,300px);margin:0 auto 12px;font-size:14px}.included-platform summary{cursor:pointer;text-align:center;border:1px solid white;border-radius:8px;padding:9px}.included-platform ul{padding:10px 12px 0 24px}</style>
+<style>
+/* V3 review: one consistent content edge across homepage sections. */
+:root{--review-content-width:900px}
+.container{max-width:calc(var(--review-content-width) + clamp(20px,4vw,64px) + clamp(20px,4vw,64px))}
+#packages-at-a-glance .section-header>.section-label,
+#packages-at-a-glance .package-overview-grid,
+#features .platforms-title.section-label,
+#features .platforms-grid,
+#platform-benefits .benefit-grid,
+#pinch-points .video-grid,
+#automation .workflow-grid,
+#automation .integration-note,
+#automation .sector-grid,
+#pricing .pricing-group-intro,
+#pricing .pricing-grid,
+#pricing .trial-promo-wide,
+#discovery .audit-discovery-grid,
+#onboard .form-wrapper{width:100%;max-width:var(--review-content-width);margin-inline:auto;box-sizing:border-box}
+</style>
+</head>
 <body>
 <div class="staging-notice" role="note">Test website • V3 review: proposed prices, approval workflows, bundle scope, cancellation terms, integrations and trial duration remain subject to confirmation. Trial links open the external live registration page. Do not register if you are only reviewing this website. No data is collected by this preview.<br>Campaign previews: <a href="https://aivisibility.aiconsultancy.org.uk/">AI Visibility</a> · <a href="https://aireadiness.aiconsultancy.org.uk/">AI Readiness</a></div>
 
