@@ -1149,7 +1149,15 @@ header.navbar .nav-container .nav-menu-toggle:is(:hover,:focus-visible),#home .t
 #pricing .platform-plan:not(.managed-bundle) .software-plan-name{font-size:clamp(21px,2.7vw,34px)}
 #ai-business-audit .audit-copy>h3{font-size:clamp(25px,3vw,39px)}
 </style>
-</head>
+<style>
+#home .hero-title .hero-title-line,#home .hero-title .hero-title-question{white-space:normal;text-wrap:balance}
+#home .hero-title{font-size:clamp(28px,3.8vw,43px);line-height:1.13}
+.package-overview-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:850px;margin-inline:auto}
+@media(max-width:560px){.package-overview-grid{grid-template-columns:1fr}}
+#pricing .managed-group-intro{margin-top:0}
+.other-options{font-size:13px;line-height:1.5;margin-top:12px;font-weight:400}
+#pricing .managed-bundle .other-options a{color:#fff;text-decoration:underline;text-underline-offset:2px}
+</style><style>.included-platform{color:white;text-align:left;width:min(100%,300px);margin:0 auto 12px;font-size:14px}.included-platform summary{cursor:pointer;text-align:center;border:1px solid white;border-radius:8px;padding:9px}.included-platform ul{padding:10px 12px 0 24px}</style></head>
 <body>
 <div class="staging-notice" role="note">Test website • V3 review: proposed prices, approval workflows, bundle scope, cancellation terms, integrations and trial duration remain subject to confirmation. Trial links open the external live registration page. Do not register if you are only reviewing this website. No data is collected by this preview.</div>
 
@@ -1162,11 +1170,12 @@ header.navbar .nav-container .nav-menu-toggle:is(:hover,:focus-visible),#home .t
                 <a href="#home">Home</a>
                 <a href="#packages-at-a-glance">Our packages</a>
                 <a href="#pricing">Pricing</a>
+                <a href="/extras.html">Add-ons &amp; extras</a>
                 <a href="#discovery">FREE Ai Audit</a>
                 <a href="#onboard">Enquiry</a>
             </nav>
             <div class="nav-cta">
-                <a href="https://socials.mediamanagerpro.com/rsa5fc41b2c6704545f5b391c33ec85421c" target="_blank" rel="noopener noreferrer" class="btn btn-primary">FREE 14 Day trial ↗</a>
+                <a href="#pricing" class="btn btn-primary">Explore managed bundles</a>
             </div>
         </div>
     </header>
@@ -1176,9 +1185,9 @@ header.navbar .nav-container .nav-menu-toggle:is(:hover,:focus-visible),#home .t
       <div class="container hero-container">
         <span class="hero-kicker section-label">Smarter, affordable social marketing for SMEs</span>
         <div class="hero-copy">
-          <h1 class="hero-title"><span class="hero-title-line">Your competitors are posting.</span><span class="hero-title-line hero-title-question">Are you being seen?</span></h1>
-          <p class="hero-subtitle">Be seen. Stay remembered. Take control of your social media with a single platform and the option of managed content support.</p>
-          <a href="https://socials.mediamanagerpro.com/rsa5fc41b2c6704545f5b391c33ec85421c" target="_blank" rel="noopener noreferrer" class="trial-promo trial-promo-hero" aria-label="Start your FREE 14 Day trial on the external registration page (opens in a new tab)"><span class="trial-promo-copy"><strong>FREE 14 Day trial</strong><span>No obligation trial (No card required)</span></span><span class="trial-action">Start your FREE trial <span aria-hidden="true">↗</span></span></a>
+          <h1 class="hero-title"><span class="hero-title-line">More than social media posting.</span><span class="hero-title-line hero-title-question">Take control of your entire social marketing, affordably.</span></h1>
+          <p class="hero-subtitle">Be seen. Stay remembered. Our team creates branded content, you approve it, and we help keep your business visible.</p>
+          <a href="#pricing" class="trial-promo trial-promo-hero"><span class="trial-promo-copy"><strong>Social marketing made easier</strong><span>Managed content and a powerful platform</span></span><span class="trial-action">Explore our bundles ↓</span></a>
           
 
         </div>
@@ -1212,17 +1221,17 @@ header.navbar .nav-container .nav-menu-toggle:is(:hover,:focus-visible),#home .t
     <section id="packages-at-a-glance" class="package-overview" aria-labelledby="package-overview-title">
       <div class="container">
         <div class="section-header">
-          <span class="eyebrow section-label">Four very powerful packages. One very affordable solution!</span>
+          <span class="eyebrow section-label">Two powerful managed bundles. One affordable solution!</span>
           <h2 id="package-overview-title">Every day your business goes quiet, <span>you could be missing opportunities.</span></h2>
-          <p>Choose the software to manage your own socials, or let our creative team help you produce and publish content. You stay in control.</p>
+          <p>Our creative team helps you produce and publish content, while you stay in control.</p>
         </div>
         <div class="package-overview-grid">
-          <article class="package-overview-card "><h3 class="package-overview-label">GROW PLATFORM</h3><div class="package-overview-body"><p class="package-overview-price">£39.99<small>/ month ex VAT</small></p><p class="package-overview-promise">Take control of your own socials</p><ul><li>30 social media profiles</li><li>20 automated RSS news feeds</li><li>Plan and schedule from one calendar</li></ul><a class="btn" href="/grow-features.html">Explore GROW features</a></div></article>
-          <article class="package-overview-card "><h3 class="package-overview-label">THRIVE PLATFORM</h3><div class="package-overview-body"><p class="package-overview-price">£49.99<small>/ month ex VAT</small></p><p class="package-overview-promise">Do more with powerful tools</p><ul><li>60 social media profiles</li><li>Advanced AI writer &amp; asset analysis</li><li>Viral sweepstakes and campaigns</li></ul><a class="btn" href="/thrive-features.html">Explore THRIVE features</a></div></article>
-          <article class="package-overview-card is-bundle"><h3 class="package-overview-label">GROW BUNDLE</h3><div class="package-overview-body"><p class="package-overview-price">£199<small>/ month ex VAT</small></p><p class="package-overview-promise">Let us take on the creative work</p><ul><li>GROW platform included</li><li>8–12 custom posts per month</li><li>Branded graphics, approval and reports</li></ul><a class="btn" href="#grow-bundle">Explore GROW BUNDLE</a></div></article>
-          <article class="package-overview-card is-bundle"><h3 class="package-overview-label">THRIVE BUNDLE</h3><div class="package-overview-body"><p class="package-overview-price">£249<small>/ month ex VAT</small></p><p class="package-overview-promise">Give your brand more creative support</p><ul><li>THRIVE platform included</li><li>Up to 20 custom posts per month</li><li>Viral sweepstake support &amp; reports</li></ul><a class="btn" href="#thrive-bundle">Explore THRIVE BUNDLE</a></div></article>
+
+
+          <article class="package-overview-card is-bundle"><h3 class="package-overview-label">GROW BUNDLE</h3><div class="package-overview-body"><p class="package-overview-price">£99<small>/ month excluding UK VAT</small></p><p class="package-overview-promise">Let us take on the creative work</p><ul><li>GROW platform included</li><li>10 custom posts per month</li><li>Up to 4 managed social channels</li><li>Branded graphics, approval and reports</li></ul><a class="btn" href="#grow-bundle">Explore GROW BUNDLE</a></div></article>
+          <article class="package-overview-card is-bundle"><h3 class="package-overview-label">THRIVE BUNDLE</h3><div class="package-overview-body"><p class="package-overview-price">£199<small>/ month excluding UK VAT</small></p><p class="package-overview-promise">Give your brand more creative support</p><ul><li>THRIVE platform included</li><li>Up to 20 custom posts per month</li><li>Up to 4 managed social channels</li><li>Viral sweepstake support &amp; reports</li></ul><a class="btn" href="#thrive-bundle">Explore THRIVE BUNDLE</a></div></article>
         </div>
-        <p class="package-overview-foot"><strong>Software plans: <a href="https://socials.mediamanagerpro.com/rsa5fc41b2c6704545f5b391c33ec85421c" target="_blank" rel="noopener noreferrer">FREE 14 day trial ↗</a>. No credit card - No obligation.</strong><span class="package-overview-all">All packages: no long term contracts - Cancel anytime. <a href="#pricing">Compare all package details</a>.</span></p>
+        <p class="package-overview-foot"><strong>No long term contracts - Cancel anytime.</strong><span class="package-overview-all"><a href="#pricing">Compare managed bundle details</a>.</span></p>
       </div>
     </section>
 
@@ -1319,48 +1328,9 @@ header.navbar .nav-container .nav-menu-toggle:is(:hover,:focus-visible),#home .t
     <section id="pricing" class="pricing-section">
         <div class="container">
             <div class="section-header">
-                <h2 class="pricing-review-heading"><span>Spend less time creating and posting, and</span><span>more time doing what you do best!</span></h2><p class="pricing-guide">Choose the platform or bundle that suits your business. We are here to help so please ask.</p>
+                <h2 class="pricing-review-heading"><span>Spend less time creating and posting, and</span><span>more time doing what you do best!</span></h2><p class="pricing-guide">Choose the managed bundle that suits your business. We are here to help so please ask.</p>
             </div>
 
-            <div class="pricing-group-intro" id="software-options"><h3 class="pricing-group-label">GROW &amp; THRIVE Software management platforms</h3><p>You create content, you schedule, you post what you want, when you want. <strong>100% yours!</strong> (Full video training and email support available).</p></div>
-            <div class="pricing-grid">
-                <!-- GROW -->
-                <div class="pricing-card platform-plan grow-plan">
-                    <div class="card-header">
-                        <h3 class="software-plan-name">GROW PLATFORM</h3><p class="software-plan-subtitle">SOCIAL MEDIA PLATFORM</p>
-                        <div class="price">£39.99 <span>/ month ex VAT</span></div><p class="plan-promise"><strong><em>Your team creates content for all your socials, schedules and posts what you want, when you want.</em></strong></p>
-                        
-                    </div>
-                    <ul class="card-features">
-                        <li>30 social media profiles</li>
-                        <li>20 automated RSS news feeds</li>
-                        <li>3 team user logins</li>
-                        <li>5,000 monthly campaign entries</li>
-                        <li>Client approval workflow</li>
-                    </ul>
-                    <div class="plan-trial-footer"><a href="/grow-features.html" class="btn plan-feature-link">View all GROW features <span aria-hidden="true">›</span></a><a href="https://socials.mediamanagerpro.com/rsa5fc41b2c6704545f5b391c33ec85421c" target="_blank" rel="noopener noreferrer" class="btn btn-primary" aria-label="Try our FREE 14 day Trial (opens in a new tab)">Try our FREE 14 day Trial</a><p class="plan-trial-reassurance">No credit card - No obligation</p><p class="plan-cancellation">No long term contracts - Cancel anytime</p></div>
-                </div>
-
-                <!-- THRIVE -->
-                <div class="pricing-card platform-plan thrive-plan">
-                    
-                    <div class="card-header">
-                        <h3 class="software-plan-name">THRIVE PLATFORM</h3><p class="software-plan-subtitle">SOCIAL MEDIA PLATFORM</p>
-                        <div class="price">£49.99 <span>/ month ex VAT</span></div><p class="plan-promise"><strong><em>Your team creates, schedules and posts content, with advanced AI writing, viral campaigns and powerful CRM features.</em></strong></p>
-                        
-                    </div>
-                    <ul class="card-features">
-                        <li>60 social media profiles</li>
-                        <li>100 automated RSS news feeds</li>
-                        <li>30 team user logins</li>
-                        <li>100,000 monthly campaign entries</li>
-                        <li>AI writer premium & asset analysis</li>
-                        <li>Viral sweepstakes and campaigns</li>
-                    </ul>
-                    <div class="plan-trial-footer"><a href="/thrive-features.html" class="btn plan-feature-link">View all THRIVE features <span aria-hidden="true">›</span></a><a href="https://socials.mediamanagerpro.com/rsa5fc41b2c6704545f5b391c33ec85421c" target="_blank" rel="noopener noreferrer" class="btn btn-primary" aria-label="Try our FREE 14 day Trial (opens in a new tab)">Try our FREE 14 day Trial</a><p class="plan-trial-reassurance">No credit card - No obligation</p><p class="plan-cancellation">No long term contracts - Cancel anytime</p></div>
-                </div>
-
-            </div>
             <div class="pricing-group-intro managed-group-intro" id="managed-options"><h3 class="pricing-group-label">GROW &amp; THRIVE &quot;done for you&quot; creative content BUNDLES</h3><p>Now let our expert marketing team create eye catching content and posts for you when you want. We become your marketing agency and you always approve before posting.</p></div>
             <div class="pricing-grid">
                 <!-- GROW BUNDLE -->
@@ -1368,15 +1338,15 @@ header.navbar .nav-container .nav-menu-toggle:is(:hover,:focus-visible),#home .t
                     <div class="card-header">
                         <h3 class="software-plan-name">GROW BUNDLE</h3>
                         <p class="software-plan-subtitle"><span class="bundle-includes">includes:</span> SOCIAL MEDIA PLATFORM<br>CREATIVE CONTENT CREATION &amp; POSTING</p>
-                        <div class="price">£199 <span>/ month ex VAT</span></div>
+                        <div class="price">£99 <span>/ month excluding UK VAT</span></div>
                         <p class="plan-promise"><strong>A done-for-you bundle including:</strong></p>
                     </div>
-                    <ul class="card-features"><li>8–12 custom posts per month</li>
+                    <ul class="card-features"><li>10 custom posts per month</li><li>Up to 4 managed social channels</li>
                         <li>Branded visual graphics</li>
                         <li>Up to 20 RSS automated news feeds</li>
                         <li>Client approval workflow</li>
                         <li>Monthly performance reports</li></ul>
-                    <div class="plan-trial-footer"><a href="/grow-features.html" class="btn plan-feature-link">View all GROW features <span aria-hidden="true">›</span></a><a href="#onboard" class="btn btn-primary" data-plan="GROW BUNDLE (£199/mo)">Discuss GROW BUNDLE</a><p class="plan-cancellation">No long term contracts - Cancel anytime</p></div>
+                    <div class="plan-trial-footer"><details class="included-platform"><summary>GROW platform features included</summary><ul><li>30 connected social profiles</li><li>20 automated RSS feeds</li><li>3 team logins</li><li>5,000 monthly campaign entries</li></ul></details><a href="#onboard" class="btn btn-primary" data-plan="GROW BUNDLE (£99/mo)">Discuss GROW BUNDLE</a><p class="plan-cancellation">No long term contracts - Cancel anytime</p><p class="other-options">Other options are available. <a href="/software-plans.html">View software-only plans.</a></p></div>
                 </div>
 
                 <!-- THRIVE BUNDLE -->
@@ -1384,19 +1354,19 @@ header.navbar .nav-container .nav-menu-toggle:is(:hover,:focus-visible),#home .t
                     <div class="card-header">
                         <h3 class="software-plan-name">THRIVE BUNDLE</h3>
                         <p class="software-plan-subtitle"><span class="bundle-includes">includes:</span> SOCIAL MEDIA PLATFORM<br>CREATIVE CONTENT CREATION &amp; POSTING</p>
-                        <div class="price">£249 <span>/ month ex VAT</span></div>
+                        <div class="price">£199 <span>/ month excluding UK VAT</span></div>
                         <p class="plan-promise"><strong>A done-for-you bundle including:</strong></p>
                     </div>
-                    <ul class="card-features"><li>Up to 20 custom posts per month</li>
+                    <ul class="card-features"><li>Up to 20 custom posts per month</li><li>Up to 4 managed social channels</li>
                         <li>Branded visual graphics</li>
                         <li>Up to 100 RSS feeds</li>
                         <li>Support to create a viral sweepstake</li>
                         <li>Client approval workflow</li>
                         <li>Monthly performance reports</li></ul>
-                    <div class="plan-trial-footer"><a href="/thrive-features.html" class="btn plan-feature-link">View all THRIVE features <span aria-hidden="true">›</span></a><a href="#onboard" class="btn btn-primary" data-plan="THRIVE BUNDLE (£249/mo)">Discuss THRIVE BUNDLE</a><p class="plan-cancellation">No long term contracts - Cancel anytime</p></div>
+                    <div class="plan-trial-footer"><details class="included-platform"><summary>THRIVE platform features included</summary><ul><li>60 connected social profiles</li><li>100 automated RSS feeds</li><li>30 team logins</li><li>100,000 monthly campaign entries</li><li>Premium AI writer and asset analysis</li><li>Viral sweepstakes and campaigns</li></ul></details><a href="#onboard" class="btn btn-primary" data-plan="THRIVE BUNDLE (£199/mo)">Discuss THRIVE BUNDLE</a><p class="plan-cancellation">No long term contracts - Cancel anytime</p><p class="other-options">Other options are available. <a href="/software-plans.html">View software-only plans.</a></p></div>
                 </div>
             </div>
-            <a href="https://socials.mediamanagerpro.com/rsa5fc41b2c6704545f5b391c33ec85421c" target="_blank" rel="noopener noreferrer" class="trial-promo trial-promo-wide" aria-label="Start your FREE 14 Day trial on the external registration page (opens in a new tab)"><span class="trial-promo-copy"><strong>FREE 14 Day trial</strong><span>No obligation trial (No card required)</span><span class="trial-slogan">Managing your socials...Affordably</span></span><span class="trial-action">Start your FREE trial <span aria-hidden="true">↗</span></span></a>
+            <div class="trial-promo trial-promo-wide"><span class="trial-promo-copy"><strong>Make your bundle work even harder</strong><span>Optional videos, Stories, articles and more</span></span><a href="/extras.html" class="btn btn-primary">View add-ons and extras</a></div>
         </div>
     </section>
 
@@ -1455,10 +1425,10 @@ header.navbar .nav-container .nav-menu-toggle:is(:hover,:focus-visible),#home .t
                         <label for="package_selected">Package selected *</label>
                         <select id="package_selected" name="package_selected" required>
                             <option value="" selected disabled>Choose a package</option>
-                            <option value="THRIVE (£49.99/mo)">THRIVE (£49.99 / month ex VAT)</option>
-                            <option value="GROW (£39.99/mo)">GROW (£39.99 / month ex VAT)</option>
-                            <option value="GROW BUNDLE (£199/mo)">GROW BUNDLE (£199 / month ex VAT)</option>
-                            <option value="THRIVE BUNDLE (£249/mo)">THRIVE BUNDLE (£249 / month ex VAT)</option>
+
+
+                            <option value="GROW BUNDLE (£99/mo)">GROW BUNDLE (£99 / month excluding UK VAT)</option>
+                            <option value="THRIVE BUNDLE (£199/mo)">THRIVE BUNDLE (£199 / month excluding UK VAT)</option>
                             <option value="Not sure yet">Not sure yet – discuss my requirements</option>
                         </select>
                     </div>
@@ -1509,7 +1479,7 @@ nav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',functio
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&featureMenu&&featureMenu.open){featureMenu.open=false;featureMenu.querySelector('summary').focus();}else if(e.key==='Escape'&&button.getAttribute('aria-expanded')==='true'){setOpen(false);button.focus();}});
 document.addEventListener('click',function(e){if(featureMenu&&featureMenu.open&&!featureMenu.contains(e.target))featureMenu.open=false;if(button.getAttribute('aria-expanded')==='true'&&!header.contains(e.target))setOpen(false);});
 window.addEventListener('resize',function(){if(window.innerWidth>1120)setOpen(false);});
-if('IntersectionObserver' in window){var links=Array.from(nav.querySelectorAll('a'));var targets=links.map(function(a){return document.querySelector(a.hash);}).filter(Boolean);var observer=new IntersectionObserver(function(entries){entries.forEach(function(entry){if(entry.isIntersecting){links.forEach(function(a){if(a.hash==='#'+entry.target.id)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');});}});},{rootMargin:'-20% 0px -60% 0px',threshold:0});targets.forEach(function(el){observer.observe(el);});}
+if('IntersectionObserver' in window){var links=Array.from(nav.querySelectorAll('a'));var targets=links.map(function(a){return a.hash && a.pathname===location.pathname ? document.querySelector(a.hash) : null;}).filter(Boolean);var observer=new IntersectionObserver(function(entries){entries.forEach(function(entry){if(entry.isIntersecting){links.forEach(function(a){if(a.hash==='#'+entry.target.id)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');});}});},{rootMargin:'-20% 0px -60% 0px',threshold:0});targets.forEach(function(el){observer.observe(el);});}
 })();
 document.querySelectorAll('[data-plan]').forEach(function(link){link.addEventListener('click',function(){document.getElementById('package_selected').value=link.dataset.plan;document.getElementById('formResponse').textContent='';});});(function(){
  const form=document.getElementById('intakeForm'),preview=document.getElementById('solutionPreview'),list=document.getElementById('solutionList'),output=document.getElementById('formResponse');
