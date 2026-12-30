@@ -1161,6 +1161,11 @@ header.navbar .nav-container .nav-menu-toggle:is(:hover,:focus-visible),#home .t
 #pricing .managed-bundle .other-options a{color:#fff;text-decoration:underline;text-underline-offset:2px}
 </style><style>.included-platform{color:white;text-align:left;width:min(100%,300px);margin:0 auto 12px;font-size:14px}.included-platform summary{cursor:pointer;text-align:center;border:1px solid white;border-radius:8px;padding:9px}.included-platform ul{padding:10px 12px 0 24px}</style>
 <style>
+
+/* Keep the mobile header and extras copy within the same gutters. */
+#pricing .trial-promo-wide .trial-promo-copy{max-width:100%;text-align:center}
+#pricing .trial-promo-wide .trial-promo-copy>strong{white-space:normal;text-wrap:balance}
+@media(max-width:560px){.navbar .nav-container>.logo{min-width:0;flex:0 1 auto}.navbar .brand-logo{max-width:100%;height:auto}.navbar .nav-menu-toggle{flex-shrink:0}}
 /* V3 review: one consistent content edge across homepage sections. */
 :root{--review-content-width:900px}
 .container{max-width:calc(var(--review-content-width) + clamp(20px,4vw,64px) + clamp(20px,4vw,64px))}
