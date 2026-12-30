@@ -1198,6 +1198,19 @@ header.navbar .nav-container .nav-menu-toggle:is(:hover,:focus-visible),#home .t
 #pricing .trial-promo-wide .btn{background:#008080;border-color:#008080;color:#fff}
 #pricing .trial-promo-wide .btn:is(:hover,:focus-visible){background:#005994;border-color:#005994;color:#fff}
 </style>
+<style>
+/* V3: always-visible platform features inside each managed bundle. */
+#pricing .managed-bundle .included-platform{width:100%;box-sizing:border-box;background:#fff;border-radius:10px;padding:14px 12px;margin:0 0 12px;color:#23494d;text-align:center;font-size:15px}
+#pricing .managed-bundle .included-platform h4{font-size:17px;line-height:1.3;font-weight:800;color:#008080;margin:0 0 8px;text-wrap:balance}
+#pricing .managed-bundle .included-platform ul{list-style:none;padding:0;margin:0}
+#pricing .managed-bundle .included-platform li{padding:7px 4px;border-bottom:1px solid #d3e8e3;line-height:1.45}
+#pricing .managed-bundle .included-platform li:last-child{border-bottom:0}
+@media(min-width:701px){
+ #pricing .pricing-grid{grid-auto-rows:auto;row-gap:0}
+ #pricing .managed-bundle{display:grid;grid-template-rows:subgrid;grid-row:span 4}
+ #pricing .managed-bundle .plan-trial-footer{margin-top:0;align-self:end}
+}
+</style>
 </head>
 <body>
 <div class="staging-notice" role="note">Test website • V3 review: proposed prices, approval workflows, bundle scope, cancellation terms, integrations and trial duration remain subject to confirmation. Trial links open the external live registration page. Do not register if you are only reviewing this website. No data is collected by this preview.<br>Campaign previews: <a href="https://aivisibility.aiconsultancy.org.uk/">AI Visibility</a> · <a href="https://aireadiness.aiconsultancy.org.uk/">AI Readiness</a></div>
@@ -1278,7 +1291,8 @@ header.navbar .nav-container .nav-menu-toggle:is(:hover,:focus-visible),#home .t
                         <li>Up to 20 RSS automated news feeds</li>
                         <li>Client approval workflow</li>
                         <li>Monthly performance reports</li></ul>
-                    <div class="plan-trial-footer"><details class="included-platform"><summary>GROW platform features included</summary><ul><li>30 connected social profiles</li><li>20 automated RSS feeds</li><li>3 team logins</li><li>5,000 monthly campaign entries</li></ul></details><a href="#onboard" class="btn btn-primary" data-plan="GROW BUNDLE (£99/mo)">Discuss GROW BUNDLE</a><p class="plan-cancellation">No long term contracts - Cancel anytime</p><p class="other-options">Other options are available. <a href="/software-plans.html">View software-only plans.</a></p></div>
+                    <div class="included-platform"><h4>Your social management platform includes:</h4><ul><li>30 connected social profiles</li><li>20 automated RSS feeds</li><li>3 team logins</li><li>5,000 monthly campaign entries</li></ul></div>
+                    <div class="plan-trial-footer"><a href="#onboard" class="btn btn-primary" data-plan="GROW BUNDLE (£99/mo)">Discuss GROW BUNDLE</a><p class="plan-cancellation">No long term contracts - Cancel anytime</p><p class="other-options">Other options are available. <a href="/software-plans.html">View software-only plans.</a></p></div>
                 </div>
 
                 <!-- THRIVE BUNDLE -->
@@ -1295,7 +1309,8 @@ header.navbar .nav-container .nav-menu-toggle:is(:hover,:focus-visible),#home .t
                         <li>Support to create a viral sweepstake</li>
                         <li>Client approval workflow</li>
                         <li>Monthly performance reports</li></ul>
-                    <div class="plan-trial-footer"><details class="included-platform"><summary>THRIVE platform features included</summary><ul><li>60 connected social profiles</li><li>100 automated RSS feeds</li><li>30 team logins</li><li>100,000 monthly campaign entries</li><li>Premium AI writer and asset analysis</li><li>Viral sweepstakes and campaigns</li></ul></details><a href="#onboard" class="btn btn-primary" data-plan="THRIVE BUNDLE (£199/mo)">Discuss THRIVE BUNDLE</a><p class="plan-cancellation">No long term contracts - Cancel anytime</p><p class="other-options">Other options are available. <a href="/software-plans.html">View software-only plans.</a></p></div>
+                    <div class="included-platform"><h4>Your social management platform includes:</h4><ul><li>60 connected social profiles</li><li>100 automated RSS feeds</li><li>30 team logins</li><li>100,000 monthly campaign entries</li><li>Premium AI writer and asset analysis</li><li>Viral sweepstakes and campaigns</li></ul></div>
+                    <div class="plan-trial-footer"><a href="#onboard" class="btn btn-primary" data-plan="THRIVE BUNDLE (£199/mo)">Discuss THRIVE BUNDLE</a><p class="plan-cancellation">No long term contracts - Cancel anytime</p><p class="other-options">Other options are available. <a href="/software-plans.html">View software-only plans.</a></p></div>
                 </div>
             </div>
             <div class="trial-promo trial-promo-wide"><span class="trial-promo-copy"><strong>Make your bundle work even harder</strong><span>Optional videos, Stories, articles and more</span></span><a href="/extras.html" class="btn btn-primary">View add-ons and extras</a></div>
