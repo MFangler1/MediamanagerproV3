@@ -1169,6 +1169,8 @@ header.navbar .nav-container .nav-menu-toggle:is(:hover,:focus-visible),#home .t
 /* V3 review: one consistent content edge across homepage sections. */
 :root{--review-content-width:900px}
 .container{max-width:calc(var(--review-content-width) + clamp(20px,4vw,64px) + clamp(20px,4vw,64px))}
+.hero-container>.hero-kicker.section-label,
+.section-header>.section-label,
 #packages-at-a-glance .section-header>.section-label,
 #packages-at-a-glance .package-overview-grid,
 #features .platforms-title.section-label,
@@ -1183,6 +1185,7 @@ header.navbar .nav-container .nav-menu-toggle:is(:hover,:focus-visible),#home .t
 #pricing .trial-promo-wide,
 #discovery .audit-discovery-grid,
 #onboard .form-wrapper{width:100%;max-width:var(--review-content-width);margin-inline:auto;box-sizing:border-box}
+.hero-container>.hero-kicker.section-label{text-wrap:balance}
 </style>
 </head>
 <body>
